@@ -1,0 +1,8461 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+* {
+	margin: 0;
+	padding: 0;
+	outline: 0;
+	box-sizing: border-box
+}
+
+.nobdr {
+	border: none!important
+}
+
+.nobg {
+	background: none!important
+}
+.himachal-blog {
+    float: left;
+    width: 100%;
+    padding: 25px 0;
+}
+.nobdr_top {
+	border-top: none!important
+}
+
+.nomargin {
+	margin: 0!important
+}
+
+.nomargin-top {
+	margin-top: 0!important
+}
+
+.nomargin-left {
+	margin-left: 0!important
+}
+
+.nomargin-right {
+	margin-right: 0!important
+}
+
+.nopadding {
+	padding: 0!important
+}
+
+.alignbottom {
+	vertical-align: text-top
+}
+
+img {
+	height: auto;
+	border: 0
+}
+
+p {
+	margin: 0!important
+}
+
+ul {
+	list-style-type: none;
+	padding: 0;
+	margin: 0
+}
+
+ul li {
+	list-style: none;
+	padding: 0;
+	margin: 0
+}
+
+a {
+	text-decoration: none;
+	outline: 0
+}
+
+a:hover {
+	text-decoration: none!important
+}
+
+aside,
+details,
+figcaption,
+figure,
+ins,
+summary,
+small,
+mark,
+title,
+video,
+footer,
+header,
+hgroup,
+nav,
+section,
+article {
+	display: block
+}
+
+.clear {
+	padding: 0;
+	margin: 0;
+	clear: both
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	padding: 0;
+	margin: 0
+}
+
+html,
+body {
+	width: 100%;
+	padding: 0;
+	margin: 0;
+	font-family: 'Poppins', sans-serif;
+	float: left
+}
+
+.cf:before,
+.cf:after {
+	content: " ";
+	display: table
+}
+
+.cf:after {
+	clear: both
+}
+
+.cf {
+	zoom: 1
+}
+
+@font-face {
+	font-family: 'SFProDisplay-Regular';
+	src: url('fonts/SFProDisplay-Regular.eot');
+	src: url('fonts/SFProDisplay-Regular.eot?#iefix') format('embedded-opentype'), url('fonts/SFProDisplay-Regular.woff2') format('woff2'), url('fonts/SFProDisplay-Regular.woff') format('woff'), url('fonts/SFProDisplay-Regular.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'SFProDisplay-Semibold';
+	src: url('fonts/SFProDisplay-Semibold.eot');
+	src: url('fonts/SFProDisplay-Semibold.eot?#iefix') format('embedded-opentype'), url('fonts/SFProDisplay-Semibold.woff2') format('woff2'), url('fonts/SFProDisplay-Semibold.woff') format('woff'), url('fonts/SFProDisplay-Semibold.ttf') format('truetype');
+	font-weight: 600;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'SFProDisplay-Light';
+	src: url('fonts/SFProDisplay-Light.eot');
+	src: url('fonts/SFProDisplay-Light.eot?#iefix') format('embedded-opentype'), url('fonts/SFProDisplay-Light.woff2') format('woff2'), url('fonts/SFProDisplay-Light.woff') format('woff'), url('fonts/SFProDisplay-Light.ttf') format('truetype');
+	font-weight: 300;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'SFProDisplay-Bold';
+	src: url('fonts/SFProDisplay-Bold.eot');
+	src: url('fonts/SFProDisplay-Bold.eot?#iefix') format('embedded-opentype'), url('fonts/SFProDisplay-Bold.woff2') format('woff2'), url('fonts/SFProDisplay-Bold.woff') format('woff'), url('fonts/SFProDisplay-Bold.ttf') format('truetype');
+	font-weight: bold;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'SFProDisplay-Medium';
+	src: url('fonts/SFProDisplay-Medium.eot');
+	src: url('fonts/SFProDisplay-Medium.eot?#iefix') format('embedded-opentype'), url('fonts/SFProDisplay-Medium.woff2') format('woff2'), url('fonts/SFProDisplay-Medium.woff') format('woff'), url('fonts/SFProDisplay-Medium.ttf') format('truetype');
+	font-weight: 500;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'alex_brushregular';
+	src: url('fonts/alexbrush-regular-webfont.woff2') format('woff2'), url('fonts/alexbrush-regular-webfont.woff') format('woff');
+	font-weight: normal;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'sf_pro_displayheavy';
+	src: url('fonts/fontsfree-net-sfprodisplay-heavy-webfont.woff2') format('woff2'), url('fonts/fontsfree-net-sfprodisplay-heavy-webfont.woff') format('woff');
+	font-weight: normal;
+	font-style: normal
+}
+
+.container {
+	width: 1285px;
+	margin: 0 auto
+}
+
+.header-main {
+	padding: 24px 30px 0 120px;
+	float: left;
+	width: 100%;
+	height: 67px;
+	position: absolute;
+	left: 0;
+	width: 100%;
+	background: #fff;
+	border-bottom: 1px solid #e7e7e7
+}
+
+.header-main .logo {
+	position: absolute;
+	left: 25px;
+	top: 5px;
+	z-index: 99
+}
+
+.navigation ul li {
+	float: left;
+	padding: 0 10px 34px;
+	font-family: 'SFProDisplay-Semibold';
+	font-size: 15px
+}
+
+.navigation ul li.dropdown a {
+	background: url(../image/dropdown-arrow.svg) no-repeat 100% 7px;
+	transition: all .3s;
+	background-size: 8px 6px
+}
+
+.navigation ul li.dropdown a:hover,
+.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 ul li ul li a:hover {
+	color: #ff6612
+}
+
+.navigation ul li.dropdown ul.drop-menu {
+	display: none;
+	width: 100%;
+	position: absolute;
+	padding: 45px 15px;
+	left: 0;
+	top: 67px;
+	background-color: #fff;
+	z-index: 9
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu {
+	display: block;
+	box-shadow: 0 5px 12px rgba(56, 64, 79, 0.2)
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 {
+	width: 100%;
+	display: flex
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 ul {
+	width: 16.6%;
+	float: left;
+	padding: 0 15px;
+	box-sizing: border-box
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 ul li {
+	padding: 0
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 ul li ul {
+	width: 100%;
+	padding: 0
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 ul li h2 {
+	padding-bottom: 25px;
+	white-space: nowrap;
+	font-family: 'SFProDisplay-Semibold';
+	font-size: 15px;
+	color: #3b404b
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 ul li ul li {
+	width: 100%;
+	padding: 0
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 ul li ul li a {
+	background: transparent;
+	line-height: 30px;
+	font-size: 14px;
+	color: #585c66;
+	padding: 0;
+	position: relative;
+	font-family: 'SFProDisplay-Regular'
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 ul li ul li.more a {
+	color: #ff6612
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 ul li ul li a:before {
+	position: absolute;
+	left: 0;
+	top: 6px;
+	content: "";
+	display: none;
+	width: 5px;
+	height: 5px;
+	border: 1px solid #ff6612;
+	border-radius: 100%
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu.holiday-width-set .drop-menu-submenu1 ul {
+	width: 33.3%
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu.pak-widthset .drop-menu-submenu1 ul {
+	width: 25%
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu.pak-widthset .drop-menu-submenu1 ul li ul {
+	width: 100%;
+	margin-bottom: 25px
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu.holiday-width-set .drop-menu-submenu1 ul li ul {
+	width: 100%
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu.pts .drop-menu-submenu1 ul {
+	width: auto
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu.pts .drop-menu-submenu1 ul li ul {
+	width: 100%
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu.wndg-twidth .drop-menu-submenu1 ul {
+	width: 100%
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu.wndg-twidth .drop-menu-submenu1 ul li ul {
+	width: 100%
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu.wndg-twidth .drop-menu-submenu1 ul li ul li {
+	width: 33.3%
+}
+
+.navigation ul li.dropdown:hover ul.drop-menu.holiday-width-set .container2 {
+	width: 1000px
+}
+
+.container2 {
+	width: 1280px;
+	margin: 0 auto
+}
+
+.left {
+	width: 80%;
+	float: left
+}
+
+.right {
+	width: 20%;
+	float: right
+}
+
+.right ul li a {
+	background-image: none!important
+}
+
+.navigation ul li a {
+	color: #3b404b;
+	padding-right: 13px
+}
+
+.nav-right {
+	float: right
+}
+
+.nav-right ul li {
+	float: left;
+	padding: 0 10px 34px;
+	font-family: 'SFProDisplay-Semibold';
+	font-size: 15px
+}
+
+.nav-right ul li a {
+	color: #3b404b;
+	display: block
+}
+
+.nav-right ul li a img {
+	vertical-align: middle;
+	margin-right: 8px
+}
+
+.nav-right ul li p.tog img {
+	float: left;
+	margin-right: 5px
+}
+
+.nav-right ul li p.tog a {
+	display: inline-block
+}
+
+.tour-myindia-section {
+	float: left;
+	width: 100%;
+	padding-top: 67px;
+	height: calc(100% - 79px);
+	display: flex;
+	overflow: hidden
+}
+
+.tour-banner-left {
+	float: left;
+	width: 571px;
+	height: 100%
+}
+
+.tour-left-slide {
+	height: 100%;
+	margin-bottom: 0!important
+}
+
+.tour-left-slide .slick-list.draggable {
+	height: 100%
+}
+
+.tour-left-slide .slick-list.draggable .slick-track {
+	height: 100%
+}
+
+.tour-left-slide .slick-list.draggable .slick-track .slick-slide {
+	height: 100%
+}
+
+.tour-left-slide .slick-list.draggable .slick-track .slick-slide>div {
+	height: 100%
+}
+
+.tour-left-slide .slick-list.draggable .slick-track .slick-slide>div .tour-left-row {
+	height: 100%;
+	position: relative
+}
+
+.tour-banner-left img {
+	height: 100%;
+	object-fit: cover
+}
+
+.tour-left-slide .slick-prev,
+.tour-left-slide .slick-next {
+	bottom: 0;
+	width: 25px;
+	height: 25px;
+	top: unset;
+	z-index: 9
+}
+
+.tour-left-slide .slick-prev {
+	right: 54px;
+	left: unset
+}
+
+.tour-left-slide .slick-prev:before {
+	background: url(../image/arrow-white-right.png) no-repeat center;
+	width: 25px;
+	height: 25px;
+	content: '';
+	display: block
+}
+
+.tour-left-slide .slick-next {
+	right: 21px
+}
+
+.tour-left-slide .slick-next:before {
+	background: url(../image/arrow-white-left.png) no-repeat center;
+	width: 25px;
+	height: 25px;
+	content: '';
+	display: block
+}
+
+.tour-banner-right {
+	display: block;
+	overflow: hidden;
+	padding: 85px 8% 85px 5%;
+	width: 65%;
+	box-sizing: border-box
+}
+
+.tour-right-text {
+	width: 100%
+}
+
+.tour-banner-right h1 {
+	padding: 0 0 22px 25px;
+	font-size: 65px;
+	line-height: 75px;
+	font-family: 'SFProDisplay-Light';
+	color: #3b404b
+}
+
+.tour-banner-right h1 span {
+	font-family: SFProDisplay-Bold;
+	color: #ff6612
+}
+
+.tour-banner-right .tour-right-text>p {
+	font: 18px/26px 'SFProDisplay-Regular';
+	color: #585c66;
+	padding-left: 25px;
+	padding-bottom: 10px
+}
+
+.india-holiday {
+	float: left;
+	width: 920px;
+	padding-bottom: 30px
+}
+
+.tour-india-box {
+	width: 315px;
+	float: left;
+	padding-left: 30px
+}
+
+.tour-slide {
+	background: #fff;
+	width: 250px;
+	-webkit-box-shadow: 0 0 22px 2px rgba(0, 0, 0, 0.11);
+	-moz-box-shadow: 0 0 22px 2px rgba(0, 0, 0, 0.11);
+	box-shadow: 0 0 22px 2px rgba(0, 0, 0, 0.11);
+	padding: 30px 27px
+}
+
+.tour-slide figure {
+	margin-left: -50px;
+	width: 250px
+}
+
+.tour-slide figure img {
+	border-radius: 3px
+}
+
+.tour-details {
+	padding-bottom: 10px;
+	position: relative
+}
+
+.india-holiday .slick-list.draggable {
+	padding-bottom: 40px;
+	padding-top: 40px
+}
+
+.india-holiday .slick-prev,
+.india-holiday .slick-next {
+	top: unset;
+	bottom: -10px;
+	height: 38px;
+	width: 38px;
+	border: 1px solid #c4c4c4;
+	border-radius: 50%
+}
+
+.india-holiday .slick-prev {
+	left: 30px
+}
+
+.india-holiday .slick-next {
+	left: 75px
+}
+
+.india-holiday .slick-prev::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.india-holiday .slick-prev:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.india-holiday .slick-next::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.india-holiday .slick-next:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.tour-details h3 {
+	font: 18px/21px SFProDisplay-Bold;
+	color: #3e3f54;
+	padding-bottom: 5px
+}
+
+.tour-details h3 a {
+	color: #3e3f54
+}
+
+.tour-details p {
+	font: 15px/18px 'SFProDisplay-Regular';
+	color: #9d9fa5;
+	padding-bottom: 4px
+}
+
+.india-holiday .slick-next:before {
+	content: '';
+	background: url(../image/small-right-arrow-pink.svg) no-repeat center;
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1
+}
+
+.india-holiday .slick-prev:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	background: url(../image/small-left-arrow-pink.svg) no-repeat center;
+	display: block;
+	opacity: 1
+}
+
+.india-holiday .slick-next:hover:before {
+	content: '';
+	background: url(../image/small-right-arrow-white.svg) no-repeat center;
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1
+}
+
+.india-holiday .slick-prev:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	background: url(../image/small-left-arrow-white.svg) no-repeat center;
+	display: block;
+	opacity: 1
+}
+
+.lets-plain {
+	-webkit-transform: rotate(-90deg);
+	-moz-transform: rotate(-90deg);
+	-ms-transform: rotate(-90deg);
+	-o-transform: rotate(-90deg);
+	height: auto;
+	position: fixed;
+	right: -75px;
+	text-align: center;
+	bottom: 315px;
+	z-index: 99
+}
+
+.lets-plain a {
+	background: #ff6612;
+	padding: 18px 51px;
+	border-radius: 30px;
+	color: #fff;
+	font-family: 'SFProDisplay-Semibold';
+	line-height: 15px;
+	display: block
+}
+
+.call-banner {
+	width: 73px;
+	height: 73px;
+	border: 1px solid #d3d3da;
+	border-radius: 100%;
+	padding: 6px;
+	position: fixed;
+	right: 25px;
+	bottom: 115px;
+	z-index: 99
+}
+
+.call-banner a {
+	display: block;
+	width: 100%;
+	height: 100%;
+	position: relative;
+	background: #585c66;
+	border-radius: 50%
+}
+
+.call-banner a img {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	right: 0;
+	left: 0;
+	width: auto;
+	height: auto;
+	margin: auto
+}
+
+.tour-ban-ico {
+	position: absolute;
+	right: 0;
+	top: -10px
+}
+
+.tour-ban-ico img {
+	width: 35px
+}
+
+.tour-left-details {
+	position: absolute;
+	z-index: 9;
+	bottom: 0;
+	width: 100%;
+	padding: 255px 40px 60px 40px
+}
+
+.tour-left-details h3 {
+	font-family: SFProDisplay-Bold;
+	font-style: normal;
+	font-size: 50px;
+	line-height: 60px;
+	text-transform: capitalize;
+	color: #fff;
+	text-shadow: 5px 5px 20px #3b404b;
+	padding-bottom: 5px;
+	opacity: 0;
+	-webkit-transform: translateX(30px);
+	transform: translateX(30px);
+	transition: transform .8s cubic-bezier(0.16, 0.68, 0.43, 0.99), opacity .8s ease-in-out;
+	transition-delay: 0s, 0s
+}
+
+.tour-left-details h3 a {
+	color: #fff
+}
+
+.tour-left-details h6 {
+	font-family: SFProDisplay-Bold;
+	text-shadow: 5px 5px 4px rgba(0, 0, 0, 0.25);
+	font-style: normal;
+	font-weight: bold;
+	font-size: 16px;
+	line-height: 19px;
+	text-transform: capitalize;
+	color: #fff;
+	opacity: 0;
+	-webkit-transform: translateX(30px);
+	transform: translateX(30px);
+	transition: transform .8s cubic-bezier(0.16, 0.68, 0.43, 0.99), opacity .8s ease-in-out;
+	transition-delay: 0s, 0s
+}
+
+.tour-left-slide.slick-slider .slick-slide.slick-current.slick-active .tour-left-details h3 {
+	opacity: 1;
+	transition-delay: .4s;
+	-webkit-transform: translateX(0px);
+	transform: translateX(0px)
+}
+
+.tour-left-slide.slick-slider .slick-slide.slick-current.slick-active .tour-left-details h6 {
+	opacity: 1;
+	transition-delay: .2s;
+	-webkit-transform: translateX(0px);
+	transform: translateX(0px)
+}
+
+.tranding-holiday {
+	padding: 35px 0 0;
+	float: left;
+	width: 100%
+}
+#nextElem {
+    position: relative;
+    z-index: 1111;
+    background: #fff;
+}
+.tranding-holiday-destination {
+	float: left;
+	width: 100%;
+	padding-bottom: 20px
+}
+
+.heading-h2 {
+	padding-bottom: 24px;
+	position: relative;
+	clear: left;
+	float: left;
+	width: 100%
+}
+
+.view-tours {
+	position: absolute;
+	right: 90px;
+	top: -5px
+}
+
+.kashmir-package-city .view-tours {
+	right: 0
+}
+
+.view-tours a {
+	border: 1px solid #c4c4c4;
+	box-sizing: border-box;
+	border-radius: 60px;
+	overflow: hidden;
+	position: relative;
+	padding: 9px 33px;
+	display: inline-block;
+	color: #ff6612;
+	font-size: 14px;
+	line-height: 17px;
+	text-transform: capitalize;
+	font-family: 'SFProDisplay-Medium';
+	transition: all .3s ease
+}
+
+.view-tours a:after {
+	display: block;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	height: 100%;
+	width: 0;
+	z-index: 1;
+	content: '';
+	background: #ff6612;
+	-webkit-transition: .5s;
+	-o-transition: .5s;
+	transition: .5s;
+	z-index: -1
+}
+
+.view-tours a:hover {
+	background: #ff6612;
+	color: #fff;
+	border: 1px solid #ff6612
+}
+
+.view-tours a:hover:after {
+	width: 100%
+}
+
+.heading-h2 h2 {
+	font-family: 'sf_pro_displayheavy';
+	font-size: 22px;
+	line-height: 26px;
+	color: #3b404b;
+	float: left
+}
+
+.heading-h3 {
+	float: left;
+	width: 100%
+}
+
+.heading-h3 h3 {
+	font-family: SFProDisplay-Bold;
+	font-size: 22px;
+	line-height: 26px;
+	font-weight: 900;
+	color: #3e3f54;
+	float: left;
+	padding-bottom: 10px
+}
+
+.tranding-destination-row {
+	margin-left: -11px;
+	margin-right: -11px;
+	clear: left
+}
+.single-page-package-list {
+    float: left;
+    width: 100%;
+}
+.single-page-package-list .tranding-destination-row{margin-left: 0;margin-right: 0;}
+.single-page-package-list .packages-view-all{padding-top: 0;}
+.tranding-box {
+	width: 243px;
+	float: left;
+	padding: 0 11px
+}
+
+.tranding-box figure img {
+	border-radius: 3px;
+	width: 100%
+}
+
+.tranding-box figure {
+	line-height: 0;
+	position: relative;
+	width: 242px
+}
+
+.tranding-box figure a {
+	display: none;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	-webkit-transition: background-color 400ms linear;
+	-moz-transition: background-color 400ms linear;
+	-o-transition: background-color 400ms linear;
+	-ms-transition: background-color 400ms linear;
+	transition: background-color 400ms linear;
+	background: transparent;
+	border-radius: 3px
+}
+
+.tranding-box figure a span {
+	font-family: 'SFProDisplay-Medium';
+	font-size: 12px;
+	line-height: 17px;
+	border-radius: 60px;
+	color: #fff;
+	border: 1px solid #fff;
+	padding: 5px 18px
+}
+
+.tranding-box:hover figure a {
+	display: flex;
+	justify-content: center;
+	align-items: center
+}
+
+.tranding-box figure a:hover {
+	background-color: rgba(0, 0, 0, 0.6)
+}
+
+.tranding-box figure a span:hover {
+	background: #ff6612;
+	color: #fff;
+	border: 1px solid #ff6612
+}
+
+.tranding-details {
+	padding: 15px 0 0
+}
+
+.tranding-details h3 {
+	font-family: SFProDisplay-Bold;
+	font-size: 16px;
+	line-height: 20px;
+	text-transform: capitalize;
+	color: #3b404b;
+	padding-bottom: 8px
+}
+
+.tranding-details h3 a {
+	color: #3b404b
+}
+
+.tranding-details p {
+	font-family: SFProDisplay-Bold;
+	font-size: 12px;
+	line-height: 14px;
+	text-transform: capitalize;
+	color: #9d9fa5;
+	padding-bottom: 8px
+}
+
+.tranding-destination-slide .slick-prev,
+.tranding-destination-slide .slick-next {
+	position: absolute;
+	right: 0;
+	top: -35px;
+	width: 38px;
+	height: 38px;
+	border: 1px solid #c4c4c4;
+	border-radius: 50%
+}
+
+.tranding-destination-slide .slick-prev {
+	right: 54px;
+	left: unset
+}
+
+.tranding-destination-slide .slick-next {
+	right: 11px;
+	left: unset
+}
+
+.tranding-destination-slide .slick-prev::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.tranding-destination-slide .slick-prev:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.tranding-destination-slide .slick-next::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.tranding-destination-slide .slick-next:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.tranding-destination-slide .slick-next:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-pink.svg) no-repeat center
+}
+
+.tranding-destination-slide .slick-prev:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-pink.svg) no-repeat center
+}
+
+.tranding-destination-slide .slick-next:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-white.svg) no-repeat center
+}
+
+.tranding-destination-slide .slick-prev:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-white.svg) no-repeat center
+}
+
+.tranding-destination-slide.slide-count .slick-track {
+	margin-left: 0;
+	margin-right: 0
+}
+
+.explore-best-selling-packages {
+	clear: left;
+	width: 100%;
+	padding-bottom: 70px
+}
+
+.explore-best-selling-slide .slick-prev,
+.explore-best-selling-slide .slick-next {
+	position: absolute;
+	right: 0;
+	top: -38px;
+	width: 38px;
+	height: 38px;
+	border: 1px solid #c4c4c4;
+	border-radius: 50%
+}
+
+.explore-best-selling-slide .slick-prev {
+	right: 43px;
+	left: unset
+}
+
+.explore-best-selling-slide .slick-next {
+	right: 0;
+	left: unset
+}
+
+.explore-best-selling-slide .slick-prev::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.explore-best-selling-slide .slick-prev:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.explore-best-selling-slide .slick-next::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.explore-best-selling-slide .slick-next:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.explore-best-selling-slide .slick-next:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-pink.svg) no-repeat center
+}
+
+.explore-best-selling-slide .slick-prev:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-pink.svg) no-repeat center
+}
+
+.explore-best-selling-slide .slick-next:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-white.svg) no-repeat center
+}
+
+.explore-best-selling-slide .slick-prev:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-white.svg) no-repeat center
+}
+
+.explore-best-selling-slide-another .slick-prev,
+.explore-best-selling-slide-another .slick-next {
+	position: absolute;
+	right: 0;
+	top: -38px;
+	width: 38px;
+	height: 38px;
+	border: 1px solid #c4c4c4;
+	border-radius: 50%
+}
+
+.explore-best-selling-slide-another .slick-prev {
+	right: 43px;
+	left: unset
+}
+
+.explore-best-selling-slide-another .slick-next {
+	right: 0;
+	left: unset
+}
+
+.explore-best-selling-slide-another .slick-prev::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.explore-best-selling-slide-another .slick-prev:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.explore-best-selling-slide-another .slick-next::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.explore-best-selling-slide-another .slick-next:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.explore-best-selling-slide-another .slick-next:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-pink.svg) no-repeat center
+}
+
+.explore-best-selling-slide-another .slick-prev:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-pink.svg) no-repeat center
+}
+
+.explore-best-selling-slide-another .slick-next:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-white.svg) no-repeat center
+}
+
+.explore-best-selling-slide-another .slick-prev:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-white.svg) no-repeat center
+}
+
+.explore-best-selling-row {
+	clear: left
+}
+
+.explore-best-selling-slide,
+.explore-best-selling-slide-another {
+	margin-right: -11px;
+	margin-left: -11px
+}
+
+.explore-best-box {
+	padding: 0 11px
+}
+
+.explore-best-box figure {
+	position: relative
+}
+
+.explore-best-box figure img {
+	width: 100%
+}
+
+.explore-best-box figure a {
+	display: none;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	-webkit-transition: background-color 400ms linear;
+	-moz-transition: background-color 400ms linear;
+	-o-transition: background-color 400ms linear;
+	-ms-transition: background-color 400ms linear;
+	transition: background-color 400ms linear;
+	background: transparent;
+	border-radius: 3px
+}
+
+.explore-best-box figure a span {
+	font-family: 'SFProDisplay-Medium';
+	font-size: 12px;
+	line-height: 17px;
+	border-radius: 60px;
+	color: #fff;
+	border: 1px solid #fff;
+	padding: 5px 18px
+}
+
+.explore-best-box:hover figure a {
+	display: flex;
+	justify-content: center;
+	align-items: center
+}
+
+.explore-best-box figure a:hover {
+	background-color: rgba(0, 0, 0, 0.6)
+}
+
+.explore-best-box figure a span:hover {
+	background: #ff6612;
+	color: #fff;
+	border: 1px solid #ff6612
+}
+
+.explore-best-box figure img {
+	width: 100%;
+	border-radius: 3px
+}
+
+.explore-best-details {
+	padding: 15px 0 0 0
+}
+
+.explore-best-details p {
+	font-size: 12px;
+	line-height: 14px;
+	text-transform: capitalize;
+	color: #9d9fa5;
+	font-family: SFProDisplay-Bold;
+	padding-bottom: 8px
+}
+
+.explore-best-details h3 {
+	font-size: 16px;
+	line-height: 20px;
+	text-transform: capitalize;
+	color: #3b404b;
+	font-family: SFProDisplay-Bold
+}
+
+.explore-best-details h3 a {
+	color: #3b404b
+}
+
+.great-hong-kong {
+	padding: 0 0 40px 0
+}
+
+.great-hong-kong .great-home-slid-row img {
+	border-radius: 3px;
+	width: 100%
+}
+
+.great-home-slide .slick-prev,
+.great-home-slide .slick-next {
+	width: 50px;
+	height: 50px;
+	background: #fff;
+	box-shadow: 5px 5px 10px rgba(226, 230, 240, 0.5);
+	border-radius: 50%;
+	z-index: 9
+}
+
+.great-home-slide .slick-prev:hover,
+.great-home-slide .slick-prev:focus,
+.great-home-slide .slick-next:hover,
+.great-home-slide .slick-next:focus {
+	background: #fff;
+	box-shadow: 5px 5px 10px rgba(226, 230, 240, 0.5);
+	border-radius: 50%;
+	z-index: 9
+}
+
+.great-home-slide .slick-prev::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.great-home-slide .slick-prev:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.great-home-slide .slick-next::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.great-home-slide .slick-next:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.great-home-slide .slick-next:before {
+	content: '';
+	height: 50px;
+	width: 50px;
+	display: block;
+	opacity: 1;
+	background: url(../image/right-arrow-pink.svg) no-repeat center
+}
+
+.great-home-slide .slick-prev:before {
+	content: '';
+	height: 50px;
+	width: 50px;
+	display: block;
+	opacity: 1;
+	background: url(../image/left-arrow-pink.svg) no-repeat center
+}
+
+.great-home-slide .slick-next:hover:before {
+	content: '';
+	background: url(../image/right-arrow-white.svg) no-repeat center;
+	height: 51px;
+	width: 51px;
+	display: block;
+	opacity: 1
+}
+
+.great-home-slide .slick-prev:hover:before {
+	content: '';
+	height: 51px;
+	width: 51px;
+	background: url(../image/left-arrow-white.svg) no-repeat center;
+	display: block;
+	opacity: 1
+}
+
+.themes-explore-outer {
+	padding-bottom: 40px
+}
+
+.themes-explore-main {
+	clear: left
+}
+
+.themes-explore-slider ul {
+	display: flex
+}
+
+.themes-explore-slider ul li {
+	width: 100%;
+	padding: 0 12px
+}
+
+.themes-explore-slider ul li .explore-theme-icone {
+	border: 1px solid #e7e7e7;
+	height: 175px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 3px
+}
+
+.explore-area figure {
+	height: 50px;
+	width: 84px;
+	margin: 0 auto;
+	position: relative;
+	transition: all .2s;
+	margin-bottom: 15px;
+	display: flex;
+	align-items: end;
+	justify-content: center
+}
+
+.explore-area h3 {
+	text-align: center
+}
+
+.explore-area h3 a {
+	font-size: 15px;
+	line-height: 18px;
+	text-transform: uppercase;
+	color: #585c66;
+	font-family: SFProDisplay-Bold
+}
+
+.explore-area figure img {
+	height: 50px;
+	width: auto;
+	position: relative;
+	transition: all .5s;
+	top: 0
+}
+
+.explore-theme-icone:hover figure img {
+	top: -8px;
+	position: relative
+}
+
+.international-radio-box {
+	float: left;
+	width: auto;
+	margin-right: 25px;
+	cursor: pointer
+}
+
+.international-radio-box button {
+	background: url(../image/deact.png) left center no-repeat;
+	font-family: 'SFProDisplay-Semibold';
+	cursor: pointer;
+	padding-left: 30px;
+	border: 0;
+	width: auto;
+	font-size: 18px;
+	line-height: 20px;
+	color: #3e3f54
+}
+
+.international-radio-box button.is-active {
+	background: url(../image/active.png) left center no-repeat
+}
+
+.international-radio {
+	overflow: hidden;
+	display: block;
+	padding-left: 25px;
+	margin-top: 5px
+}
+
+.international-radio .radio-custom {
+	opacity: 0;
+	position: absolute
+}
+
+.international-radio .radio-custom,
+.international-radio .radio-custom-label {
+	display: inline-block;
+	vertical-align: middle;
+	margin: 5px;
+	cursor: pointer
+}
+
+.international-radio .radio-custom-label {
+	position: relative;
+	font-size: 18px;
+	line-height: 21px;
+	text-transform: capitalize;
+	color: #3e3f54;
+	font-family: 'SFProDisplay-Medium'
+}
+
+.international-radio .radio-custom+.radio-custom-label:before {
+	content: '';
+	background: #fff;
+	border: 1px solid #3e3f54;
+	padding: 8px;
+	display: inline-block;
+	vertical-align: middle;
+	margin-right: 10px;
+	text-align: center
+}
+
+.international-radio .radio-custom:checked+.radio-custom-label:before {
+	border: 7px solid #ff6612;
+	padding: 2px
+}
+
+.experince-area {
+	position: relative;
+	transition: box-shadow .3s ease-in-out;
+	box-shadow: inherit;
+	position: relative;
+	transform: scale(1)
+}
+
+.experince-area figure {
+	position: relative;
+	display: flex
+}
+
+.experince-area figure img {
+	border-radius: 3px;
+	height: 100%
+}
+
+.experince-area figure a {
+	display: none;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	-webkit-transition: background-color 400ms linear;
+	-moz-transition: background-color 400ms linear;
+	-o-transition: background-color 400ms linear;
+	-ms-transition: background-color 400ms linear;
+	transition: background-color 400ms linear;
+	background: transparent;
+	z-index: 99
+}
+
+.experince-area figure a span {
+	font-family: 'SFProDisplay-Medium';
+	font-size: 12px;
+	line-height: 17px;
+	border-radius: 60px;
+	color: #fff;
+	border: 1px solid #fff;
+	padding: 5px 18px
+}
+
+.experince-area:hover figure a {
+	display: flex;
+	justify-content: center;
+	align-items: center
+}
+
+.experince-area figure a:hover {
+	transform: scale(1.02)
+}
+
+.experince-area figure a span:hover {
+	background: #ff6612;
+	color: #fff;
+	border: 1px solid #ff6612
+}
+
+.experince-area:hover {
+	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3)
+}
+
+.experience-row {
+	margin-left: -10px;
+	margin-right: -10px
+}
+
+.experience-box {
+	padding: 0 10px;
+	width: 20%;
+	float: left
+}
+
+.experince-details-lux {
+	position: absolute;
+	top: 0;
+	width: 100%;
+	padding: 46px 0 0;
+	text-align: center;
+	z-index: 9
+}
+
+.experince-area:hover:after {
+	background: rgba(0, 0, 0, 0.4);
+	background-size: 100% 100%;
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	content: "";
+	display: block
+}
+
+.experince-details-lux h3 {
+	font-size: 31px;
+	line-height: 39px;
+	text-transform: capitalize;
+	font-family: 'Dancing Script';
+	color: #fff;
+	font-weight: 400;
+	text-shadow: 2px 1px 2px #3b404b;
+	-webkit-text-shadow: 2px 1px 2px #3b404b;
+	-moz-text-shadow: 2px 1px 2px #3b404b
+}
+
+.experince-details-lux h4 {
+	font-size: 18px;
+	line-height: 26px;
+	text-transform: uppercase;
+	font-family: 'sf_pro_displayheavy';
+	color: #fff;
+	text-shadow: 2px 1px 2px #3b404b;
+	-webkit-text-shadow: 2px 1px 2px #3b404b;
+	-moz-text-shadow: 2px 1px 2px #3b404b
+}
+
+.experience-luxury-travel {
+	padding-bottom: 60px;
+	float: left;
+	width: 100%
+}
+
+.about-incredible-outer {
+	float: left;
+	width: 100%;
+	background: #f9f9fa;
+	margin-top: 100px
+}
+
+.about-incredible-left {
+	float: left;
+	width: 39.4%;
+	margin-top: -40px;
+	line-height: 0
+}
+
+.about-incredible-left img {
+	max-width: 100%;
+	border-radius: 3px
+}
+
+.about-incredible-right {
+	width: 60.6%;
+	float: left;
+	padding: 60px 0 0 75px
+}
+
+.about-area-incredible {
+	position: relative
+}
+
+.about-area-incredible h4 {
+	font-size: 16px;
+	line-height: 19px;
+	text-transform: capitalize;
+	color: #ff6612;
+	font-family: SFProDisplay-Bold;
+	padding-bottom: 10px
+}
+
+.about-area-incredible h3 {
+	font-size: 35px;
+	line-height: 42px;
+	text-transform: capitalize;
+	color: #3b404b;
+	opacity: .9;
+	font-family: SFProDisplay-Bold;
+	padding-bottom: 30px
+}
+
+.about-area-incredible .know-more {
+	font-size: 14px;
+	line-height: 17px;
+	text-transform: uppercase;
+	padding-bottom: 8px;
+	font-family: SFProDisplay-Bold;
+	color: #ff6612;
+	position: absolute;
+	top: 41px;
+	right: 0;
+	display: block;
+	border-bottom: 1px solid #ff6612
+}
+
+.about-area-incredible .know-more:after {
+	width: 0;
+	height: 2px;
+	background: #ff6612;
+	content: '';
+	left: 0;
+	bottom: 0;
+	display: none;
+	position: absolute;
+	transition: all .5s ease;
+	opacity: .6
+}
+
+.about-area-incredible .know-more:hover:after {
+	width: 100%
+}
+
+.about-area-incredible .know-more img {
+	vertical-align: middle;
+	margin-left: 20px
+}
+
+.pera-left {
+	width: 50%;
+	padding: 0 15px 50px;
+	float: left;
+	position: relative
+}
+
+.pera-left p {
+	font-size: 16px;
+	line-height: 25px;
+	text-transform: inherit;
+	color: #585c66;
+	font-family: 'SFProDisplay-Regular';
+	padding-bottom: 25px
+}
+
+.about-pera-graph {
+	display: flex;
+	margin-left: -15px;
+	margin-right: -15px
+}
+
+.quick-link {
+	background: #ff6612;
+	padding: 59px 36px;
+	position: absolute;
+	bottom: -45px;
+	width: 95%;
+	border-radius: 3px
+}
+
+.quick-link h4 {
+	font-size: 20px;
+	line-height: 24px;
+	text-transform: capitalize;
+	font-family: SFProDisplay-Bold;
+	color: #fff;
+	padding-bottom: 10px
+}
+
+.quick-link ul {
+	list-style: disc;
+	padding-left: 18px
+}
+
+.quick-link ul li {
+	list-style: disc;
+	color: #fff;
+	font-size: 17px;
+	line-height: 25px;
+	text-transform: capitalize;
+	font-family: 'SFProDisplay-Regular';
+	transition: all .3s ease
+}
+
+.quick-link ul li:hover {
+	padding-left: 10px
+}
+
+.quick-link ul li a {
+	color: #fff
+}
+
+.why-chosse-outer {
+	padding: 100px 0 80px 0;
+	float: left;
+	width: 100%
+}
+
+.why-chosse-main h4 {
+	font-size: 16px;
+	line-height: 23px;
+	text-transform: capitalize;
+	color: #ff6612;
+	font-family: SFProDisplay-Bold
+}
+
+.why-chosse-main h3 {
+	font-size: 35px;
+	line-height: 42px;
+	text-transform: capitalize;
+	color: #3b404b;
+	padding-bottom: 10px;
+	font-family: SFProDisplay-Bold
+}
+
+.why-chosse-main p {
+	font: 16px/25px 'SFProDisplay-Regular';
+	color: #585c66;
+	text-transform: capitalize
+}
+
+.why-chosse-outer .why-choose-area {
+	margin-top: 45px
+}
+
+.why-chosse-outer .why-choose-area .why-choose-expert {
+	width: 32.6%;
+	margin-right: 1%;
+	float: left
+}
+
+.why-chosse-outer .why-choose-area .why-choose-expert .best-icon {
+	float: left
+}
+
+.why-chosse-outer .why-choose-area .why-choose-expert .best-icon img {
+	width: 40px
+}
+
+.why-chosse-outer .why-choose-area .why-choose-expert .best-details {
+	padding-left: 60px;
+	width: 93%
+}
+
+.why-chosse-outer .why-choose-area .why-choose-expert:last-child {
+	margin-right: 0;
+	float: right
+}
+
+.why-chosse-outer .why-choose-area .why-choose-expert .best-details h4 {
+	font: 20px/20px SFProDisplay-Bold;
+	color: #3b404b;
+	text-transform: capitalize;
+	padding-bottom: 10px
+}
+
+.why-chosse-outer .why-choose-area .why-choose-expert .best-details p {
+	font: 16px/26px 'SFProDisplay-Regular';
+	text-transform: inherit;
+	color: #585c66
+}
+
+.blog {
+	float: left;
+	padding: 0 0 60px 0;
+	width: 100%
+}
+.himachal-blog .blog {
+    padding-bottom: 0;
+}
+.blog h4 {
+	font-size: 16px;
+	line-height: 23px;
+	text-transform: capitalize;
+	color: #ff6612;
+	font-family: SFProDisplay-Bold
+}
+
+.blog h3 {
+	font-size: 35px;
+	line-height: 42px;
+	text-transform: capitalize;
+	color: #3b404b;
+	padding-bottom: 10px;
+	font-family: SFProDisplay-Bold
+}
+
+.blog .blog-area {
+	margin-top: 15px;
+	width: 100%;
+	float: left
+}
+
+.blog .blog-area .blog-box {
+	width: 32.6%;
+	margin-right: 1%;
+	float: left;
+	border-radius: 3px;
+	border: 1px solid rgba(226, 230, 240, 0.5);
+	padding-bottom: 25px
+}
+
+.blog .blog-area .blog-box img {
+	border-radius: 3px;
+	margin-bottom: 15px;
+	width: 100%
+}
+
+.blog .blog-area .blog-box span {
+	font: 12px/14px SFProDisplay-Bold;
+	color: #9d9fa5;
+	text-transform: uppercase;
+	padding-top: 0;
+	padding-left: 30px
+}
+
+.blog .blog-area .blog-box h3 {
+	color: #3e3f54;
+	font: 17px/20px SFProDisplay-Bold;
+	text-transform: capitalize;
+	padding-left: 30px;
+	padding-top: 10px
+}
+
+.blog .blog-area .blog-box:last-child {
+	margin-right: 0;
+	float: right
+}
+
+.faq {
+	width: 100%;
+	float: left
+}
+
+.faq h4 {
+	font-size: 16px;
+	line-height: 23px;
+	text-transform: capitalize;
+	color: #ff6612;
+	font-family: SFProDisplay-Bold
+}
+
+.faq h3 {
+	font-size: 35px;
+	line-height: 42px;
+	text-transform: capitalize;
+	color: #3b404b;
+	padding-bottom: 10px;
+	font-family: SFProDisplay-Bold
+}
+
+.faq .faq-left {
+	width: 48%;
+	float: left
+}
+
+.faq .faq-right {
+	width: 48%;
+	float: right
+}
+
+.accordion-container {
+	float: left;
+	width: 100%;
+	margin-bottom: 15px
+}
+
+.accordion-container h5,
+.accordion-container h5 {
+	font-size: 20px;
+	color: #3b404b;
+	font-family: SFProDisplay-Bold;
+	line-height: 24px;
+	padding: 20px 0;
+	position: relative;
+	border-bottom: 1px solid #ccc
+}
+
+.accordion-container h2 {
+	margin-bottom: 25px;
+	padding-top: 0;
+	text-align: center
+}
+
+.accordion-container h2::after {
+	background: #e96c21;
+	bottom: 0;
+	content: "";
+	height: 1px;
+	left: 2%;
+	margin: auto;
+	position: absolute;
+	right: 0;
+	width: 50px
+}
+
+.accordion-container .ac {
+	margin-top: 10px;
+	border-bottom: 1px solid #ddd;
+	background-color: #fff;
+	box-sizing: border-box
+}
+
+.accordion-container-2 .ac {
+	display: none
+}
+
+.accordion-container-2 .ac.display {
+	display: block
+}
+
+.accordion-container .ac-q {
+	font: 15px/25px SFProDisplay-Bold;
+	color: #585c66;
+	padding: 17px 56px 17px 15px;
+	margin: 0;
+	text-decoration: none;
+	display: block;
+	cursor: pointer;
+	position: relative;
+	text-transform: inherit
+}
+
+.accordion-container .ac-q span {
+	color: #ff6612;
+	font: 16px/27px SFProDisplay-Bold;
+	float: left;
+	margin-right: 15px
+}
+
+.accordion-container .ac-q::after {
+	content: '+';
+	text-align: center;
+	width: 15px;
+	right: 10px;
+	top: 30%;
+	-webkit-transform: translate(0, -50%);
+	transform: translate(0, -50%);
+	position: absolute;
+	color: #ff6612;
+	font-size: 25px;
+	font-family: 'SFProDisplay-Regular'
+}
+
+.accordion-container .ac-a {
+	overflow: hidden;
+	-webkit-transition-property: all;
+	transition-property: all;
+	-webkit-transition-timing-function: ease;
+	transition-timing-function: ease;
+	padding-left: 37px
+}
+
+.accordion-container .ac-a p {
+	font: 15px/23px 'SFProDisplay-Regular';
+	margin: 0;
+	padding: 0 10px 10px;
+	color: #585c66;
+	text-align: left
+}
+
+.accordion-container .ac-a ul {
+	width: 100%;
+	float: left;
+	padding: 0 10px 10px
+}
+
+.accordion-container .ac-a ul li {
+	font: 15px/22px 'SFProDisplay-Regular';
+	color: #585c66;
+	position: relative;
+	padding: 0 15px
+}
+
+.accordion-container .ac-a ul li a {
+	color: #585c66;
+	transition: all .3s
+}
+.accordion-container .ac-a ul li .a-hover{color: #ff6612;}
+.accordion-container .ac-a ul li a:hover {
+	color: #f45c00
+}
+
+.accordion-container .ac-a ul li:after {
+	position: absolute;
+	content: '';
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: #f45c00;
+	left: 0;
+	top: 9px
+}
+.jammu-kashmir-attraction-second-box .accordion-container .ac-a ul li::before {
+display: none;
+}
+.accordion-container .ac.js-enabled>.ac-a {
+	visibility: visible
+}
+
+.accordion-container .ac.is-active>.ac-a {
+	visibility: visible
+}
+
+.accordion-container .ac.js-enabled.is-active .ac-q::after,
+.accordion-box .ac.is-active .ac-q::after {
+	content: '\2013';
+	color: #f45c00
+}
+
+.accordion-box {
+	border-top: 1px solid #ddd
+}
+
+.accordion-box .ac {
+	margin-top: 10px;
+	border-bottom: 1px solid #ddd;
+	background-color: #fff;
+	box-sizing: border-box;
+	float: left;
+	width: 100%
+}
+
+.accordion-box .ac-q {
+	font: 15px/25px SFProDisplay-Bold;
+	color: #585c66;
+	padding: 17px 56px 17px 30px;
+	margin: 0;
+	text-decoration: none;
+	display: block;
+	cursor: pointer;
+	position: relative;
+	text-transform: inherit
+}
+
+.accordion-box .ac-q span {
+	color: #ff6612;
+	font: 16px/27px SFProDisplay-Bold;
+	float: left;
+	margin-right: 15px;
+	position: absolute;
+	left: 0
+}
+
+.accordion-box .ac-q::after {
+	content: '+';
+	text-align: center;
+	width: 15px;
+	right: 10px;
+	top: 30%;
+	-webkit-transform: translate(0, -50%);
+	transform: translate(0, -50%);
+	position: absolute;
+	color: #ff6612;
+	font-size: 25px;
+	font-family: 'SFProDisplay-Regular'
+}
+
+.accordion-box .ac-a {
+	overflow: hidden;
+	-webkit-transition-property: all;
+	transition-property: all;
+	-webkit-transition-timing-function: ease;
+	transition-timing-function: ease;
+	padding-left: 30px
+}
+
+.accordion-box .ac-a p {
+	font: 15px/23px 'SFProDisplay-Regular';
+	margin: 0;
+	padding: 0 10px 10px 0;
+	color: #585c66;
+	text-align: left
+}
+
+.accordion-box .ac-a ul {
+	width: 100%;
+	float: left;
+	padding: 0 10px 10px
+}
+
+.accordion-box .ac-a ul li {
+	font: 15px/22px 'SFProDisplay-Regular';
+	color: #646471;
+	position: relative;
+	padding: 0 15px
+}
+
+.accordion-box .ac-a ul li:after {
+	position: absolute;
+	content: '';
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: #f45c00;
+	left: 0;
+	top: 9px
+}
+
+.faq-right-roop .accordion-box .accordion-panel {
+	display: none
+}
+
+.ac.accordion-item.is-active .ac-a.accordion-panel {
+	display: block;
+	transition: all 500ms ease
+}
+
+.faq-right-roop .accordion-box .accordion-panell {
+	display: none
+}
+
+.ac.accordion-item.is-active .ac-a.accordion-panell {
+	display: block;
+	transition: all 500ms ease
+}
+
+.Popular_tmi {
+	width: 100%;
+	float: left;
+	padding: 30px 0;
+	/*position: relative;
+	z-index: 1111;*/
+	background: #f9f9fa
+}
+
+.Popular_tmi h4 {
+	font-size: 16px;
+	line-height: 23px;
+	text-transform: capitalize;
+	color: #ff6612;
+	font-family: SFProDisplay-Bold
+}
+
+.Popular_tmi h3 {
+	font-size: 35px;
+	line-height: 42px;
+	text-transform: capitalize;
+	color: #3b404b;
+	padding-bottom: 10px;
+	font-family: SFProDisplay-Bold
+}
+
+.Popular_tmi p {
+	font: 16px/25px 'SFProDisplay-Regular';
+	color: #585c66;
+	text-transform: capitalize
+}
+
+.Popular_tmi.in-jk {
+	margin-top: 50px
+}
+
+.thing-to-do {
+	margin-top: 15px;
+	float: left;
+	width: 100%
+}
+
+.thing-to-do a {
+	border: 1px solid #ff6612;
+	text-align: center;
+	-webkit-transition: background-color 400ms linear;
+	-moz-transition: background-color 400ms linear;
+	-o-transition: background-color 400ms linear;
+	-ms-transition: background-color 400ms linear;
+	transition: background-color 400ms linear;
+	background: transparent;
+	border-radius: 5px;
+	display: inline-block;
+	box-sizing: border-box;
+	float: left;
+	padding: 0 15px;
+	font: 14px/25px 'SFProDisplay-Regular';
+	color: #ff6612;
+	width: auto;
+	margin-right: .8%;
+	margin-bottom: .8%
+}
+
+.thing-to-do a:hover {
+	background: #ff6612;
+	color: #fff
+}
+
+.sticky-box {
+	width: 100%;
+	float: left;
+	background: #fff;
+	box-shadow: 1px 1px 5px 5px rgba(105, 105, 105, .1);
+	padding: 12px 0;
+	position: fixed;
+	bottom: 0;
+	z-index: 999;
+	transition: all .2s
+}
+
+.sticky-box ul {
+	box-sizing: border-box;
+	width: 100%;
+	padding: 0 55px;
+	transition: all .5s;
+	max-width: 130rem;
+	width: 100%;
+	text-align: center
+}
+
+.sticky-box ul li {
+	width: auto;
+	display: inline-block;
+	vertical-align: middle;
+	text-align: center;
+	transition: all .5s;
+	padding: 0 65px
+}
+
+.sticky-box ul li a {
+	display: inline-block
+}
+
+.sticky-box ul li img {
+	margin-bottom: 0;
+	transition: all .5s;
+	opacity: 1;
+	height: 30px;
+	position: relative;
+	top: 0
+}
+
+.sticky-box ul li a:hover img {
+	top: -5px
+}
+
+.sticky-box ul li h3,
+.sticky-box ul li span {
+	color: #585c66;
+	font: 13px/18px SFProDisplay-Bold;
+	font-weight: normal;
+	font-weight: 500;
+	transition: all .5s;
+	margin-top: .3em;
+	letter-spacing: .2px
+}
+
+.sticky-box ul li.enquire {
+	margin-top: 5px
+}
+
+.sticky-box ul li.enquire a h3 {
+	margin-top: 5px;
+	text-transform: capitalize;
+	display: inline-block;
+	background: #ff6612;
+	width: auto;
+	padding: 9px 20px 11px 15px;
+	border-radius: 50px;
+	font: 15px/17px SFProDisplay-Bold;
+	text-align: center;
+	color: #fff
+}
+
+.sticky-box ul li.enquire a span {
+	display: inline-block;
+	font-size: 14px;
+	line-height: 17px;
+	font-family: SFProDisplay-Bold;
+	background: #fff;
+	margin-right: 4px;
+	border: 1px solid #ff6612;
+	width: auto;
+	padding: 9px 15px;
+	border-radius: 50px;
+	color: #3b404b
+}
+
+.sticky-box ul li.enquire a span img {
+	margin-right: 8px;
+	height: auto;
+	margin-top: 2px;
+	float: left
+}
+
+.sticky-box ul li.enquire a:hover span img,
+.sticky-box ul li.enquire a:hover h3 img {
+	top: 0
+}
+
+{
+	top: 0
+}
+
+.sticky-box ul li.enquire a h3 img {
+	margin-right: 8px;
+	height: auto;
+	margin-top: 0;
+	float: left
+}
+
+.sticky-box.fixed {
+	padding: 10px 0
+}
+
+.sticky-box.fixed ul {
+	max-width: 80rem
+}
+
+.sticky-box.fixed ul li {
+	width: auto;
+	padding: 0 35px
+}
+
+.sticky-box.fixed ul li img {
+	margin-bottom: 0;
+	height: 25px
+}
+
+.sticky-box.fixed ul li h3 {
+	opacity: 0;
+	font-size: 0;
+	line-height: 0
+}
+
+.sticky-box ul li.enquire {
+	position: absolute;
+	right: 30px;
+	top: -29px;
+	padding: 0;
+	z-index: 999
+}
+
+.sticky-box.fixed ul li.enquire a span {
+	display: inline-block
+}
+
+.sticky-box.fixed ul li.enquire a h3 {
+	opacity: 1;
+	font-size: 14px;
+	line-height: 17px
+}
+
+.footer-outer {
+	background: #394048;
+	padding: 40px 0 100px 0;
+	float: left;
+	width: 100%
+}
+
+.footer-box {
+	width: 324px;
+	float: left;
+	padding-left: 20px;
+	padding-bottom: 22px
+}
+
+.footer-box:first-child {
+	width: 630px
+}
+
+.footer-box:first-child li {
+	width: 50%;
+	float: left
+}
+
+.footer-box.footer-box1 {
+	float: right;
+	padding-left: 0;
+	padding-right: 22px
+}
+
+.footer-box>h3 {
+	font: 14px/14px SFProDisplay-Bold;
+	color: #fff;
+	text-transform: uppercase;
+	padding-bottom: 18px
+}
+
+.footer-box li a {
+	font: 13px/27px 'SFProDisplay-Regular';
+	color: #f8f8f9;
+	opacity: .5
+}
+
+.nwesleter-suscribe {
+	position: relative;
+	margin-bottom: 27px
+}
+
+.nwesleter-suscribe input {
+	width: 100%;
+	height: 46px;
+	border-radius: 3px;
+	border: 1px solid #fff;
+	padding: 0 54px 0 12px
+}
+
+.nwesleter-suscribe input[type="submit"] {
+	width: 46px;
+	height: 46px;
+	background: #fff url("../image/news-latter-suscribe-btn.png") no-repeat scroll 14px 16px;
+	border: 0;
+	position: absolute;
+	right: 0;
+	top: 0;
+	cursor: pointer
+}
+
+.footer-box .socal-media h3 {
+	font: 14px/14px SFProDisplay-Bold;
+	color: #fff;
+	text-transform: uppercase;
+	padding-bottom: 18px
+}
+
+.footer-box .socal-media li {
+	float: left;
+	margin-right: 8px;
+	text-align: center
+}
+
+.footer-box .socal-media li a {
+	opacity: 1;
+	font-size: 20px;
+	width: 40px;
+	height: 40px;
+	position: relative;
+	transition: .5s;
+	display: block;
+	text-align: center;
+	line-height: 40px
+}
+
+.footer-box .socal-media li a i {
+	position: relative;
+	z-index: 9
+}
+
+.footer-box .socal-media li a:before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	width: 0;
+	height: 0;
+	margin: auto;
+	background: #ff6612;
+	border-radius: 50%;
+	-webkit-transition: .3s;
+	-o-transition: .3s;
+	transition: .3s
+}
+
+.footer-box .socal-media li a:hover:before {
+	width: 100%;
+	height: 100%
+}
+
+.global-pateners {
+	clear: both;
+	padding: 32px 0 25px;
+	border-bottom: 1px solid #4f555c;
+	border-top: 1px solid #4f555c
+}
+
+.global-pateners-left {
+	width: 770px;
+	float: left;
+	padding-left: 142px
+}
+
+.global-pateners-left li {
+	display: table-cell;
+	vertical-align: middle;
+	padding: 0 18px
+}
+
+.global-pateners-left li img {
+	vertical-align: middle
+}
+
+.visa-img {
+	width: 430px;
+	float: right;
+	padding-right: 122px
+}
+
+.visa-img>ul {
+	float: right;
+	text-align: right;
+	width: auto
+}
+
+.visa-img ul li {
+	display: table-cell;
+	vertical-align: middle;
+	padding: 0 4px
+}
+
+.copy-right-section {
+	padding-top: 11px
+}
+
+.logo-footer {
+	width: 220px;
+	float: left;
+	text-align: center;
+	padding-right: 30px;
+	padding-top: 5px
+}
+
+.logo-footer>p {
+	font: 11px/17px 'SFProDisplay-Regular';
+	color: #f8f8f9;
+	opacity: .5;
+	padding-top: 5px
+}
+
+.addres-footer {
+	width: 1035px;
+	float: left;
+	padding-left: 33px;
+	border-left: 1px solid #787d82;
+	margin-top: 20px
+}
+
+.addres-footer li {
+	display: inline-block;
+	font: 13px/35px 'SFProDisplay-Regular';
+	color: #999b9f;
+	padding-right: 22px
+}
+
+.addres-footer li img {
+	vertical-align: middle;
+	margin-right: 8px
+}
+
+.footer-outer .show-acco {
+	display: none
+}
+
+.recmended-section-third-box label,
+.map-client-box label,
+.socal-media ul li a label,
+.global-pateners-left ul li label,
+.visa-img ul li label {
+	background: url(../image/download.png);
+	vertical-align: top;
+	display: inline-block
+}
+
+.addres-footer ul li label {
+	background: url(../image/download.png);
+	display: inline-block;
+	vertical-align: middle;
+	margin-right: 5px
+}
+
+.recmended-icone-img1 {
+	background-position: 0 -948px!important;
+	width: 99px;
+	height: 73px
+}
+
+.recmended-icone-img2 {
+	background-position: 0 -1031px!important;
+	width: 99px;
+	height: 73px
+}
+
+.recmended-icone-img3 {
+	background-position: 0 -1114px!important;
+	width: 99px;
+	height: 73px
+}
+
+.recmended-icone-img4 {
+	background-position: 0 -1197px!important;
+	width: 99px;
+	height: 73px
+}
+
+.recmended-icone-img5 {
+	background-position: 0 -1280px!important;
+	width: 99px;
+	height: 73px
+}
+
+.recmended-icone-img6 {
+	background-position: 0 -1363px!important;
+	width: 99px;
+	height: 73px
+}
+
+.map-clientimg1 {
+	background-position: 0 -350px!important;
+	width: 81px;
+	height: 81px
+}
+
+.map-clientimg2 {
+	background-position: 0 -441px!important;
+	width: 81px;
+	height: 81px
+}
+
+.map-clientimg3 {
+	background-position: 0 -259px!important;
+	width: 81px;
+	height: 81px
+}
+
+.map-clientimg4 {
+	background-position: 0 -532px!important;
+	width: 81px;
+	height: 81px
+}
+
+.socal-media-fb {
+	background-position: 0 -1446px!important;
+	width: 38px;
+	height: 38px
+}
+
+.socal-media-g {
+	background-position: 0 -1494px!important;
+	width: 38px;
+	height: 38px
+}
+
+.socal-media-in {
+	background-position: 0 -1542px!important;
+	width: 38px;
+	height: 38px
+}
+
+.socal-media-p1 {
+	background-position: 0 -1590px!important;
+	width: 38px;
+	height: 38px
+}
+
+.socal-media-p {
+	background-position: 0 -1638px!important;
+	width: 38px;
+	height: 38px
+}
+
+.socal-media-tw {
+	background-position: 0 -1686px!important;
+	width: 38px;
+	height: 38px
+}
+
+.socal-media-u {
+	background-position: 0 -1734px!important;
+	width: 38px;
+	height: 38px
+}
+
+.patners-img {
+	background-position: 0 -623px!important;
+	width: 128px;
+	height: 24px
+}
+
+.patners-img1 {
+	background-position: 0 -657px!important;
+	width: 57px;
+	height: 37px
+}
+
+.patners-img2 {
+	background-position: 0 -704px!important;
+	width: 95px;
+	height: 27px
+}
+
+.patners-img3 {
+	background-position: 0 -741px!important;
+	width: 33px;
+	height: 46px
+}
+
+.patners-img4 {
+	background-position: 0 -797px!important;
+	width: 61px;
+	height: 45px
+}
+
+.patners-img5 {
+	background-position: 0 -852px!important;
+	width: 47px;
+	height: 46px
+}
+
+.visa-img01 {
+	background-position: 0 -1865px!important;
+	width: 56px;
+	height: 36px
+}
+
+.visa-img1 {
+	background-position: 0 -1911px!important;
+	width: 55px;
+	height: 35px
+}
+
+.visa-img2 {
+	background-position: 0 -1956px!important;
+	width: 56px;
+	height: 36px
+}
+
+.visa-img3 {
+	background-position: 0 -2002px!important;
+	width: 54px;
+	height: 35px
+}
+
+.footer-icone1 {
+	background-position: 0 -66px!important;
+	width: 16px;
+	height: 19px
+}
+
+.footer-icone2 {
+	background-position: 0 -95px!important;
+	width: 15px;
+	height: 16px
+}
+
+.footer-icone3 {
+	background-position: 0 -121px!important;
+	width: 21px;
+	height: 22px
+}
+
+.footer-icone4 {
+	background-position: 0 -153px!important;
+	width: 11px;
+	height: 21px
+}
+
+.footer-icone5 {
+	background-position: 0 -184px!important;
+	width: 18px;
+	height: 12px
+}
+
+.footer-icone6 {
+	background-position: 0 -206px!important;
+	width: 16px;
+	height: 16px
+}
+
+.footer-icone7 {
+	background-position: 0 -232px!important;
+	width: 17px;
+	height: 17px
+}
+
+.tmimenu_btn {
+	display: none!important
+}
+
+.inner-banner {
+	position: relative;
+	float: left;
+	width: 100%;
+	padding-top: 15px
+}
+
+.banner-inner {
+	position: absolute;
+	right: 150px;
+	top: -3px;
+	width: auto
+}
+.mob-banner-inner {
+    display: none;
+}
+.inner-banner .breadcrumb {
+	width: 100%;
+	float: left
+}
+
+.inner-banner .breadcrumb ul li {
+	float: left;
+	margin-right: 3px;
+	font-size: 12px;
+	line-height: 20px;
+	font-family: 'SFProDisplay-Semibold'
+}
+
+.inner-banner .breadcrumb ul li a {
+	color: #585c66;
+	font-size: 12px;
+	line-height: 20px;
+	font-family: 'SFProDisplay-Semibold'
+}
+
+.inner-banner .intro {
+	width: 640px;
+	float: left
+}
+
+.inner-banner .intro h1 {
+	color: #3b404b;
+	font-family: SFProDisplay-Bold;
+	font-size: 50px;
+	line-height: 60px;
+	padding-top: 40px;
+	text-transform: capitalize;
+	padding-bottom: 25px
+}
+.inner-banner .intro h1 span{color: #ff6612;}
+.inner-banner .intro p {
+	color: #585c66;
+	font-size: 15px;
+	font-family: 'SFProDisplay-Regular';
+	line-height: 23px;
+	padding-bottom: 25px
+}
+
+.inner-banner .intro a {
+	color: #ff6612;
+	font-size: 14px;
+	line-height: 24px;
+	font-family: SFProDisplay-Bold;
+	border-bottom: 1px solid #ff6612;
+	padding-bottom: 8px
+}
+
+.inner-banner .intro a img {
+	left: 10px;
+	vertical-align: middle;
+	position: relative;
+	transition: .5s
+}
+
+.inner-banner .intro a:hover img {
+	left: 15px
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row.resp-tab-content-active {
+	display: flex;
+	margin: 0;
+	flex-wrap: wrap
+}
+.packages-view-all {
+    float: left;
+    width: 100%;
+    padding: 25px 0 0;
+}
+.packages-wi {
+    width: 100%;
+    float: left;
+    display: flex;
+    flex-wrap: wrap;
+}
+.sticky {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 11;
+    width: 100%;
+    /*padding: 10px 0;*/display: inline-block;
+}
+.sticky h2 {
+    font-family: SFProDisplay-Bold;
+    font-size: 22px;
+    line-height: 26px;
+    color: #3b404b;
+    float: left;
+    padding-bottom: 20px;
+}
+.form-sticky-main{
+position: -webkit-sticky;
+position: -moz-sticky;
+position: -ms-sticky;
+position: -o-sticky;
+position: sticky;
+top: 0;}
+.faq-whychoose-in {
+    width: 100%;
+    float: left;
+}
+.tranding-holiday-destination .resp-tabs-container{overflow-x: hidden;overflow-y: auto;}
+.tranding-holiday-destination.packages-part .view-tours {
+    right: 0;
+}
+.tranding-holiday-destination.packages-part .tranding-destination-row .tranding-box {
+	margin-bottom: 25px;
+	padding: 0;
+	margin-right: 1.2%;
+	width: 19%
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .tranding-box:nth-child(5n) {
+	margin-right: 0;
+	float: right
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .tranding-box .tranding-details p {
+	padding-bottom: 8px
+}
+
+.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list {
+	margin-bottom: 15px;
+	width: 100%;
+	float: left
+}
+
+.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li.resp-tab-active {
+	border: 2px solid #ff6612;
+	color: #ff6612
+}
+.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li.resp-tab-active a{color: #ff6612}
+.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li:hover {
+	border: 2px solid #ff6612;
+	color: #ff6612
+}
+.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li:hover a{color: #ff6612}
+.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li {
+	border: 2px solid #e7e7e7;
+	font-family: 'SFProDisplay-Medium';
+	font-size: 13px;
+	text-transform: capitalize;
+	color: #585c66;
+	border-radius: 25px;
+	padding: 0 18px;
+	float: left;
+	margin-right: 8px;
+	line-height: 35px
+}
+.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li a{color: #585c66;}
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box figure,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box figure {
+	width: 100%
+}
+
+.tranding-holiday.things-to-do .things-to-do-main {
+	width: 100%;
+	float: left;
+	display: flex;
+	flex-wrap: wrap
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box figure img,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box figure img {
+	width: 100%;
+	border-radius: 3px 3px 0 0
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box {
+	width: 406px;
+	border-radius: 3px;
+	margin: 0 20px 15px 0;
+	border: 1px solid #e7e7e7
+}
+
+.tranding-holiday.things-to-do .things-to-do-main .visit-box {
+	float: left;
+	margin-right: 33px
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box:nth-child(3n),
+.tranding-holiday.things-to-do .things-to-do-main .visit-box:nth-child(3n) {
+	margin-right: 0
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box .detail-box,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box .detail-box {
+	padding: 25px 50px 25px 25px;
+	float: left;
+	box-sizing: border-box;
+	width: 100%
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box h3,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box h3 {
+	color: #3b404b;
+	font: 16px/26px SFProDisplay-Bold;
+	padding-bottom: 5px
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box h3 a,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box h3 a {
+	color: #3b404b
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box p,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box p {
+	color: #585c66;
+	font: 15px/23px 'SFProDisplay-Regular'
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box .tag-btn,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box .tag-btn {
+	width: 100%;
+	float: left;
+	margin-top: 20px
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box .tag-btn ul,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box .tag-btn ul {
+	display: block
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box .tag-btn ul li,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box .tag-btn ul li {
+	float: left;
+	margin-right: 5px
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box .tag-btn ul li a,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box .tag-btn ul li a {
+	color: #9d9fa5;
+	font: 13px/25px 'SFProDisplay-Bold';
+	padding: 0 15px;
+	border-radius: 25px;
+	border: 1px solid #e7e7e7;
+	display: block
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box .tag-btn ul li.view-all,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box .tag-btn ul li.view-all {
+	float: right
+}
+
+.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box .tag-btn ul li.view-all a,
+.tranding-holiday.things-to-do .things-to-do-main .visit-box .tag-btn ul li.view-all a {
+	color: #ff6612;
+	font-size: 14px;
+	border: 0;
+	padding: 0;
+	font-family: 'SFProDisplay-Bold'
+}
+
+.about-faq {
+	float: left;
+	width: 100%
+}
+
+.about-faq h3,
+.faq-right-roop h3 {
+	color: #ff6612;
+	font-size: 16px;
+	font-family: SFProDisplay-Bold;
+	padding-bottom: 10px
+}
+
+.about-faq h2,
+.faq-right-roop h2 {
+	color: #3b404b;
+	font-size: 22px;
+	font-family: SFProDisplay-Bold;
+	padding-bottom: 15px
+}
+
+.faq-right-roop h2 {
+	padding-bottom: 20px
+}
+
+.about-faq p {
+	color: #585c66;
+	font-size: 15px;
+	line-height: 23px;
+	font-family: 'SFProDisplay-Regular';
+	padding-bottom: 16px
+}
+
+.about-faq a {
+	background: #ff6612;
+	color: #fff;
+	line-height: 38px;
+	font-size: 14px;
+	text-transform: capitalize;
+	font-family: 'SFProDisplay-Medium';
+	padding: 0 25px;
+	border-radius: 25px;
+	float: left
+}
+
+.about-left {
+	width: 50%;
+	float: left;
+	border: 1px solid #e7e7e7;
+	border-radius: 3px;
+	padding: 50px 70px 70px 50px;
+	box-shadow: border-box
+}
+.about-left.w-100 {
+    width: 100%;
+}
+.about-faq h4{
+color: #3b404b;
+font-size: 22px;
+font-family: SFProDisplay-Bold;
+padding-bottom: 10px;
+}
+.about-faq ul{padding-bottom: 20px}
+.about-faq ul li{
+font: 15px/22px 'SFProDisplay-Regular';
+color: #585c66;
+position: relative;
+padding: 0 15px;}
+.about-faq ul li:after{
+	position: absolute;
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #f45c00;
+    left: 0;
+    top: 9px;}
+.about-faq .ul-100 li{margin-bottom: 10px;}
+.faq-right-roop {
+	width: 50%;
+	float: right;
+	padding: 50px 0 0 50px
+}
+
+.kashmir-package-city {
+	float: left;
+	width: 100%;
+	background: #fef9f4;
+	padding: 45px 0 45px 0
+}
+.kashmir-package-city.back-g {
+    background: #fff;
+}
+.kashmir-package-city .tranding-holiday-destination .tranding-destination-slide .tranding-box figure {
+	line-height: inherit
+}
+
+.kashmir-package-city .tranding-holiday-destination .tranding-destination-slide .tranding-box figure figcaption {
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%
+}
+
+.kashmir-package-city .tranding-holiday-destination .tranding-destination-slide .tranding-box figure figcaption a {
+	display: flex;
+	flex-wrap: wrap;
+	color: #fff;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 100%
+}
+
+.popular-related-destinations .slide-box .list-box figure a:hover {
+	background-color: rgba(0, 0, 0, 0.6)
+}
+
+.place-to-visit,
+.things-to-do {
+	float: left;
+	width: 100%;
+	padding: 35px 0 0 0
+}
+
+.place-visit-slider {
+	float: left;
+	width: 100%
+}
+
+.place-visit-slider .slick-list {
+	margin: 0 -10px
+}
+
+.place-visit-slider .slick-slide {
+	margin: 0 10px
+}
+
+.thing-to-do-slider {
+	float: left;
+	width: 100%
+}
+
+.thing-to-do-slider .slick-list {
+	margin: 0 -10px
+}
+
+.thing-to-do-slider .slick-slide {
+	margin: 0 10px
+}
+
+.place-to-visit .place-visit-slider .visit-box {
+	border: 1px solid #e7e7e7;
+	border-radius: 3px
+}
+
+.place-to-visit .place-visit-slider .visit-box figure img,
+.place-to-visit .place-visit-slider .visit-box figure {
+	width: 100%;
+	border-radius: 3px 3px 0 0
+}
+
+.place-to-visit .place-visit-slider .visit-box .detail-box {
+	padding: 25px;
+	float: left;
+	box-sizing: border-box;
+	width: 100%;
+	height: 210px;
+	display: flex;
+	flex-wrap: wrap
+}
+
+.place-to-visit .place-visit-slider .visit-box h3 {
+	color: #3b404b;
+	font: 16px/26px SFProDisplay-Bold
+}
+
+.place-to-visit .place-visit-slider .visit-box h3 a {
+	color: #3b404b
+}
+
+.place-to-visit .place-visit-slider .visit-box p {
+	color: #585c66;
+	font: 15px/23px 'SFProDisplay-Regular'
+}
+
+.place-to-visit .place-visit-slider .visit-box .tag-btn {
+	width: 100%;
+	float: left;
+	margin-top: 20px
+}
+
+.place-to-visit .place-visit-slider .visit-box .tag-btn ul {
+	display: block
+}
+
+.place-to-visit .place-visit-slider .visit-box .tag-btn ul li {
+	float: left;
+	margin-right: 5px
+}
+
+.place-to-visit .place-visit-slider .visit-box .tag-btn ul li a {
+	color: #9d9fa5;
+	font: 13px/25px 'SFProDisplay-Bold';
+	padding: 0 15px;
+	border-radius: 25px;
+	border: 1px solid #e7e7e7;
+	display: block
+}
+
+.place-to-visit .place-visit-slider .visit-box .tag-btn ul li.view-all {
+	float: right
+}
+
+.place-to-visit .place-visit-slider .visit-box .tag-btn ul li.view-all a {
+	color: #ff6612;
+	font-size: 14px;
+	border: 0;
+	padding: 0;
+	font-family: 'SFProDisplay-Bold'
+}
+
+.place-to-visit .place-visit-slider .slick-prev,
+.place-to-visit .place-visit-slider .slick-next {
+	position: absolute;
+	right: 0;
+	top: -35px;
+	width: 38px;
+	height: 38px;
+	border: 1px solid #c4c4c4;
+	border-radius: 50%
+}
+
+.place-to-visit .place-visit-slider .slick-prev {
+	right: 43px;
+	left: unset
+}
+
+.place-to-visit .place-visit-slider .slick-next {
+	right: 0;
+	left: unset
+}
+
+.place-to-visit .place-visit-slider .slick-prev::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.place-to-visit .place-visit-slider .slick-prev:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.place-to-visit .place-visit-slider .slick-next::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.place-to-visit .place-visit-slider .slick-next:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.place-to-visit .place-visit-slider .slick-next:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-pink.svg) no-repeat center
+}
+
+.place-to-visit .place-visit-slider .slick-prev:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-pink.svg) no-repeat center
+}
+
+.place-to-visit .place-visit-slider .slick-next:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-white.svg) no-repeat center
+}
+
+.place-to-visit .place-visit-slider .slick-prev:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-white.svg) no-repeat center
+}
+
+.things-to-do .thing-to-do-slider .visit-box {
+	border: 1px solid #e7e7e7;
+	border-radius: 3px
+}
+
+.things-to-do .thing-to-do-slider .visit-box figure img,
+.things-to-do .thing-to-do-slider .visit-box figure {
+	width: 100%;
+	border-radius: 3px 3px 0 0
+}
+
+.things-to-do .thing-to-do-slider .visit-box .detail-box {
+	padding: 25px;
+	float: left;
+	box-sizing: border-box;
+	width: 100%;
+	height: 210px;
+	display: flex;
+	flex-wrap: wrap
+}
+
+.things-to-do .thing-to-do-slider .visit-box h3 {
+	color: #3b404b;
+	font: 16px/26px SFProDisplay-Bold;
+	padding-bottom: 5px
+}
+
+.things-to-do .thing-to-do-slider .visit-box h3 a {
+	color: #3b404b
+}
+
+.things-to-do .thing-to-do-slider .visit-box p {
+	color: #585c66;
+	font: 15px/23px 'SFProDisplay-Regular'
+}
+
+.things-to-do .thing-to-do-slider .visit-box .tag-btn {
+	width: 100%;
+	float: left;
+	margin-top: 20px
+}
+
+.things-to-do .thing-to-do-slider .visit-box .tag-btn ul {
+	display: block
+}
+
+.things-to-do .thing-to-do-slider .visit-box .tag-btn ul li {
+	float: left;
+	margin-right: 5px
+}
+
+.things-to-do .thing-to-do-slider .visit-box .tag-btn ul li a {
+	color: #9d9fa5;
+	font: 13px/25px 'SFProDisplay-Bold';
+	padding: 0 15px;
+	border-radius: 25px;
+	border: 1px solid #e7e7e7;
+	display: block
+}
+
+.things-to-do .thing-to-do-slider .visit-box .tag-btn ul li.view-all {
+	float: right
+}
+
+.things-to-do .thing-to-do-slider .visit-box .tag-btn ul li.view-all a {
+	color: #ff6612;
+	font-size: 14px;
+	border: 0;
+	padding: 0;
+	font-family: 'SFProDisplay-Bold'
+}
+
+.things-to-do .thing-to-do-slider .slick-prev,
+.things-to-do .thing-to-do-slider .slick-next {
+	position: absolute;
+	right: 0;
+	top: -35px;
+	width: 38px;
+	height: 38px;
+	border: 1px solid #c4c4c4;
+	border-radius: 50%
+}
+
+.things-to-do .thing-to-do-slider .slick-prev {
+	right: 43px;
+	left: unset
+}
+
+.things-to-do .thing-to-do-slider .slick-next {
+	right: 0;
+	left: unset
+}
+
+.things-to-do .thing-to-do-slider .slick-prev::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.things-to-do .thing-to-do-slider .slick-prev:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.things-to-do .thing-to-do-slider .slick-next::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.things-to-do .thing-to-do-slider .slick-next:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.things-to-do .thing-to-do-slider .slick-next:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-pink.svg) no-repeat center
+}
+
+.things-to-do .thing-to-do-slider .slick-prev:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-pink.svg) no-repeat center
+}
+
+.things-to-do .thing-to-do-slider .slick-next:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-white.svg) no-repeat center
+}
+
+.things-to-do .thing-to-do-slider .slick-prev:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-white.svg) no-repeat center
+}
+
+.related-blog {
+	float: left;
+	width: 100%;
+	padding: 50px 0 0 0
+}
+
+.related-blog.blog-bg {
+	background: #fef9f4;
+	padding-bottom: 50px
+}
+
+.related-blog.blog-bg .blog-box {
+	background: #fff
+}
+
+.related-blog .container {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap
+}
+
+.related-blog .blog-box {
+	width: 32%;
+	float: left;
+	border: 1px solid #e7e7e7;
+	border-radius: 3px
+}
+
+.related-blog .blog-box figure {
+	height: 130px
+}
+
+.related-blog .blog-box figure img,
+.related-blog .blog-box figure {
+	width: 100%;
+	border-radius: 3px 3px 0 0
+}
+
+.related-blog .blog-box figure img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover
+}
+
+.related-blog .blog-box .detail {
+	padding: 25px
+}
+
+.related-blog .blog-box .detail span {
+	color: #9d9fa5;
+	font: 12px/15px SFProDisplay-Bold;
+	padding-bottom: 10px
+}
+
+.related-blog .blog-box .detail h3 {
+	color: #3b404b;
+	font: 17px/25px SFProDisplay-Bold
+}
+
+.related-blog .view-tours {
+	right: 0
+}
+
+.faq-whychoose {
+	width: 100%;
+	float: left;
+	padding: 35px 0
+}
+
+.overview-left .faq-whychoose {
+	padding: 30px 0 50px 0;
+	margin-top: 10px;
+	border-top: 2px solid #e7e7e7;
+	position: relative
+}
+
+.overview-left .faq-whychoose:before {
+	width: 30px;
+	height: 2px;
+	background: #ff6612;
+	left: 0;
+	top: -2px;
+	position: absolute;
+	content: "";
+	display: block
+}
+
+.faq-whychoose .faq {
+	width: 800px;
+	float: left
+}
+
+.faq-whychoose .faq h2 {
+	color: #3b404b;
+	font: 22px/26px 'sf_pro_displayheavy'
+}
+
+.faq-whychoose .faq a.load-more {
+	color: #ff6612;
+	float: left;
+	transition: all .3s;
+	position: relative;
+	margin-top: 25px;
+	font: 14px/38px 'SFProDisplay-Regular';
+	border: 1px solid #ff6612;
+	border-radius: 25px;
+	padding: 0 45px
+}
+
+.box-load {
+	width: 100%;
+	float: left;
+	position: relative
+}
+
+.box-load:before {
+	content: " ";
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: calc(100% - -18px);
+	background: rgba(0, 0, 0, 0) linear-gradient(rgba(255, 255, 255, 0) 0, rgba(255, 255, 255, 0.49) 22%, #fff 86%) repeat scroll 0 0;
+	width: 100%;
+	height: 100%
+}
+
+.faq-whychoose .faq a.load-more:hover {
+	background: #ff6612;
+	color: #fff
+}
+
+.faq-whychoose .why-choose,
+.overview .why-choose {
+	width: 395px;
+	float: right;
+	border: 1px solid #e7e7e7;
+	border-radius: 3px;
+	padding: 25px 0 0 0
+}
+
+.overview .why-choose {
+	margin-bottom: 30px
+}
+
+.faq-whychoose .why-choose h2,
+.overview .why-choose h2 {
+	color: #3b404b;
+	font: 22px/26px 'sf_pro_displayheavy';
+	padding: 0 0 25px 25px;
+	display: block;
+	border-bottom: 1px solid #e7e7e7
+}
+
+.faq-whychoose .why-choose ul li,
+.overview .why-choose ul li {
+	padding: 25px 35px 35px 90px;
+	display: block;
+	border-bottom: 1px solid #e7e7e7;
+	position: relative
+}
+
+.faq-whychoose .why-choose ul li:last-child,
+.overview .why-choose ul li:last-child {
+	border-bottom: 0
+}
+
+.faq-whychoose .why-choose ul li span,
+.overview .why-choose ul li span {
+	position: absolute;
+	left: 25px;
+	top: 27px
+}
+
+.faq-whychoose .why-choose ul li h3,
+.overview .why-choose ul li h3 {
+	color: #3b404b;
+	font: 16px/26px SFProDisplay-Bold;
+	padding-bottom: 15px
+}
+
+.faq-whychoose .why-choose ul li p,
+.overview .why-choose ul li p {
+	color: #585c66;
+	font: 15px/23px 'SFProDisplay-Regular'
+}
+
+.jammu-kashmir-review {
+	background: #fef9f4;
+	padding: 50px 0 0 0;
+	width: 100%;
+	float: left
+}
+
+.jammu-kashmir-review h2 {
+	color: #3b404b;
+	font: 22px/26px 'sf_pro_displayheavy'
+}
+
+.reviews-inner {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	margin-top: 80px
+}
+
+.review-box {
+	background: #fff;
+	border-radius: 40px;
+	padding: 50px 50px 30px 50px;
+	width: 48%;
+	position: relative;
+	margin-bottom: 80px
+}
+
+.review-box .date {
+	position: absolute;
+	left: 50px;
+	top: 55px;
+	color: #585c66;
+	font: 14px/20px SFProDisplay-Bold
+}
+
+.review-box .rating {
+	position: absolute;
+	right: 50px;
+	top: 55px;
+	text-align: center
+}
+
+.review-box .rating span {
+	display: block;
+	padding-bottom: 3px;
+	color: #585c66;
+	font: 14px/20px SFProDisplay-Bold
+}
+
+.review-box .rating img {
+	display: block
+}
+
+.review-box .user-pic {
+	position: absolute;
+	top: -50px;
+	left: 50%;
+	margin-left: -50px;
+	border: 21px solid #fff;
+	border-radius: 100%
+}
+
+.review-box .user-pic img {
+	border-radius: 100%
+}
+
+.review-box .text-area {
+	margin-top: 70px;
+	text-align: center
+}
+
+.review-box .text-area h3 {
+	color: #3b404b;
+	font: 20px/30px SFProDisplay-Bold
+}
+
+.review-box .text-area h4 {
+	color: #ff6612;
+	font: 16px/20px SFProDisplay-Bold;
+	padding-bottom: 25px
+}
+
+.review-box .text-area p {
+	color: #585c66;
+	font: 15px/23px 'SFProDisplay-Regular';
+	padding: 0 70px
+}
+
+.tranding-holiday.dest {
+	background: #fef9f4;
+	margin-top: 50px
+}
+
+.tranding-holiday.theme {
+	padding-top: 0;
+	margin-top: 50px
+}
+
+.tranding-holiday.places-to-visit {
+	padding-top: 0
+}
+
+.popular-related-destinations {
+	width: 100%;
+	float: left;
+	padding: 0
+}
+.popular-related-destinations.padd-top{padding-top: 30px;}
+.popular-related-destinations h2 {
+	color: #3b404b;
+	font: 22px/26px'sf_pro_displayheavy'
+}
+
+.popular-related-destinations .slide-box {
+	width: 100%;
+	float: left;
+	display: flex;
+	justify-content: space-between;
+	margin-top: 30px;margin-bottom: 30px;
+}
+
+.popular-related-destinations .slide-box .list-box {
+	width: 19%
+}
+
+.popular-related-destinations .slide-box .list-box figure {
+	position: relative;
+	display: flex;
+	border-radius: 3px;
+	float: left
+}
+
+.popular-related-destinations .slide-box .list-box figure img {
+	width: 100%;
+	border-radius: 3px
+}
+
+.popular-related-destinations .slide-box .list-box figure figcaption {
+	position: absolute;
+	border-radius: 3px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	text-align: center
+}
+
+.popular-related-destinations .slide-box .list-box figure figcaption a {
+	display: flex;
+	transition: background-color 400ms linear;
+	border-radius: 3px;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 100%;
+	color: #fff
+}
+
+.pad-top {
+	padding-top: 50px
+}
+
+.popular-related-destinations .slide-box .list-box figure figcaption a span {
+	font-family: 'SFProDisplay-Medium';
+	font-size: 12px;
+	line-height: 17px;
+	border-radius: 60px;
+	color: #fff;
+	border: 1px solid #fff;
+	padding: 5px 18px
+}
+
+.popular-related-destinations .slide-box .list-box figure figcaption a span:hover {
+	background: #ff6612;
+	color: #fff;
+	border: 1px solid #ff6612
+}
+
+.travel-by-guide {
+	width: 100%;
+	float: left;
+	padding: 50px 0 50px 0
+}
+
+.travel-by-guide h2 {
+	color: #1f1c30;
+	font: 22px/26px 'sf_pro_displayheavy';
+	padding-bottom: 25px
+}
+
+.travel-by-guide .travel-guide-box {
+	width: 100%;
+	float: left
+}
+
+.travel-by-guide .travel-guide-box .guide-box {
+	float: left;
+	margin-right: 25px
+}
+
+.travel-by-guide .travel-guide-box .guide-box figure {
+	position: relative
+}
+
+.travel-by-guide .travel-guide-box .guide-box figure figcaption {
+	position: absolute;
+	color: #fff;
+	font: 17px/25px SFProDisplay-Bold;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center
+}
+
+.travel-by-guide .travel-guide-box .guide-box figure a {
+	border-radius: 3px
+}
+
+.fig {
+	text-align: center
+}
+
+.fig h3 {
+	padding-bottom: 5px;
+	text-shadow: 2px 1px 2px #3b404b
+}
+
+.overview {
+	float: left;
+	width: 100%;
+	padding: 50px 0 0 0
+}
+.overview-main-s {
+    float: left;
+    width: 100%;
+}
+#main-sticky-2.overview {
+    padding: 8px 0;
+    margin-bottom: 0;
+    position: sticky;
+    top: 0;
+    z-index: 9;
+    background: #fff;
+}
+.overview h2 {
+	color: #3b404b;
+	font: 22px/26px 'sf_pro_displayheavy'
+}
+
+.overview-left {
+	width: 800px;
+	float: left;
+	margin-left: 0
+}
+.overview-left ul li {
+    color: #585c66;
+    font: 15px/23px 'SFProDisplay-Regular';
+    position: relative;
+    padding-left: 15px;
+    padding-bottom: 10px;
+}
+.overview-left ul li:after {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: #ff6612;
+    content: '';
+    border-radius: 50%;
+    left: 0;
+    top: 8px;
+}
+.section {
+    float: left;
+    width: 100%;
+}
+.section h2 {
+	font: 22px/26px 'sf_pro_displayheavy';
+	color: #3b404b;
+	padding: 25px 0;
+	border-top: 2px solid #e7e7e7;
+	position: relative
+}
+
+.section h2:before {
+	width: 30px;
+	height: 2px;
+	background: #ff6612;
+	left: 0;
+	top: -2px;
+	position: absolute;
+	content: "";
+	display: block
+}
+
+.overview-left p {
+	padding-bottom: 16px;
+	color: #585c66;
+	font: 15px/23px 'SFProDisplay-Regular'
+}
+
+.overview-left span.show {
+	color: #ff6612;
+	float: left;
+	margin-top: 0;
+	font: 14px/38px 'SFProDisplay-Regular';
+	border: 1px solid #ff6612;
+	border-radius: 25px;
+	padding: 0 45px;
+	margin-bottom: 25px;
+	cursor: pointer;
+	transition: all .3s
+}
+
+.overview-left span.show:hover {
+	background: #ff6612;
+	color: #fff
+}
+
+#sidebar {
+	width: 393px;
+	float: right;
+	padding: 25px 25px 30px 25px;
+	border: 1px solid #e7e7e7;
+	border-radius: 3px;
+	background: #fff;
+	text-align: center
+}
+
+#sidebar.show-this-div {
+	position: fixed;
+	margin-left: 892px;
+	top: 100px
+}
+
+#sidebar img {
+	margin: 0 auto 10px auto;
+	display: block;
+	width: 80px
+}
+
+#sidebar h2 {
+	color: #1f1c30;
+	font: 25px/35px SFProDisplay-Bold;
+	margin-bottom: 10px
+}
+
+#sidebar p {
+	color: #585c66;
+	font: 16px/25px 'SFProDisplay-Regular';
+	padding: 0 50px
+}
+
+#sidebar .booking {
+	width: 100%;
+	float: left;
+	text-align: left;
+	margin-top: 20px
+}
+
+#sidebar .booking .terror,
+#sidebar .booking .ferror,
+#sidebar .booking .nerror,
+#sidebar .booking .eerror,
+#sidebar .booking .merror,
+#sidebar .booking .derror {
+	color: #ff6612;
+	font: 12px/12px SFProDisplay-Bold;
+	padding-top: 8px
+}
+
+#sidebar .booking .form-group textarea {
+	border: 1px solid #e7e7e7;width: 100%;
+	padding: 5px;
+	font: 15px/18px 'SFProDisplay-Medium';
+	color: #585c66;
+}
+
+#sidebar .booking .form-group {
+	width: 100%;
+	margin-bottom: 8px;
+	position: relative;
+	float: left;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between
+}
+
+#sidebar .booking .form-group label {
+	width: 100%;
+	margin-bottom: 5px;
+	float: left;
+	color: #585c66;
+	font: 14px/25px SFProDisplay-Bold
+}
+
+#sidebar .booking .form-group input,
+#sidebar .booking .form-group select {
+	width: 100%;
+	border: 1px solid #e7e7e7;
+	font: 15px/42px 'SFProDisplay-Medium';
+	color: #585c66;
+	height: 42px;
+	padding: 0 15px;
+	border-radius: 0
+}
+
+#sidebar .booking .form-group .form-half #datepicker {
+	background: url(../image/calender.svg)no-repeat right 10px top 10px
+}
+
+#sidebar .booking .form-group #email {
+	background: url(../image/email.svg)no-repeat right 10px top 10px
+}
+
+#sidebar .booking .form-group #contact {
+	background: url(../image/mobile.svg)no-repeat right 10px top 7px
+}
+
+#sidebar .booking .form-group input.place {
+	padding-right: 50px
+}
+
+#sidebar .booking .form-group select {
+	-moz-appearance: none;
+	-webkit-appearance: none
+}
+
+#sidebar .booking .form-group .form-half {
+	width: 48%;
+	float: left;
+	position: relative
+}
+
+#sidebar .booking .form-group .form-half img {
+	position: absolute;
+	right: 15px;
+	bottom: 10px;
+	margin: 0;
+	width: auto
+}
+
+#sidebar .booking .form-group .form-half:last-child {
+	float: right
+}
+
+#sidebar .booking .form-group .form-half:last-child img {
+	bottom: 18px;
+	width: auto
+}
+
+#sidebar .booking .form-group button.submit {
+	background: #ff6612;
+	width: 100%;
+	height: 42px;
+	text-transform: capitalize;
+	border: 0;
+	font: 17px/42px SFProDisplay-Bold;
+	color: #fff;
+	text-align: center
+}
+
+#sidebar .booking .form-group img {
+	position: absolute;
+	right: 15px;
+	bottom: 13px;
+	margin: 0;
+	width: auto
+}
+
+.travel-stories {
+	width: 100%;
+	padding: 25px 0 0 0;
+	float: left
+}
+
+.travel-stories .accordion-container.accordion-container-3 .ac-a ul {
+	list-style: none;
+	width: 100%;
+	display: flex;
+	padding: 25px 0
+}
+
+.travel-stories .accordion-container.accordion-container-3 .ac-a ul li {
+	width: auto;
+	float: left;
+	margin-right: 50px
+}
+
+.travel-stories .accordion-container.accordion-container-3 .ac-a ul li:after {
+	display: none
+}
+
+.travel-stories .accordion-container.accordion-container-3 .ac-a ul li span {
+	display: block;
+	color: #585c66;
+	font: 17px/27px SFProDisplay-Bold
+}
+
+.sticky-div {
+	padding: 0 0 10px 0;
+	width: 100%;
+	float: left
+}
+
+.where-to-stay {
+	float: left;
+	width: 100%
+}
+
+.where-to-stay p {
+	padding-bottom: 16px;
+	color: #585c66;
+	font: 15px/23px 'SFProDisplay-Regular'
+}
+
+#main-sticky.overview {
+	padding-top: 15px
+}
+
+#main-sticky-2.overview ul.scroll-list {
+	margin-top: 5px;
+	margin-bottom: 10px;
+	float: left;
+	width: 100%
+}
+
+#main-sticky-2.overview ul.scroll-list li {
+	border: 1px solid #e7e7e7;
+	float: left;
+	margin-right: 8px;
+	line-height: 35px;
+	font-size: 14px;
+	color: #585c66;
+	border-radius: 25px
+}
+
+#main-sticky-2.overview ul.scroll-list li.active {
+	background: #ff6612;
+	color: #fff
+}
+
+#main-sticky-2.overview ul.scroll-list li.active a {
+	color: #fff
+}
+
+#main-sticky-2.overview ul.scroll-list li a.active {
+	background: #ff6612;
+	color: #fff
+}
+
+#main-sticky-2.overview ul.scroll-list li a.active {
+	color: #fff
+}
+
+#main-sticky-2.overview ul.scroll-list li a {
+	color: #585c66;
+	padding: 0 15px;
+	display: block;
+	border-radius: 25px;
+	font-family: 'SFProDisplay-Medium';
+	font-size: 13px
+}
+
+#main-sticky-2.overview ul.scroll-list li a:hover {
+	background: #ff6612;
+	color: #fff;
+	border-radius: 25px
+}
+
+/*#main-sticky-2.overview {
+	width: 100%;
+	top: 0;
+	left: 0;
+	float: left;
+	z-index: 99;
+	background: #fff;
+	padding: 15px 0;
+	position: sticky;
+	top: 0
+}*/
+
+/*#main-sticky-2.overview.sticky-2 {
+	position: sticky;
+	box-shadow: 0 0 20px 0 rgba(0, 0, 0, .1);
+	-moz-box-shadow: 0 0 20px 0 rgba(0, 0, 0, .1);
+	-webkit-box-shadow: 0 0 20px 0 rgba(0, 0, 0, .1)
+}*/
+
+#accordion-show-first.accordion-container-3 .ac-q {
+	border-bottom: 1px solid #e7e7e7;
+	min-height: 104px;
+	padding: 0 100px 0 0;
+	display: flex;
+	align-items: center
+}
+
+#accordion-show-first.accordion-container-3 .ac-q span {
+	line-height: 104px
+}
+
+#accordion-show-first.accordion-container-3 .ac-q {
+	color: #3e3f54;
+	font: 16px/28px SFProDisplay-Bold
+}
+
+#accordion-show-first.accordion-container-3 .ac {
+	border: 1px solid #e7e7e7;
+	margin-bottom: 25px;
+	border-radius: 3px
+}
+
+#accordion-show-first.accordion-container-3 .ac-q span {
+	width: 111px;
+	text-align: center;
+	border-right: 1px solid #e7e7e7;
+	position: relative;
+	top: 0
+}
+
+#accordion-show-first.accordion-container-3 .ac-a img {
+	margin-bottom: 35px;
+	display: block
+}
+
+#accordion-show-first.accordion-container-3 .ac-a p {
+	padding: 0 50px 0 0
+}
+
+#accordion-show-first.accordion-container-3 .ac-a a {
+	color: #ff6612;
+	font: 17px/27px SFProDisplay-Bold;
+	padding: 25px 0;
+	float: left;
+	text-transform: capitalize
+}
+
+#accordion-show-first.accordion-container-3 .ac-q:after {
+	top: 45%;
+	right: 20px
+}
+
+.show-more-content {
+	display: none
+}
+
+.resp-tabs-container12 .tranding-destination-row {
+	margin: 0
+}
+
+.place-to-visit.tanding-padding-top {
+	padding-top: 0
+}
+
+.moretext {
+	display: none
+}
+
+.overview-left span.moreless-button {
+	color: #ff6612;
+	float: left;
+	margin-top: 0;
+	font: 14px/38px 'SFProDisplay-Regular';
+	border: 1px solid #ff6612;
+	border-radius: 25px;
+	padding: 0 45px;
+	margin-bottom: 25px;
+	cursor: pointer;
+	transition: all .3s
+}
+
+.inner-banner-outer {
+	float: left;
+	width: 100%;
+	padding-top: 0
+}
+
+.inner-left-jammu {
+	width: 661px;
+	float: left;
+	line-height: 0
+}
+
+.inner-left-jammu {
+	position: relative;
+	z-index: -1
+}
+
+.inner-left-jammu:after {
+	content: " ";
+	position: absolute;
+	display: block;
+	width: 95px;
+	height: 100%;
+	top: 0;
+	right: 0;
+	z-index: 1;
+	background: #FFf;
+	transform-origin: bottom left;
+	-ms-transform: skew(-30deg, 0deg);
+	-webkit-transform: skew(-30deg, 0deg);
+	transform: skew(-9deg, 0)
+}
+
+.inner-right-jammu {
+	display: block;
+	overflow: hidden;
+	padding-left: 58px;
+	padding-top: 22px
+}
+
+.inner-right-details {
+	float: left;
+	width: 100%;
+	padding-top: 30px
+}
+
+.inner-right-details h1 {
+	font-style: normal;
+	font-weight: 900;
+	font-size: 45px;
+	line-height: 55px;
+	color: #3b404b;
+	font-family: 'Lato', sans-serif;
+	padding-bottom: 15px
+}
+
+.inner-right-details p {
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	line-height: 25px;
+	color: #585c66
+}
+
+.inner-right-slider {
+	width: 830px;
+	float: left;
+	padding-bottom: 40px
+}
+
+.inner-right-slider.slick-initialized .slick-slide {
+	padding-top: 40px;
+	margin-right: 10px;
+	margin-left: 10px;
+	padding-bottom: 20px
+}
+
+.hill-station-box {
+	float: left;
+	width: 252px;
+	padding: 51px 27px;
+	position: relative
+}
+
+.hill-stations-hv {
+	box-shadow: 0 0 10px rgba(98, 99, 124, 0.1);
+	border-radius: 15px;
+	position: absolute;
+	height: 100%;
+	width: 100%;
+	left: 0;
+	top: 0;
+	transform: skew(-5deg)
+}
+
+.hill-stations-details {
+	position: relative;
+	z-index: 1
+}
+
+.hill-stations-details h4 {
+	font-style: normal;
+	font-weight: 900;
+	font-size: 14px;
+	line-height: 25px;
+	color: #3e3f54;
+	font-family: SFProDisplay-Bold;
+	padding-bottom: 5px
+}
+
+.hill-stations-details p {
+	font-style: normal;
+	font-weight: normal;
+	font-size: 15px;
+	line-height: 23px;
+	color: #62637c;
+	font-family: 'SFProDisplay-Regular';
+	padding-left: 0
+}
+
+.hill-icone {
+	position: absolute;
+	top: -28px;
+	right: -5px
+}
+
+.hill-icone img {
+	width: 35px
+}
+
+.inner-right-slider .slick-next {
+	left: 50px
+}
+
+.inner-right-slider .slick-prev,
+.inner-right-slider .slick-next {
+	top: unset;
+	bottom: -10px;
+	height: 38px;
+	width: 38px;
+	border: 1px solid #c4c4c4;
+	border-radius: 50%
+}
+
+.inner-right-slider .slick-prev {
+	left: 5px
+}
+
+.inner-right-slider .slick-prev,
+.inner-right-slider .slick-next {
+	top: unset;
+	bottom: -18px;
+	height: 38px;
+	width: 38px;
+	border: 1px solid #c4c4c4;
+	border-radius: 50%;
+	z-index: 9
+}
+
+.inner-right-slider .slick-prev::before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	background: url(../image/small-left-arrow-pink.svg) no-repeat center;
+	display: block;
+	opacity: 1
+}
+
+.inner-right-slider .slick-prev::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.inner-right-slider .slick-next::before {
+	content: '';
+	background: url(../image/small-right-arrow-pink.svg) no-repeat center;
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1
+}
+
+.inner-right-slider .slick-next::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.inner-right-slider .slick-prev:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-white.svg) no-repeat center
+}
+
+.inner-right-slider .slick-prev:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.inner-right-slider .slick-next:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-white.svg) no-repeat center
+}
+
+.inner-right-slider .slick-next:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.nav-toggle {
+	color: #ff6612;
+	float: left;
+	margin-top: 0;
+	font: 14px/38px 'SFProDisplay-Regular';
+	border: 1px solid #ff6612;
+	border-radius: 25px;
+	padding: 0 45px;
+	margin-bottom: 25px;
+	cursor: pointer;
+	transition: all .3s;
+	background: transparent
+}
+
+.jammu-kashmir-best-overview {
+	float: left;
+	clear: left;
+	width: 100%;
+	background: #42485a
+}
+
+.jammu-kashmir-container {
+	max-width: 1005px;
+	margin: 0 auto
+}
+
+.jammu-kashmir-container.sticky {
+	position: fixed;
+	top: 0;
+	width: 100%;
+	background-color: #fff;
+	z-index: 11;
+	box-shadow: 0 0 20px 0 rgba(0, 0, 0, .1);
+	-moz-box-shadow: 0 0 20px 0 rgba(0, 0, 0, .1);
+	-webkit-box-shadow: 0 0 20px 0 rgba(0, 0, 0, .1);
+	border: transparent;
+	max-width: 100%
+}
+
+.jammu-kashmir-container.sticky ul {
+	margin-top: 0;
+	border-radius: unset
+}
+
+.site-map-outer {
+	max-width: 1005px;
+	margin: 0 auto
+}
+
+.jammu-kashmir-container ul {
+	background: #fff;
+	box-shadow: 0 0 20px rgba(98, 99, 124, 0.2);
+	border-radius: 70px;
+	float: left;
+	width: 100%;
+	text-align: center;
+	margin-top: -32px;
+	position: relative
+}
+
+.jammu-kashmir-container ul li {
+	display: inline-block;
+	padding: 20px 10px
+}
+
+.jammu-kashmir-container ul li a {
+	padding: 0 15px;
+	font-style: normal;
+	font-weight: 900;
+	font-size: 15px;
+	line-height: 25px;
+	color: #62637c;
+	font-family: 'Lato', sans-serif
+}
+
+.jammu-kashmir-container ul li a:hover {
+	color: #ff6612
+}
+
+.site-map-outer ul {
+	float: left;
+	width: 100%;
+	padding-top: 50px;
+	padding-bottom: 40px
+}
+
+.site-map-outer ul li {
+	float: left;
+	width: 25%;
+	padding-right: 40px;
+	position: relative;
+	padding-left: 50px
+}
+
+.site-map-outer ul li:last-child {
+	padding-right: 0
+}
+
+.site-map-outer ul li:first-child {
+	padding-left: 0
+}
+
+.site-map-outer ul li:first-child:after {
+	display: none
+}
+
+.site-map-outer ul li:nth-child(2):after {
+	display: none
+}
+
+.site-map-outer ul li:after {
+	background: #686c78;
+	position: absolute;
+	left: 0;
+	top: 0;
+	content: '';
+	height: 43px;
+	width: 2px
+}
+
+.site-map-box {
+	background: url(../image/map-bg.png) no-repeat;
+	height: 55px;
+	border-radius: 3px;
+	text-align: center;
+	padding: 10px 0
+}
+
+.site-map-box a {
+	text-align: center;
+	background: #ff6612;
+	padding: 4px 17px;
+	display: inline-block;
+	border-radius: 3px;
+	font-weight: 900;
+	font-size: 14px;
+	line-height: 25px;
+	text-align: center;
+	color: #fff;
+	font-family: 'Lato', sans-serif;
+	border: 1px solid #ff6612
+}
+
+.clander-icone {
+	float: left
+}
+
+.ideal-icone {
+	float: left
+}
+
+.visa-icone {
+	float: left
+}
+
+.clander-best {
+	padding-left: 18px;
+	overflow: hidden;
+	display: block
+}
+
+.ideal-duration-bx {
+	padding-left: 18px;
+	overflow: hidden;
+	display: block
+}
+
+.visa-details {
+	padding-left: 18px;
+	overflow: hidden;
+	display: block
+}
+
+.site-map-outer ul li label {
+	font-style: normal;
+	font-weight: 900;
+	font-size: 15px;
+	line-height: 25px;
+	color: #fff;
+	font-family: 'Lato', sans-serif
+}
+
+.site-map-outer ul li p {
+	font-weight: normal;
+	font-size: 14px;
+	line-height: 20px;
+	color: #fff;
+	font-family: 'SFProDisplay-Regular'
+}
+
+.inner-banner .breadcrumb ul li.active a {
+	color: #ff6612
+}
+
+.jammu-kashmir-overview-outer {
+	padding: 35px 0 0;
+	float: left;
+	width: 100%
+}
+
+.jammu-kashmir-overview-outer-visit {
+	width: 100%;
+	float: left;
+	padding: 50px 0
+}
+
+.jammu-kashmir-overview-outer-visit.places-to-visit {
+	padding-bottom: 0
+}
+
+.jammu-kashmir-overview {
+	padding-bottom: 35px;
+	/*border-bottom: 1px solid #e7e7e7*/
+}
+
+.jammu-kashmir-overview-best {
+	float: left;
+	width: 100%;
+	padding-bottom: 50px
+}
+
+.jammu-kashmir-overview-best.border-bottom {
+	padding-bottom: 20px;
+	border-bottom: 1px solid #e7e7e7
+}
+
+.jammu-kashmir-best-overview-visit {
+	float: left;
+	width: 100%;
+	margin-top: 50px;
+	border: 1px solid #f0f0f0
+}
+
+.jammu-kashmir-container-visit {
+	float: left;
+	width: 100%
+}
+
+.jammu-kashmir-container-visit.sticky {
+	position: fixed;
+	top: 0;
+	width: 100%;
+	background-color: #fff;
+	z-index: 11;
+	box-shadow: 0 0 20px 0 rgba(0, 0, 0, .1);
+	-moz-box-shadow: 0 0 20px 0 rgba(0, 0, 0, .1);
+	-webkit-box-shadow: 0 0 20px 0 rgba(0, 0, 0, .1);
+	border: transparent;
+	max-width: 100%
+}
+
+.jammu-kashmir-container-visit.sticky ul {
+	margin-top: 0;
+	border-radius: unset
+}
+
+.jammu-kashmir-container-visit ul {
+	background: #fff;
+	float: left;
+	width: 100%
+}
+
+.jammu-kashmir-container-visit ul li {
+	display: inline-block;
+	padding: 20px 10px
+}
+
+.jammu-kashmir-container-visit ul li a {
+	padding: 0 15px;
+	font-style: normal;
+	font-weight: 900;
+	font-size: 13px;
+	line-height: 25px;
+	color: #62637c;
+	font-family: 'Lato', sans-serif
+}
+
+.best-time-to-visit {
+	float: left;
+	width: 100%;
+	padding-top: 30px
+}
+
+.best-time-to-visit h2 {
+	color: #3b404b;
+	font-size: 22px;
+	font-family: 'sf_pro_displayheavy';
+	line-height: 26px;
+	padding-bottom: 15px
+}
+
+.jammu-kashmir-container-visit ul .be-active {
+	border-bottom: 2px solid #ff6612;
+	background: #f2f2f2
+}
+
+.jammu-kashmir-overview-best ul {
+	float: left;
+	width: 100%;
+	padding: 12px 13px;
+	margin-bottom: 15px
+}
+
+.jammu-kashmir-overview-best ul .m-active {
+	color: #b2b2b2
+}
+.jammu-kashmir-overview-best .ul-100 li{width: 100%;padding-bottom: 10px;}
+.jammu-kashmir-overview-best li {
+	width: 25%;
+	float: left;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 15px;
+	line-height: 23px;
+	color: #62637c;
+	font-family: 'SFProDisplay-Regular';	
+	position: relative
+}
+
+.jammu-kashmir-overview-best li:before {
+	content: "";
+	position: absolute;
+	width: 5px;
+	height: 5px;
+	background: #ff6612;
+	border-radius: 50%;
+	top: 9px;
+	left: -13px
+}
+
+.best-time-to-visit-div {
+	float: left;
+	width: 100%;
+	margin-top: 30px
+}
+
+.best-time-to-visit-div-in {
+	padding-left: 50px
+}
+
+.jammu-kashmir-overview h3,
+.jammu-kashmir-overview-best h3 {
+	color: #3b404b;
+	font-size: 22px;
+	font-family: 'SFProDisplay-Bold';
+	line-height: 26px;
+	padding-bottom: 25px
+}
+
+.jammu-kashmir-overview-best h3 {
+	padding-bottom: 15px
+}
+.jammu-kashmir-overview h2, .jammu-kashmir-overview-best h2 {
+    color: #3b404b;
+    font-size: 22px;
+    font-family: 'sf_pro_displayheavy';
+    line-height: 26px;
+    padding-bottom: 25px;
+}
+.jammu-kashmir-overview p,
+.jammu-kashmir-overview-best p {
+	font-style: normal;
+	font-weight: normal;
+	font-size: 15px;
+	line-height: 23px;
+	color: #62637c;
+	font-family: 'SFProDisplay-Regular';
+	padding-bottom: 16px
+}
+.jammu-kashmir-overview ul li{position: relative;padding-left: 50px;}
+.jammu-kashmir-overview ul li::after {
+    position: absolute;
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #f45c00;
+    left: 35px;
+    top: 9px;
+}
+.jammu-kashmir-overview td {
+    border: 1px solid #eee;
+    padding:5px 15px;
+}
+.jammu-kashmir-overview td p{
+    padding:0px;
+}
+.jammu-kashmir-overview-best h4 {
+	color: #3b404b;
+	font-size: 22px;
+	font-family: 'sf_pro_displayheavy';
+	line-height: 26px;
+	padding-top: 25px
+}
+
+.jammu-kashmir-overview .toggle-active,
+.jammu-kashmir-overview-best .toggle-active {
+	font-style: normal;
+	font-weight: bold;
+	font-size: 15px;
+	line-height: 25px;
+	color: #ff6612;
+	font-family: 'Lato', sans-serif;
+	background: url(../image/read-more.png) no-repeat 100% 11px;
+	border: 0;
+	padding-right: 15px;
+	cursor: pointer
+}
+
+.best-time-to-visit-div-in .toggle-active {
+	background-position-y: 7px
+}
+
+.jammu-kashmir-overview-outer .view-tours {
+	right: 0
+}
+
+.populer-tourist-destination {
+	padding: 35px 0 0
+}
+
+.populer-tourist-destination-row {
+	clear: left;
+	margin-left: -11px;
+	margin-right: -11px
+}
+
+.populer-bx {
+	width: 265px;
+	float: left;
+	padding: 0 11px
+}
+
+.populer-bx figure {
+	position: relative
+}
+
+.populer-bx figure img {
+	max-width: 100%;
+	border-radius: 3px
+}
+
+.populer-bx figure figcaption {
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%
+}
+
+.populer-fig h3 {
+	font-family: 'SFProDisplay-Bold';
+	font-style: normal;
+	font-weight: bold;
+	font-size: 18px;
+	line-height: 20px;
+	text-transform: capitalize;
+	color: #fff;
+	text-shadow: 1px 1px 0 #403e4d;
+	text-align: center;
+	padding-bottom: 10px
+}
+
+.populer-fig span {
+	background: #fff;
+	border-radius: 60px;
+	font-family: 'SFProDisplay-Bold';
+	font-style: normal;
+	font-weight: bold;
+	font-size: 12px;
+	line-height: 14px;
+	text-transform: capitalize;
+	color: #918f9b;
+	padding: 4px 10px
+}
+
+.fig-one h3 {
+	padding-bottom: 0
+}
+
+.populer-bxx figure a {
+	display: flex;
+	border-radius: 3px;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 100%;
+	color: #fff;
+	-webkit-transition: background-color 400ms linear;
+	-moz-transition: background-color 400ms linear;
+	-o-transition: background-color 400ms linear;
+	-ms-transition: background-color 400ms linear;
+	transition: background-color 400ms linear;
+	background: transparent;
+	border-radius: 3px
+}
+
+.populer-bxx figure a:hover {
+	background-color: rgba(0, 0, 0, 0.6)
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-prev {
+	right: 43px;
+	left: unset
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-prev,
+.populer-tourist-destination .populer-tourest-slider .slick-next {
+	position: absolute;
+	right: 0;
+	top: -35px;
+	width: 38px;
+	height: 38px;
+	border: 1px solid #c4c4c4;
+	border-radius: 50%
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-next {
+	right: 0;
+	left: unset
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-prev::before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-pink.svg) no-repeat center
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-prev::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-next::before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-pink.svg) no-repeat center
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-next::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-prev {
+	right: 43px;
+	left: unset
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-prev:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-white.svg) no-repeat center
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-prev:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-next:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-white.svg) no-repeat center
+}
+
+.populer-tourist-destination .populer-tourest-slider .slick-next:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.best-time-visit-outer {
+	float: left;
+	width: 100%;
+	padding: 35px 0 0
+}
+
+.best-time-visit-outer .heading-h2 .view-tours {
+	right: 0
+}
+
+.best-time-visit-main {
+	float: left;
+	width: 100%;
+	padding-bottom: 20px
+}
+
+.best-box {
+	float: left;
+	width: 33.33%;
+	padding-right: 75px
+}
+
+.best-visit-ico {
+	float: left
+}
+
+.best-visit-details {
+	overflow: hidden;
+	display: block;
+	padding-left: 16px
+}
+
+.best-visit-details h4 {
+	font-style: normal;
+	font-weight: bold;
+	font-size: 16px;
+	line-height: 20px;
+	text-transform: capitalize;
+	color: #403e4d;
+	font-family: 'Lato', sans-serif;
+	padding-bottom: 15px
+}
+
+.best-visit-details p {
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	line-height: 21px;
+	color: #403e4d;
+	font-family: 'Lato', sans-serif
+}
+
+.how-to-reach-outer {
+	float: left;
+	width: 100%;
+	padding: 35px 0 0
+}
+
+.how-to-reach-outer.dest {
+	background: #fef9f4;
+	margin-top: 30px;
+	padding-bottom: 30px;
+	margin-bottom: 30px
+}
+
+.how-reach-main {
+	padding: 20px 0 0;
+	float: left;
+	width: 100%
+}
+
+.how-rach-bx {
+	width: 33.33%;
+	float: left;
+	padding-top: 15px;
+	padding-bottom: 20px
+}
+
+.how-ico {
+	float: left
+}
+
+.how-details-bx {
+	overflow: hidden;
+	display: block;
+	padding-right: 50px;
+	padding-left: 20px
+}
+
+.how-details-bx h4 {
+	font-weight: bold;
+	font-size: 16px;
+	line-height: 20px;
+	text-transform: capitalize;
+	color: #403e4d;
+	font-family: 'Lato', sans-serif;
+	padding-bottom: 15px
+}
+
+.how-details-bx p {
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	line-height: 21px;
+	color: #403e4d;
+	font-family: 'Lato', sans-serif
+}
+
+.jammu-kashmir-overview-map,
+.jammu-kashmir-overview-map-main {
+	width: 100%;
+	float: left
+}
+
+.jammu-kashmir-overview-map-main {
+	padding-bottom: 30px
+}
+
+.jammu-kashmir-overview-map-l {
+	float: left;
+	width: 100%
+}
+
+.jammu-kashmir-overview-map-l img {
+	width: 100%
+}
+
+.jammu-kashmir-overview-map-l #tmi-main-map {
+	width: 58%
+}
+
+.jammu-kashmir-overview-map-l .attractions {
+	width: 38%;
+	padding: 0
+}
+
+.jammu-kashmir-attraction-in-l figure img {
+	width: 100%;
+	height: 100%;
+	border-radius: 3px
+}
+
+.jammu-kashmir-overview-map-l .attractions .title,
+.jammu-kashmir-overview-map-main-about h2 {
+	font-style: normal;
+	font-weight: 900;
+	font-size: 22px;
+	line-height: 25px;
+	color: #38404f;
+	font-family: 'Lato', sans-serif;
+	padding: 15px 0 10px 0
+}
+
+.jammu-kashmir-overview-map-main-about p {
+	color: #62637c;
+	font-size: 15px;
+	font-family: 'SFProDisplay-Regular';
+	line-height: 23px
+}
+
+.jammu-kashmir-overview-map-r ul {
+	float: left;
+	width: 100%;
+	padding: 20px 0
+}
+
+.jammu-kashmir-overview-map-l .attractions .destinationsList .infowindow-li .itemTitle {
+	padding-bottom: 6px;
+	color: #62637c;
+	font-size: 18px;
+	font-family: 'SFProDisplay-Regular'
+}
+
+.jammu-kashmir-overview-map-r ul li a {
+	color: #62637c
+}
+
+.jammu-kashmir-overview-map-r ul li img {
+	display: inline;
+	vertical-align: middle;
+	margin-right: 5px
+}
+
+.jammu-kashmir-overview-map-main-about {
+	float: left;
+	width: 100%;
+	padding: 25px 0
+}
+
+.main-attraction-div {
+	float: left;
+	width: 100%;
+	background: #fbfbfb
+}
+
+.jammu-kashmir-attraction-main {
+	float: left;
+	width: 100%
+}
+
+.jammu-kashmir-attraction-in {
+	float: left;
+	width: 100%
+}
+
+.jammu-kashmir-attraction-in ul {
+	width: 100%;
+	float: left;
+	padding: 0 0 10px 0
+}
+
+.jammu-kashmir-attraction-in ul li {
+	display: inline;
+	float: left;
+	margin-right: 10px;
+	font-family: 'SFProDisplay-Regular';
+	color: #918f9b;
+	font-size: 12px
+}
+
+.jammu-kashmir-attraction-in ul li img {
+	margin-right: 5px
+}
+
+.jammu-kashmir-attraction-in ul li span {
+	position: relative;
+	padding-left: 15px
+}
+
+.jammu-kashmir-attraction-in ul li span:before {
+	position: absolute;
+	content: '';
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+	background: #ff6612;
+	top: 5px;
+	left: 0
+}
+
+.jammu-kashmir-attraction-in-l {
+	float: left;
+	width: 65%
+}
+
+.jammu-kashmir-attraction-in-l .slick-prev,
+.jammu-kashmir-attraction-in-l .slick-next {
+	top: 50%;
+	width: 38px;
+	height: 38px;
+	bottom: unset;
+	z-index: 9;
+	transform: inherit;
+	border: 1px solid #ff6612;
+	border-radius: 50%
+}
+
+.jammu-kashmir-attraction-in-l .slick-prev::before {
+	background: url(../image/small-left-arrow-pink.svg) no-repeat center;
+	width: 38px;
+	height: 38px;
+	content: '';
+	display: block
+}
+
+.jammu-kashmir-attraction-in-l .slick-next::before {
+	background: url(../image/small-right-arrow-pink.svg) no-repeat center;
+	width: 38px;
+	height: 38px;
+	content: '';
+	display: block
+}
+
+.jammu-kashmir-attraction-in-l .slick-prev {
+	left: 25px
+}
+
+.jammu-kashmir-attraction-in-l .slick-next {
+	right: 25px
+}
+
+.jammu-kashmir-attraction-in h1 {
+	color: #38404f;
+	font-family: Lato;
+	font-weight: 700;
+	font-size: 25px;
+	line-height: 40px;
+	padding-top: 10px;
+	padding-bottom: 15px
+}
+
+.jammu-kashmir-attraction-in-r .inner-detail-box figcaption {
+	font-family: 'Lato', sans-serif;
+	font-weight: 900;
+	color: #38404f;
+	font-size: 14px
+}
+
+.jammu-kashmir-attraction-in-r {
+	float: left;
+	width: 32%;
+	margin-left: 20px
+}
+
+.jammu-kashmir-attraction-in-r h2 {
+	font-family: 'SFProDisplay-Bold';
+	font-size: 22px;
+	line-height: 25px;
+	color: #3b404b;
+	position: relative;
+	padding-left: 5px;
+	margin-bottom: 20px
+}
+
+.jammu-kashmir-attraction-in-r h2:before {
+	content: '';
+	width: 3px;
+	height: 25px;
+	background: #ff6612;
+	position: absolute;
+	left: -20px
+}
+
+.jammu-kashmir-attraction-in-r .inner-detail-box {
+	width: 100%;
+	float: left;
+	padding: 35px 20px;
+	background: #fff;
+	border-radius: 3px;
+	margin-bottom: 25px;
+	display: flex;
+	flex-wrap: wrap
+}
+
+.jammu-kashmir-attraction-in-r .inner-detail-box .box {
+	width: 44%;
+	float: left;
+	margin: 0 3%;
+	margin-bottom: 20px
+}
+
+.jammu-kashmir-attraction-in-r .inner-detail-box .box img {
+	width: 100%;
+	border-radius: 3px
+}
+
+.jammu-kashmir-attraction-in-r .side-blog-main {
+	float: left;
+	width: 100%;
+	padding: 35px 20px;
+	background: #fff;
+	border-radius: 3px
+}
+
+.jammu-kashmir-attraction-in-r .side-blog-main .side-blog {
+	float: left;
+	width: 100%;
+	padding: 10px
+}
+
+.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box {
+	float: left;
+	width: 100%;
+	margin-bottom: 25px
+}
+
+.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box figure {
+	float: left
+}
+
+.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box figure img {
+	width: 50%;
+	border-radius: 3px
+}
+
+.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box figcaption {
+	width: 50%;
+	float: right;
+	padding-left: 19px
+}
+
+.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box figcaption p {
+	font-family: 'SFProDisplay-Bold';
+	color: #918f9b;
+	font-size: 12px;
+	padding-bottom: 5px
+}
+
+.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box figcaption h3 {
+	font-family: 'Lato', sans-serif;
+	font-weight: 900;
+	color: #38404f;
+	font-size: 14px;
+	line-height: 18px
+}
+
+.attraction-packages-list {
+	width: 100%;
+	float: left;
+	background: #fff;
+	padding: 0 35px 0 0;
+	margin-top: 25px;
+	border-radius: 3px
+}
+
+.attraction-packages-list .tranding-holiday .tranding-destination-row {
+	padding-left: 40px
+}
+
+.attraction-packages-list .tranding-holiday-destination .heading-h2 {
+	position: relative;
+	padding-left: 40px
+}
+
+.attraction-packages-list .tranding-holiday-destination .heading-h2 h2 {
+	line-height: 25px
+}
+
+.attraction-packages-list .tranding-holiday-destination .heading-h2 h2:before {
+	content: '';
+	width: 3px;
+	height: 25px;
+	background: #ff6612;
+	position: absolute;
+	left: 0
+}
+
+.jammu-kashmir-attraction-second-box {
+	width: 100%;
+	float: left;
+	padding: 35px 20px 35px 20px;
+	background: #fff;
+	margin: 20px 0 0;
+	border-radius: 3px
+}
+
+.jammu-kashmir-attraction-second-box h3 {
+	font-family: 'SFProDisplay-Bold';
+	font-size: 22px;
+	line-height: 25px;
+	color: #3b404b;
+	padding-bottom: 20px;
+	position: relative;
+	padding-left: 20px
+}
+
+.jammu-kashmir-attraction-second-box h3:before {
+	content: '';
+	width: 3px;
+	height: 25px;
+	background: #ff6612;
+	position: absolute;
+	left: -20px
+}
+
+.jammu-kashmir-attraction-second-box p {
+	color: #585c66;
+	font-size: 15px;
+	font-family: 'Lato';
+	font-weight: 400;
+	line-height: 23px;
+	padding-bottom: 16px;
+	padding-left: 20px;
+	padding-right: 20px
+}
+
+.jammu-kashmir-attraction-second-img {
+	width: 100%;
+	padding: 0 20px 20px
+}
+
+.jammu-kashmir-attraction-second-img img {
+	width: 100%
+}
+
+.jammu-kashmir-attraction-second-box h4 {
+	font-family: 'SFProDisplay-Bold';
+	font-size: 22px;
+	line-height: 25px;
+	color: #3b404b;
+	padding-bottom: 20px;
+	padding-left: 20px
+}
+
+.jammu-kashmir-attraction-second-box ul {
+	float: left;
+	width: 100%;
+	padding-bottom: 20px;
+	padding-left: 40px;
+	padding-right: 40px
+}
+
+.jammu-kashmir-attraction-second-box .ul-100 {
+	float: left;
+	width: 100%
+}
+
+.jammu-kashmir-attraction-second-box .ul-50 {
+	float: left;
+	width: 100%
+}
+
+.jammu-kashmir-attraction-second-box .ul-50 li {
+	width: 50%;
+	margin: 0
+}
+
+.jammu-kashmir-attraction-second-box ul li {
+	float: left;
+	width: 100%;
+	color: #585c66;
+	font-size: 15px;
+	font-family: 'Lato';
+	font-weight: 400;
+	line-height: 23px;
+	position: relative;
+	margin-bottom: 10px;
+}
+
+.jammu-kashmir-attraction-second-box ul li:before {
+	content: '';
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+	background: #ff6612;
+	position: absolute;
+	left: -15px;
+	top: 9px
+}
+
+.tranding-attraction-slide .slick-prev,
+.tranding-attraction-slide .slick-next {
+	position: absolute;
+	right: 0;
+	top: -54px;
+	width: 38px;
+	height: 38px;
+	border: 1px solid #c4c4c4;
+	border-radius: 50%
+}
+
+.tranding-attraction-slide .slick-prev {
+	right: 54px;
+	left: unset
+}
+
+.tranding-attraction-slide .slick-prev:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-pink.svg) no-repeat center
+}
+
+.tranding-attraction-slide .slick-prev::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.tranding-attraction-slide .slick-prev:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-left-arrow-white.svg) no-repeat center
+}
+
+.tranding-attraction-slide .slick-prev:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.tranding-attraction-slide .slick-next {
+	right: 11px;
+	left: unset
+}
+
+.tranding-attraction-slide .slick-next:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-pink.svg) no-repeat center
+}
+
+.tranding-attraction-slide .slick-next::after {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	z-index: -1;
+	border-radius: 50%;
+	background: #ff6612;
+	-webkit-transition: .2s;
+	-o-transition: .2s;
+	transition: .2s
+}
+
+.tranding-attraction-slide .slick-next:hover:before {
+	content: '';
+	height: 38px;
+	width: 38px;
+	display: block;
+	opacity: 1;
+	background: url(../image/small-right-arrow-white.svg) no-repeat center
+}
+
+.tranding-attraction-slide .slick-next:hover:after {
+	width: 100%;
+	height: 100%
+}
+
+.pad-bottom-zero {
+	padding: 0
+}
+
+.a-hover {
+	color: #ff6612
+}
+
+.overview-itenary .a-hover {
+	font-family: 'SFProDisplay-Regular';
+	font-size: 15px;
+	line-height: 23px;
+	color: #ff6612;
+	border-bottom: 0;
+	padding-bottom: 0
+}
+
+.view-tours.right-zero {
+	right: 0
+}
+
+.margin-top-20 {
+	margin-top: 20px;
+	float: left
+}
+
+.margin-30 {
+	margin: 30px 0;
+	float: left
+}
+/********************travel-information-at-glance-main css start***********************/
+.accordion-container-one {
+    /*position: relative;
+    z-index: 1111;*/
+}
+.travel-information-at-glance-main {
+    width: 100%;
+    float: left;
+    background: #fef9f4;
+    position: relative;
+	/*z-index: 111;*/
+    padding: 25px 0
+    
+}
+
+.travel-information-at-glance-main h2 {
+font-family: Lato;
+font-weight: 700;
+font-size: 22px;
+line-height: 26px;
+color: #38404F;
+padding-bottom: 10px;
+}
+
+.travel-information-at-glance {
+    width: 100%;
+    float: left;
+    padding: 10px 0; 
+}
+
+.travel-information-at-glance-in {
+    float: left;
+    width: 25%
+}
+
+.travel-information-at-glance-in.ac.f-mobile {
+    display: none
+}
+
+.travel-information-at-glance-in h3 {
+    font-family: Lato;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 28px;
+    color: #3d3a34
+}
+
+.travel-information-at-glance-in h3 a {
+    color: #3d3a34
+}
+
+.travel-information-at-glance-in ul {
+    float: left;
+    padding: 10px 0
+}
+
+.travel-information-at-glance-in ul li {
+    font-family: Lato;
+    font-size: 14px;
+    line-height: 27px;
+    font-weight: 400;
+    color: #3d3a34
+}
+
+.travel-information-at-glance-in ul li a {
+    color: #3d3a34
+}
+.blog .blog-area .blog-box figure {
+    margin-bottom: 15px;
+    height: 140px;
+    overflow: hidden;
+}
+.blog .blog-area .blog-box figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.blog .blog-area .blog-box img {
+    border-radius: 3px 3px 0 0;
+    margin-bottom: 15px;
+    width: 100%;
+}
+.blog .blog-area .blog-box span {
+    font: 12px/14px SFProDisplay-Bold;
+    color: #918f9b;
+    text-transform: uppercase;
+    padding-top: 0;
+    padding-left: 30px;
+}
+div#ui-datepicker-div {
+    z-index: 1111111 !important;
+}
+.kerla-blog {
+    float: left;
+    width: 100%;
+    padding: 25px 0;
+}
+.kerla-blog .blog {
+    padding: 0;
+}
+.table-responsive {
+		    overflow: auto;
+		}
+		.kerala-home-page {
+    padding-bottom: 20px;
+}
+	#customers {
+font-family: 'Lato', sans-serif;
+border-collapse: collapse;
+width: 100%;  
+}
+
+#customers td, #customers th {
+border: 1px solid #c4c4c4;
+padding: 8px;
+font-family: 'SFProDisplay-Regular';
+font-size: 15px;
+line-height: 23px;
+color: #62637c;
+}
+.panel-ul {
+    width: 100%;
+    float: left;
+}
+.panel-ul li{
+	color: #585c66;
+	font-size: 15px;
+	line-height: 23px;
+	font-family: 'SFProDisplay-Regular';
+	padding-bottom: 16px;
+	position: relative;
+	padding-left: 20px;
+}
+.panel-ul li:before{
+	position: absolute;
+	content: '';
+	width: 6px;
+	height: 6px;
+	border-radius:50%;
+	top: 10px;
+	left: 0;
+	background: #ff6612;
+}
+/********************travel-information-at-glance-main css start***********************/
+@media only screen and (max-width:1680px) {
+	.tour-banner-left {
+		width: 30%
+	}
+}
+
+@media only screen and (max-width:1600px) {
+	.tour-banner-left {
+		width: 30%
+	}
+	.sticky-box ul li {
+		padding: 0 35px
+	}
+}
+
+@media only screen and (max-width:1540px) {
+	.tour-banner-left {
+		width: 28%
+	}
+	.tour-banner-right {
+		padding: 15px 8%
+	}
+	.tour-banner-right h1 {
+		padding: 0 0 22px 15px;
+		line-height: 85px
+	}
+	.tour-banner-right>p {
+		padding-left: 18px
+	}
+	.india-holiday .slick-list.draggable {
+		padding-top: 15px
+	}
+}
+
+@media only screen and (max-width:1440px) {
+	.india-holiday {
+		width: 810px
+	}
+	.tour-slide {
+		width: 225px;
+		padding: 19px 15px
+	}
+	.tour-slide figure {
+		width: 225px;
+		margin-left: -30px
+	}
+	.tour-slide figure img {
+		width: 100%
+	}
+	.tour-banner-right h1 {
+		font-size: 60px;
+		line-height: 65px
+	}
+}
+
+@media only screen and (max-width:1366px) {
+	.tour-banner-left {
+		width: 35%
+	}
+	.tour-banner-right {
+		padding: 50px 3% 15px 3%
+	}
+	.sticky-box ul li.enquire {
+		right: 30px
+	}
+	body {
+		overflow-x: hidden
+	}
+	.header-main {
+		z-index: 99
+	}
+	.container {
+		width: 93%
+	}
+	.tour-banner-left {
+		width: 357px
+	}
+	.tour-banner-right {
+		padding: 27px 3% 15px 3%;
+		display: flex;
+		align-items: center
+	}
+	.great-home-slide .slick-prev {
+		left: -25px
+	}
+	.great-home-slide .slick-next {
+		right: -25px
+	}
+	.tour-banner-right h1 {
+		font-size: 45px;
+		line-height: 55px;
+		padding-bottom: 10px
+	}
+	.tranding-box figure img,
+	.great-hong-kong .great-home-slid-row img,
+	.experince-area figure img {
+		width: 100%
+	}
+	.india-holiday {
+		width: 680px
+	}
+	.tour-slide {
+		width: 180px
+	}
+	.tour-slide figure {
+		width: 180px
+	}
+	.sticky-box ul li.enquire a span,
+	.sticky-box ul li.enquire a h3 {
+		font-size: 13px;
+		padding: 6px 15px
+	}
+	.addres-footer {
+		width: 950px
+	}
+	.visa-img {
+		width: auto
+	}
+	.india-holiday .slick-prev,
+	.india-holiday .slick-next {
+		bottom: 0
+	}
+	.sticky-box {
+		padding: 8px 0
+	}
+	.tour-myindia-section {
+		height: calc(100% - 71px);
+		padding-top: 60px
+	}
+	.sticky-box ul li img {
+		height: 35px
+	}
+	.sticky-box.fixed ul li img {
+		height: 30px
+	}
+	.header-main {
+		height: 60px;
+		padding-top: 22px
+	}
+	.india-holiday .slick-prev,
+	.india-holiday .slick-next,
+	.india-holiday .slick-next::before,
+	.india-holiday .slick-prev::before,
+	.india-holiday .slick-next:hover:before,
+	.india-holiday .slick-prev:hover:before {
+		height: 34px;
+		width: 34px
+	}
+	.tour-slide {
+		padding: 15px
+	}
+	.tour-ban-ico {
+		top: 0
+	}
+	.tour-details h3 {
+		font-size: 16px;
+		line-height: 18px
+	}
+	.tour-details {
+		padding-bottom: 5px
+	}
+	.header-main .logo img {
+		width: 60px
+	}
+	.navigation ul li.dropdown ul.drop-menu {
+		top: 60px;
+		padding-bottom: 15px
+	}
+	.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 ul li ul li a {
+		line-height: 25px
+	}
+	.navigation ul li.dropdown:hover ul.drop-menu .drop-menu-submenu1 ul li h2 {
+		padding-bottom: 15px
+	}
+	.right ul li {
+		padding-bottom: 10px!important
+	}
+	.tour-left-details h3 {
+		font-size: 28px;
+		line-height: 38px
+	}
+	.navigation ul li {
+		padding-bottom: 19px
+	}
+	.tour-banner-right>p {
+		padding-bottom: 23px
+	}
+	.pera-left p {
+		font-size: 15px;
+		line-height: 22px
+	}
+	.sticky-box ul li img {
+		height: 30px
+	}
+	.sticky-box ul li h3,
+	.sticky-box ul li span {
+		font-size: 12px
+	}
+	.sticky-box ul li {
+		padding: 0 20px
+	}
+	.sticky-box ul li.enquire a span,
+	.sticky-box ul li.enquire a h3 {
+		font-size: 12px
+	}
+	.sticky-box.fixed ul li img {
+		height: 22px
+	}
+	.tour-ban-ico img {
+		width: 30px
+	}
+	.footer-box.footer-box {
+		width: 25%
+	}
+	.footer-box.footer-box1 {
+		width: 25%
+	}
+	.footer-box .socal-media li {
+		margin-right: 4px
+	}
+	.footer-box:first-child {
+		width: 50%
+	}
+	.heading-h2 h2 {
+		font-family: SFProDisplay-Bold
+	}
+	.blog h3,
+	.why-chosse-main h3,
+	.about-area-incredible h3,
+	.faq h3,
+	{
+		font-size: 30px
+	}
+	.Popular_tmi h3 {font-size: 25px}
+	.accordion-container .ac-q {
+		font-size: 14px
+	}
+	.why-chosse-outer .why-choose-area .why-choose-expert .best-details p {
+		font-size: 15px;
+		line-height: 22px
+	}
+	.why-chosse-outer .why-choose-area .why-choose-expert .best-details h4 {
+		font-size: 17px
+	}
+	.why-chosse-outer .why-choose-area .why-choose-expert .best-icon img {
+		width: 36px
+	}
+	.blog .blog-area .blog-box h3 {
+		font-size: 15px
+	}
+	.quick-link ul li {
+		font-size: 15px
+	}
+	.tour-details p {
+		font-size: 14px
+	}
+	.accordion-container .ac {
+		margin-top: 0
+	}
+	.accordion-container .ac-q {
+		padding-top: 15px;
+		padding-bottom: 15px;
+		margin-top: 5px
+	}
+	.why-chosse-outer {
+		padding-top: 100px
+	}
+	.accordion-container .ac-q::after {
+		top: 41%
+	}
+	.faq {
+		padding-bottom: 20px
+	}
+	.faq-sticky-main {
+    float: right;
+    width: 30%;position: sticky;
+	top: 0;
+	z-index: 99;
+	}
+	#sidebar.show-this-div {
+		margin-left: 860px
+	}
+	#main-sticky-2.overview {
+		padding: 8px 0;
+		margin-bottom: 0
+	}
+	#main-sticky-2.overview ul.scroll-list li {
+		line-height: 30px
+	}
+	#sidebar.show-this-div {
+		top: 70px
+	}
+	#sidebar h2 {
+		margin-bottom: 3px
+	}
+	#sidebar .booking {
+		margin-top: 10px
+	}
+	#sidebar img {
+		width: 60px;
+		margin-bottom: 0
+	}
+	#sidebar {
+		padding-bottom: 15px;
+		padding-top: 15px
+	}
+	#sidebar h2 {
+		font-size: 22px;
+		line-height: 30px
+	}
+	#sidebar .booking .form-group input,
+	#sidebar .booking .form-group select {
+		height: 40px
+	}
+	.banner-inner {
+		width: auto;
+		right: 0
+	}
+	.jammu-kashmir-attraction-second-box {
+		padding: 30px 18px 0
+	}
+	.jammu-kashmir-attraction-second-box h3,
+	.jammu-kashmir-attraction-second-box p {
+		padding-left: 20px
+	}
+	.inner-right-jammu {
+		width: 50%
+	}
+	.inner-right-slider {
+		width: 100%
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box,
+	.tranding-holiday.things-to-do .things-to-do-main .visit-box {
+		width: 31%;
+		margin-right: 3%
+	}
+	.blog h3{
+		font-size: 25px;
+		line-height: 30px;
+	}
+}
+
+@media only screen and (max-width:1300px) {
+	#sidebar.show-this-div {
+		margin-left: 810px
+	}
+	#sidebar {
+		width: 380px
+	}
+	.faq-whychoose .faq,
+	.overview-left {
+		width: 750px
+	}
+	.faq-whychoose .why-choose,
+	.overview .why-choose {
+		width: 380px
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row .tranding-box {
+		width: 19%
+	}
+	#sidebar h2 {
+		font-size: 22px;
+		line-height: 32px;
+		margin-bottom: 5px
+	}
+	#sidebar p {
+		font-size: 14px;
+		line-height: 22px
+	}
+	#sidebar .booking {
+		margin-top: 10px
+	}
+	#sidebar {
+		padding: 15px 25px 20px 25px
+	}
+	.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li {
+		padding: 0 20px;
+		margin-right: 5px
+	}
+	#accordion-show-first.accordion-container-3 .ac-q {
+		font-size: 14px;
+		line-height: 20px
+	}
+	.tranding-box figure {
+		width: 100%
+	}
+	.tranding-holiday {
+		padding: 30px 0 0
+	}
+	.tranding-holiday.dest {
+		margin-top: 0
+	}
+	.jammu-kashmir-overview-best {
+		padding-bottom: 30px
+	}
+	.jammu-kashmir-container-visit ul li {
+		padding: 15px 10px
+	}
+	.inner-banner .intro {
+		padding-bottom: 30px
+	}
+	.jammu-kashmir-attraction-in-l {
+		width: 65%
+	}
+	.jammu-kashmir-attraction-in-r {
+		width: 30%
+	}
+	.jammu-kashmir-attraction-in-r .side-blog-main .side-blog {
+		padding: 20px 15px
+	}
+	.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box figcaption {
+		width: 50%
+	}
+	.inner-left-jammu {
+		width: 45%
+	}
+	.inner-right-jammu {
+		width: 50%;
+		padding-left: 30px
+	}
+	.inner-left-jammu img {
+		width: 100%
+	}
+	.inner-right-details {
+		padding-top: 10px
+	}
+	.inner-right-details h1 {
+		font-size: 35px;
+		line-height: 45px;
+		padding-bottom: 5px;
+		padding-left: 0
+	}
+	.inner-right-details p {
+		padding-left: 0
+	}
+	.hill-stations-details p {
+		padding-left: 0
+	}
+	.inner-right-slider.slick-initialized .slick-slide {
+		padding-top: 20px
+	}
+	.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box figure img {
+		width: 50%;
+		float: left
+	}
+	.jammu-kashmir-overview-outer {
+		padding: 30px 0 30px
+	}
+	.jammu-kashmir-overview p,
+	.jammu-kashmir-overview-best p {
+		padding-bottom: 16px
+	}
+	.jammu-kashmir-overview {
+		padding-bottom: 30px
+	}
+	.populer-tourist-destination {
+		padding: 30px 0 0
+	}
+	.tranding-holiday-destination {
+		padding-bottom: 20px
+	}
+	.best-time-visit-outer {
+		padding: 30px 0 0
+	}
+	.place-to-visit,
+	.things-to-do {
+		padding: 30px 0 0 0
+	}
+	.how-to-reach-outer {
+		padding: 30px 0 0 0
+	}
+	.faq-whychoose {
+		padding: 30px 0
+	}
+	.jammu-kashmir-attraction-second-box h3:before {
+		left: -18px
+	}
+	.inner-right-slider {
+		width: 100%
+	}
+	.jammu-kashmir-overview-outer-visit {
+		padding: 30px 0
+	}
+	.best-time-to-visit-div {
+		margin-top: 15px
+	}
+	.best-time-to-visit {
+		padding-top: 15px
+	}
+}
+
+@media only screen and (max-width:1279px) {
+	.header-main {
+		padding: 24px 15px 0 100px
+	}
+	.navigation ul li,
+	.nav-right ul li {
+		padding: 0 6px 34px 6px
+	}
+	.header-main .logo {
+		left: 15px
+	}
+	.tour-banner-right {
+		padding-top: 15px
+	}
+	.faq-whychoose .faq,
+	.overview-left {
+		width: 65%
+	}
+	.faq-whychoose .why-choose,
+	.overview .why-choose {
+		width: 32%
+	}
+	#sidebar.show-this-div {
+		margin-left: 0;
+		left: 66.5%;
+		width: 30%
+	}
+	#sidebar {
+		width: 30%
+	}
+	.banner-inner {
+		width: 500px
+	}
+}
+
+@media only screen and (max-width:1199px) {
+	.tour-slide {
+		width: 100%
+	}
+	.india-holiday {
+		width: 100%
+	}
+	.tour-slide figure {
+		margin-left: 0;
+		width: 100%
+	}
+	.tour-india-box {
+		padding: 0 10px
+	}
+	.navigation ul li,
+	.nav-right ul li {
+		font-size: 14px
+	}
+	.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list {
+		margin-bottom: 5px
+	}
+	.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li {
+		padding: 0 20px;
+		font-size: 12px;
+		margin-bottom: 5px
+	}
+	.review-box .text-area p {
+		padding: 0 15px
+	}
+}
+
+@media only screen and (max-width:1100px) {
+    .travel-information-at-glance-in {
+    width: 25%;
+    }
+	.inner-left-jammu:after {
+		width: 70px
+	}
+	.inner-banner {
+		margin-top: 50px
+	}
+	.jammu-kashmir-best-overview {
+		margin-top: 20px
+	}
+	.tour-myindia-section {
+		display: flex;
+		overflow: inherit
+	}
+	.tour-banner-left {
+		width: 35%;
+		float: left
+	}
+	.tour-banner-right {
+		width: 65%;
+		display: flex;
+		align-items: center
+	}
+	.tour-right-text {
+		width: 100%
+	}
+	.about-incredible-left {
+		display: none
+	}
+	.about-incredible-right {
+		width: 100%;
+		padding: 25px 0
+	}
+	.why-chosse-outer .why-choose-area .why-choose-expert {
+		width: 100%;
+		margin-right: 0;
+		margin-bottom: 25px
+	}
+	.why-chosse-outer {
+		padding-bottom: 40px
+	}
+	.faq .faq-left {
+		width: 100%
+	}
+	.faq .faq-right {
+		width: 100%
+	}
+	.thing-to-do a {
+		width: 19%
+	}
+	.tranding-holiday {
+		padding-top: 15px
+	}
+	.tranding-holiday.dest {
+		padding-top: 30px
+	}
+	.tour-banner-left img {
+		width: 100%
+	}
+	.thing-to-do a {
+		width: auto
+	}
+	.thing-to-do a:nth-child(6n) {
+		float: left;
+		margin-right: .8%
+	}
+	.international-radio-box button {
+		font-size: 15px
+	}
+	.quick-link {
+		position: relative;
+		bottom: unset
+	}
+	.inner-banner .intro {
+		width: 500px
+	}
+	.inner-banner .intro h1 {
+		font-size: 40px;
+		line-height: 50px;
+		padding-bottom: 15px
+	}
+	.banner-inner {
+		width: 500px
+	}
+	.kashmir-package-city {
+		padding-bottom: 0
+	}
+	.inner-right-slider {
+		width: 100%
+	}
+	.jammu-kashmir-attraction-in-r {
+		width: 32%
+	}
+}
+
+@media only screen and (max-width:1060px) {
+	.navigation {
+		display: none
+	}
+	.nav-right {
+		display: none
+	}
+	.tmimenu_btn.slicknav_open {
+		display: block!important
+	}
+	.header-main {
+		height: 50px
+	}
+	.header-main .logo img {
+		width: 50px
+	}
+	.tour-myindia-section {
+		padding-top: 50px
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box .detail-box {
+		padding: 22px 15px 10px
+	}
+}
+
+@media only screen and (max-width:1024px) {
+    
+	.kashmir-package-city .view-tours {
+		right: 90px
+	}
+	.inner-left-jammu:after {
+		width: 60px
+	}
+	.jammu-kashmir-overview-best li {
+		width: 33%
+	}
+	.populer-bx figure img {
+		width: 100%
+	}
+	.jammu-kashmir-overview-map-r ul li {
+		font-size: 15px
+	}
+	.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li.resp-tab-active{border: 1px solid #ff6612;}
+}
+
+@media only screen and (max-width:992px) {
+	.jammu-kashmir-best-overview {
+		margin-top: 0
+	}
+	.mob-banner-inner {
+    display: block;width: 100%;padding-top: 15px;
+	}
+	.view-tours {
+		right: 100px
+	}
+	.tour-myindia-section {
+		display: block;
+		overflow: inherit;
+		height: auto
+	}
+	.tour-banner-left {
+		width: 100%;
+		float: left
+	}
+	.tour-banner-right {
+		width: 100%
+	}
+	.experience-box {
+		width: 33.3%;
+		margin-bottom: 10px
+	}
+	.about-incredible-outer {
+		margin-top: 0
+	}
+	.quick-link {
+		bottom: -130px
+	}
+	.about-pera-graph {
+		flex-wrap: wrap
+	}
+	.pera-left {
+		width: 100%;
+		padding-bottom: 0
+	}
+	.quick-link {
+		position: relative;
+		bottom: unset;
+		width: 100%
+	}
+	.why-chosse-outer {
+		padding-top: 40px
+	}
+	.themes-explore-slider ul {
+		flex-wrap: wrap
+	}
+	.themes-explore-slider ul li {
+		width: 33%;
+		margin-bottom: 20px;
+		margin-right: 0
+	}
+	.themes-explore-slider ul li:nth-child(3n) {
+		margin-right: 0;
+		float: right
+	}
+	.great-hong-kong {
+		display: none
+	}
+	.explore-best-selling-packages {
+		padding-bottom: 40px
+	}
+	.footer-box:first-child {
+		width: 100%
+	}
+	.footer-box {
+		width: 40%
+	}
+	.global-pateners-left {
+		width: 100%;
+		padding-left: 0
+	}
+	.visa-img {
+		padding-right: 0;
+		display: none
+	}
+	.addres-footer {
+		width: 100%
+	}
+	.global-pateners-left li {
+		display: inline-block;
+		margin-bottom: 15px;
+		padding: 0 15px
+	}
+	.blog-area,
+	.about-pera-graph,
+	.box,
+	.box-1 {
+		display: none
+	}
+	.jammu-kashmir-attraction-in-r .inner-detail-box .box,
+	.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box {
+		display: block
+	}
+	.accordion-container.accordion-container-3 {
+		display: block!important
+	}
+	.accordion-container.active,
+	.blog-area.active,
+	.about-pera-graph.active,
+	.box.active,
+	.box-1.active {
+		display: block;
+		padding-top: 25px;
+		float: left;
+		width: 100%
+	}
+	.blog .container>h3,
+	.why-chosse-main>h3,
+	.about-area-incredible>h3,
+	.faq .container>h3,
+	.Popular_tmi .container>h3 {
+		padding-bottom: 0;
+		cursor: pointer;
+		background: url(https://www.tourmyindia.com//footer-plus.png) 96% center no-repeat
+	}
+	.blog .container>h3.highlight,
+	.why-chosse-main>h3.highlight,
+	.about-area-incredible>h3.highlight,
+	.faq .container>h3.highlight,
+	.Popular_tmi .container>h3.highlight {
+		padding-bottom: 0;
+		background: url(https://www.tourmyindia.com//footer-minus.png) 96% center no-repeat
+	}
+	.blog .container>h3.highlight, .why-chosse-main>h3.highlight, .about-area-incredible>h3.highlight, .faq .container>h3.highlight, .Popular_tmi .container>h3.highlight {
+    padding-bottom: 0;
+    background: url(https://www.tourmyindia.com/imgnew/footer-minus.png) 96% center no-repeat;
+}
+.blog .container>h3, .why-chosse-main>h3, .about-area-incredible>h3, .faq .container>h3, .Popular_tmi .container>h3 {
+    padding-bottom: 0;
+    cursor: pointer;
+    background: url(https://www.tourmyindia.com/imgnew/footer-plus.png) 96% center no-repeat;
+}
+.accordion-container, .blog .blog-area, .about-pera-graph, .box, .box-1 {
+    display: block;
+}
+.accordion-container.active, .blog-area.active, .about-pera-graph.active, .box.active, .box-1.active {
+    display: none;
+    padding-top: 25px;
+    float: left;
+    width: 100%;
+}
+
+	.why-chosse-outer,
+	.blog,
+	.faq,
+	.Popular_tmi,
+	.about-incredible-outer {
+		padding: 22px 0
+	}
+	.about-incredible-outer {
+		background: #fff;
+		border-bottom: 1px solid #c4c4c4
+	}
+	.about-incredible-right {
+		padding: 0
+	}
+	.accordion-container .ac-q span {
+		position: absolute;
+		left: 0;
+		top: 15px
+	}
+	#accordion-show-first.accordion-container-3 .ac-q span {
+		position: relative;
+		top: 0
+	}
+	.accordion-container .ac-q {
+		padding-left: 30px;
+		padding-right: 50px
+	}
+	.blog h4,
+	.why-chosse-main h4,
+	.about-area-incredible h4,
+	.faq h4,
+	.Popular_tmi h4 {
+		display: none
+	}
+	.tranding-destination-slide .slick-next,
+	.explore-best-selling-slide .slick-next {
+		right: 12px
+	}
+	.tranding-destination-slide .slick-prev,
+	.explore-best-selling-slide .slick-prev {
+		right: 55px
+	}
+	.accordion-container .ac-a {
+		padding-left: 18px
+	}
+	.india-holiday .slick-prev {
+		left: 0
+	}
+	.india-holiday .slick-next {
+		left: 42px
+	}
+	.tour-banner-right h1,
+	.tour-banner-right .tour-right-text>p {
+		padding-left: 0
+	}
+	.tour-india-box {
+		padding: 0 2px
+	}
+	.tour-slide {
+		box-shadow: inherit;
+		border: 1px solid #c4c4c4
+	}
+	.india-holiday .slick-list,
+	.tranding-destination-row,
+	.explore-best-selling-slide,
+	.themes-explore-slider ul,
+	.experience-row {
+		margin: 0 -5px
+	}
+	.india-holiday .slick-slide,
+	.tranding-box,
+	.explore-best-box,
+	.themes-explore-slider ul li,
+	.experience-box {
+		padding: 0 5px
+	}
+	.tour-banner-right {
+		overflow: inherit;
+		width: 90%;
+		margin: 0 auto;
+		padding: 35px 0 0 0
+	}
+	.container {
+		width: 90%
+	}
+	.footer-box .socal-media li {
+		margin-right: 2px
+	}
+	.blog h3,
+	.why-chosse-main h3,
+	.about-area-incredible h3,
+	.faq h3,
+	.Popular_tmi h3 {
+		font-size: 16px;
+		line-height: 26px
+	}
+	.about-area-incredible .know-more {
+		display: none
+	}
+	.sticky-box.fixed ul li.enquire a span {
+		font-size: 0;
+		line-height: 0;
+		height: 50px;
+		width: 50px;
+		border-radius: 100%;
+		padding: 0;
+		text-align: center;
+		display: flex;
+		align-items: center;
+		justify-content: center
+	}
+	.sticky-box ul li.enquire a span {
+		font-size: 0;
+		float: right;
+		line-height: 0;
+		height: 50px;
+		width: 50px;
+		border-radius: 100%;
+		padding: 0;
+		text-align: center;
+		display: flex;
+		align-items: center;
+		justify-content: center
+	}
+	.sticky-box ul li.enquire,
+	.sticky-box.fixed ul li.enquire {
+		top: -100px;
+		white-space: initial;
+		right: 5px;
+		z-index: 999;
+		padding: 0
+	}
+	.sticky-box ul li.enquire a span img {
+		margin: 0
+	}
+	.international-radio {
+		float: left;
+		clear: left;
+		width: 100%;
+		margin-top: 15px;
+		padding-left: 0
+	}
+	.explore-best-selling-slide .slick-prev,
+	.explore-best-selling-slide .slick-next {
+		top: -72px
+	}
+	.explore-best-selling-slide-another .slick-prev,
+	.explore-best-selling-slide-another .slick-next {
+		top: -72px
+	}
+	.footer-box.footer-box {
+		width: 50%;
+		padding-left: 0
+	}
+	.footer-box.footer-box1 {
+		width: 50%;
+		padding-left: 0
+	}
+	.sticky-box ul li img {
+		height: 25px
+	}
+	.sticky-box {
+		padding: 5px 0
+	}
+	.sticky-box ul li a {
+		display: block
+	}
+	.about-left {
+		width: 100%;
+		margin-bottom: 25px;
+		padding: 25px
+	}
+	.faq-right-roop {
+		width: 100%;
+		padding: 25px 0
+	}
+	.accordion-container.accordion-container-2 {
+		display: block
+	}
+	.faq-whychoose .faq,
+	.overview-left {
+		width: 100%
+	}
+	.faq-whychoose .why-choose,
+	.overview .why-choose {
+		width: 100%
+	}
+	#sidebar,
+	#sidebar.show-this-div {
+		position: relative!important;
+		width: 100%;
+		left: unset
+	}
+	.review-box {
+		width: 100%;
+		padding: 50px 25px
+	}
+	.review-box .text-area p {
+		padding: 0
+	}
+	.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li {
+		padding: 0 10px;
+		font-size: 12px
+	}
+	#main-sticky.overview .container {
+		flex-direction: column;
+		display: flex;
+		flex-wrap: wrap
+	}
+	.banner-inner {
+		display: none
+	}
+	.inner-banner .intro {
+		width: 100%
+	}
+	.inner-banner .intro h1 {
+		padding-top: 15px
+	}
+	.kashmir-package-city {
+		padding-top: 45px;
+		padding-bottom: 0
+	}
+	.tranding-holiday-destination {
+		padding-bottom: 10px
+	}
+	.tranding-details h3 {
+		min-height: 48px
+	}
+	.tranding-holiday.theme {
+		padding-bottom: 35px
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row .tranding-box {
+		width: 23%;
+		margin-right: 1%
+	}
+	.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list {
+		margin-bottom: 5px;
+		flex-wrap: nowrap;
+		display: flex;
+		overflow-y: scroll;
+	}
+	.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li,
+	.tranding-holiday-destination.packages-part #horizontalTab .resp-tabs-list li.resp-tab-active {
+		line-height: 30px;
+		margin-bottom: 5px!important;
+		float: none;
+		display: inline-block;
+		white-space: nowrap;
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row.resp-tab-content-active{padding-top: 0;}
+	.tranding-holiday-destination {
+		padding-bottom: 50px
+	}
+	.attraction-packages-list .tranding-holiday-destination {
+		padding-bottom: 0
+	}
+	#sidebar {
+		display: none!important
+	}
+	.related-blog {
+		padding-top: 0
+	}
+	.tranding-destination-row.resp-tab-content.resp-tab-content-active {
+		margin: 0
+	}
+	#accordion-show-first.accordion-container-3 .ac-q {
+		padding-right: 50px
+	}
+	.best-box {
+		padding-right: 0
+	}
+	.how-details-bx {
+		padding-right: 0
+	}
+	.jammu-kashmir-container {
+		width: 100%;
+		max-width: 100%;
+		margin-top: 32px
+	}
+	.jammu-kashmir-container ul {
+		overflow-x: auto;
+		overflow-y: hidden;
+		white-space: nowrap;
+		border-radius: 0;
+		padding: 20px 10px
+	}
+	.jammu-kashmir-container ul li {
+		padding: 0
+	}
+	.site-map-outer {
+		width: 100%;
+		max-width: 100%
+	}
+	.site-map-outer ul {
+		display: flex;
+		flex-wrap: wrap;
+		padding: 20px
+	}
+	.site-map-outer ul li {
+		width: 50%;
+		padding-right: 10px;
+		padding-left: 10px;
+		margin-bottom: 15px
+	}
+	.inner-banner {
+		margin-top: 0
+	}
+	.inner-right-jammu {
+		padding-top: 5px
+	}
+	.inner-right-jammu {
+		width: 52%
+	}
+	.inner-right-details h1 {
+		font-size: 27px;
+		line-height: 30px;
+		padding-bottom: 5px;
+		padding-left: 0
+	}
+	.inner-right-details p {
+		font-size: 15px;
+		line-height: 25px;
+		padding-left: 0
+	}
+	.jammu-kashmir-best-overview-visit {
+		margin-top: 0
+	}
+	.jammu-kashmir-container-visit ul {
+		overflow-x: auto;
+		overflow-y: hidden;
+		white-space: nowrap;
+		border-radius: 0
+	}
+	.jammu-kashmir-container-visit ul li {
+		padding: 10px;
+		display: inline-block
+	}
+}
+
+@media only screen and (max-width:900px) {
+	.inner-left-jammu:after {
+		width: 57px
+	}
+	.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box {
+		width: 100%
+	}
+	.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box figure img {
+		width: 100%
+	}
+	.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box figcaption {
+		width: 100%;
+		padding: 13px 0 0 0
+	}
+	.jammu-kashmir-attraction-in-r .side-blog-main .side-blog {
+		padding: 0 15px 0
+	}
+	.jammu-kashmir-overview-map-r ul li {
+		width: 100%
+	}
+	.itenary-right #sidebar{display: none;}
+}
+
+@media only screen and (max-width:813px) {
+    .travel-information-at-glance-in {
+    width: 33%;
+}
+	.inner-left-jammu:after {
+		width: 50px
+	}
+	.heading-h2 h2,
+	.about-faq h2,
+	.faq-right-roop h2,
+	.faq-whychoose .faq h2,
+	.faq-whychoose .why-choose h2,
+	.jammu-kashmir-review h2,
+	.popular-related-destinations h2,
+	.popular-related-destinations h2,
+	.section h2, .about-faq h4{
+		font-size: 19px
+	}
+	.about-faq .ul-100 li{padding-right: 0;}
+	.tranding-details h3,
+	.explore-best-details h3,
+	.tranding-details h3 {
+		font-size: 15px
+	}
+	.why-chosse-outer .why-choose-area .why-choose-expert .best-details h4 {
+		font-size: 18px
+	}
+	.blog .blog-area .blog-box h3 {
+		font-size: 15px;
+		padding-left: 15px
+	}
+	.blog .blog-area .blog-box span {
+		padding-left: 15px
+	}
+	.experince-details-lux h4 {
+		font-size: 18px;
+		padding: 0 10px
+	}
+	.about-area-incredible .know-more {
+		display: none
+	}
+	.tour-left-slide .slick-prev {
+		right: unset;
+		left: 50%;
+		margin-left: -30px
+	}
+	.tour-left-slide .slick-next {
+		right: 50%;
+		left: unset;
+		margin-right: -30px
+	}
+	.blog h3,
+	.why-chosse-main h3,
+	.about-area-incredible h3,
+	.faq h3,
+	.Popular_tmi h3 {
+		font-size: 16px;
+		line-height: 26px
+	}
+	.experience-luxury-travel {
+		padding-bottom: 30px
+	}
+	.themes-explore-outer {
+		padding-bottom: 20px
+	}
+	.related-blog .blog-box {
+		width: 100%;
+		margin-bottom: 15px
+	}
+	.popular-related-destinations .slide-box .list-box {
+		width: 24%;
+		margin-bottom: 10px
+	}
+	.popular-related-destinations .slide-box .list-box img {
+		width: 100%
+	}
+	.popular-related-destinations .slide-box {
+		flex-wrap: wrap
+	}
+	.overview-left .faq-whychoose {
+		padding: 30px 0 0 0
+	}
+	.Popular_tmi.in-jk {
+		margin-top: 0
+	}
+	.jammu-kashmir-attraction-in-r h2,
+	.jammu-kashmir-attraction-second-box h3,
+	.jammu-kashmir-attraction-second-box h4,
+	.attraction-packages-list .tranding-holiday-destination .heading-h2 h2 {
+		font-size: 19px;
+		padding-left: 0
+	}
+	.jammu-kashmir-attraction-second-box h3,
+	.jammu-kashmir-attraction-second-box p {
+		padding-left: 0
+	}
+	.jammu-kashmir-attraction-second-box {
+		padding: 20px 18px 0
+	}
+	.jammu-kashmir-attraction-second-img {
+		padding: 0 0 20px
+	}
+	.jammu-kashmir-attraction-second-box ul {
+		padding-left: 20px;
+		padding-right: 20px
+	}
+	.attraction-packages-list .tranding-holiday {
+		padding-top: 20px
+	}
+	.attraction-packages-list .tranding-holiday-destination .heading-h2 {
+		padding-left: 20px
+	}
+	.attraction-packages-list .tranding-holiday .tranding-destination-row {
+		padding-left: 20px
+	}
+	.jammu-kashmir-attraction-in-r .inner-detail-box .box {
+		width: 100%;
+		margin: 0 0 15px 0
+	}
+	.jammu-kashmir-attraction-in-r .side-blog-main .side-blog {
+		padding: 0
+	}
+	.pad-bottom-zero {
+		padding: 0
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box,
+	.tranding-holiday.things-to-do .things-to-do-main .visit-box {
+		width: 48%;
+		margin-left: 3%;
+		margin-right: 0
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box:nth-child(odd),
+	.tranding-holiday.things-to-do .things-to-do-main .visit-box:nth-child(odd) {
+		margin-left: 0
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box:nth-child(3n),
+	.tranding-holiday.things-to-do .things-to-do-main .visit-box:nth-child(3n) {
+		margin-right: 0
+	}
+	.jammu-kashmir-overview h3,
+	.jammu-kashmir-overview-best h3,
+	.jammu-kashmir-overview-best h4 {
+		font-size: 19px
+	}
+	.jammu-kashmir-overview-best h3,
+	.jammu-kashmir-overview-best h4 {
+		padding-bottom: 10px
+	}
+	.jammu-kashmir-overview-best li {
+		width: 50%
+	}
+	.jammu-kashmir-overview-map-l {
+		width: 100%
+	}
+	.jammu-kashmir-overview-map-r {
+		width: 100%
+	}
+	.jammu-kashmir-overview-map-r ul li {
+		width: 50%
+	}
+	.jammu-kashmir-overview-map-r h2 {
+		font-size: 19px
+	}
+}
+
+@media only screen and (max-width:767px) {
+	.inner-left-jammu:after {
+		width: 45px
+	}
+	.experience-box {
+		width: 50%
+	}
+	.blog .blog-area .blog-box {
+		width: 100%;
+		margin-right: 0;
+		margin-bottom: 20px
+	}
+	.sticky-box ul {
+		padding: 0;
+		width: 100%;
+		overflow-x: scroll;
+		white-space: nowrap
+	}
+	.view-tours {
+		position: relative;
+		top: unset;
+		float: left;
+		width: 100%;
+		right: unset;
+		margin-top: 15px
+	}
+	.best-time-visit-outer .heading-h2 .view-tours,
+	.view-tours.right-zero {
+		width: auto;
+		float: right;
+		margin-top: 0
+	}
+	.tranding-destination-slide .slick-prev,
+	.tranding-destination-slide .slick-next {
+		top: -45px
+	}
+	.international-radio .radio-custom-label {
+		font-size: 15px
+	}
+	.blog h4,
+	.why-chosse-main h4,
+	.about-area-incredible h4,
+	.faq h4,
+	.Popular_tmi h4 {
+		display: none
+	}
+	.blog h3,
+	.why-chosse-main h3,
+	.about-area-incredible h3,
+	.faq h3,
+	.Popular_tmi h3 {
+		font-size: 16px;
+		line-height: 26px
+	}
+	.tour-banner-right h1 {
+		font-size: 35px;
+		line-height: 45px
+	}
+	.pera-left p,
+	.why-chosse-outer .why-choose-area .why-choose-expert .best-details p,
+	.why-chosse-main p,
+	.Popular_tmi p {
+		font-size: 14px;
+		line-height: 24px
+	}
+	.footer-box:first-child {
+		width: 100%!important;
+		padding-left: 0
+	}
+	.logo-footer {
+		width: 35%
+	}
+	.addres-footer {
+		width: 65%
+	}
+	.addres-footer li:nth-child(2),
+	.addres-footer li:nth-child(3),
+	.addres-footer li:nth-child(6),
+	.addres-footer li:nth-child(7) {
+		display: none
+	}
+	.global-pateners-left li {
+		display: inline-block;
+		margin-bottom: 30px
+	}
+	.footer-box.footer-box {
+		width: 50%;
+		padding-left: 0
+	}
+	.footer-box.footer-box1 {
+		width: 50%;
+		padding-left: 0
+	}
+	.explore-best-selling-slide .slick-prev,
+	.explore-best-selling-slide .slick-next {
+		top: -45px
+	}
+	.explore-best-selling-slide-another .slick-prev,
+	.explore-best-selling-slide-another .slick-next {
+		top: -45px
+	}
+	.popular-related-destinations .slide-box .list-box {
+		width: 32%;
+		margin-right: 1.5%
+	}
+	.popular-related-destinations .slide-box .list-box:nth-child(3n) {
+		margin-right: 0;
+		float: right
+	}
+	.popular-related-destinations .slide-box {
+		justify-content: initial
+	}
+	#main-sticky-2.overview ul.scroll-list li {
+		margin-bottom: 5px
+	}
+	#accordion-show-first.accordion-container-3 .ac-a img {
+		width: 100%
+	}
+	.accordion-container.accordion-container-3 .ac-a {
+		padding-left: 0
+	}
+	.travel-stories .accordion-container.accordion-container-3 .ac-a ul {
+		justify-content: space-between
+	}
+	.travel-stories .accordion-container.accordion-container-3 .ac-a ul li {
+		margin-right: 0
+	}
+}
+
+@media only screen and (max-width:700px) {
+	.inner-left-jammu:after {
+		width: 50px
+	}
+	.jammu-kashmir-overview-map-l #tmi-main-map {
+		width: 100%
+	}
+	.jammu-kashmir-overview-map-l .attractions {
+		width: 100%
+	}
+	.jammu-kashmir-overview-map-l .tourmymap {
+		padding-top: 0
+	}
+}
+
+@media only screen and (max-width:677px) {
+    .travel-information-at-glance-in {
+    float: left;
+    width: 50%;
+}
+	.sticky-box ul li img,
+	.sticky-box.fixed ul li img {
+		height: 30px
+	}
+	.sticky-box ul li h3,
+	.sticky-box.fixed ul li h3 {
+		font-size: 15px;
+		line-height: 18px;
+		margin-top: .2em;
+		opacity: 1
+	}
+	.sticky-box ul li,
+	.sticky-box.fixed ul li {
+		width: auto;
+		float: none;
+		margin-bottom: 15px
+	}
+	.sticky-box,
+	.sticky-box.fixed {
+		padding: 5px 0
+	}
+	.footer-box.footer-box {
+		width: 100%;
+		padding-left: 0
+	}
+	.footer-box.footer-box1 {
+		width: 100%;
+		padding-left: 0
+	}
+	.footer-box.footer-box1 {
+		padding-right: 0
+	}
+	.review-box {
+		margin-bottom: 30px
+	}
+	.fig h3 {
+		font-size: 15px
+	}
+	.faq-whychoose {
+		padding-top: 25px
+	}
+	.best-box {
+		width: 100%;
+		padding-right: 0;
+		padding-bottom: 10px
+	}
+	.best-visit-details h4 {
+		padding-bottom: 10px
+	}
+	.how-to-reach-outer.dest {
+		margin-top: 50px;
+		padding-bottom: 0
+	}
+	.how-rach-bx {
+		width: 100%;
+		padding-top: 0;
+		padding-bottom: 10px
+	}
+	.how-details-bx {
+		padding-right: 0
+	}
+	.how-reach-main {
+		padding: 10px 0 20px
+	}
+	.overview-left .faq-whychoose {
+		padding: 10px 0 0
+	}
+	.Popular_tmi.in-jk {
+		margin-top: 0
+	}
+	.inner-banner {
+		margin-top: 0
+	}
+	.inner-left-jammu {
+		width: 100%
+	}
+	.inner-right-jammu {
+		width: 100%;
+		padding: 20px 5%
+	}
+	.inner-right-slider {
+		width: 100%
+	}
+	.inner-right-details h1 {
+		font-size: 30px;
+		line-height: 35px;
+		padding-bottom: 5px;
+		padding-left: 0
+	}
+	.inner-right-details p {
+		padding-left: 0
+	}
+	.jammu-kashmir-attraction-in-r {
+		width: 31%
+	}
+	.inner-right-details .inner-right-slider {
+		display: none;
+		padding: 0
+	}
+	.inner-banner-outer {
+		min-height: 480px;
+		position: relative
+	}
+	.inner-left-jammu {
+		position: inherit;
+		z-index: -1;
+		top: 190px
+	}
+	.site-map-outer ul li {
+		position: inherit
+	}
+	.inner-right-jammu {
+		position: absolute;
+		top: 0
+	}
+	.jammu-kashmir-overview-map-main {
+		padding: 30px 0
+	}
+	.jammu-kashmir-overview-map-r ul li {
+		width: 100%
+	}
+	.place-to-visit .place-visit-slider .visit-box .tag-btn ul li a {
+		font-size: 12px;
+		padding: 0 10px
+	}
+}
+
+@media only screen and (max-width:660px) {
+	.inner-left-jammu:after {
+		display: none
+	}
+	.travel-information-at-glance-main h2 {
+    font-size: 18px;
+    line-height: 25px;
+    }
+}
+
+@media only screen and (max-width:578px) {
+	.popular-related-destinations .slide-box .list-box {
+		width: 48%;
+		margin-right: 0
+	}
+	.popular-related-destinations .slide-box {
+		justify-content: space-between
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row .tranding-box {
+		width: 48%;
+		margin-right: 2%;
+		margin-bottom: 15px
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row .tranding-box:nth-child(2n) {
+		float: right;
+		margin-right: 0
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row .tranding-box:nth-child(5n) {
+		float: left;
+		margin-right: 2%
+	}
+	.travel-stories .accordion-container.accordion-container-3 .ac-a ul {
+		flex-wrap: wrap
+	}
+	.travel-stories .accordion-container.accordion-container-3 .ac-a ul li {
+		width: 49%;
+		margin-bottom: 15px
+	}
+	.travel-stories .accordion-container.accordion-container-3 .ac-a ul li:last-child {
+		width: 100%
+	}
+	#main-sticky-2.overview ul.scroll-list {
+		overflow-x: auto;
+		overflow-y: hidden;
+		white-space: nowrap
+	}
+	#main-sticky-2.overview ul.scroll-list li {
+		float: none;
+		display: inline-block
+	}
+	.jammu-kashmir-container ul li a,
+	.site-map-outer ul li label {
+		font-size: 14px
+	}
+	.jammu-kashmir-attraction-in-l .img-box .slick-prev,
+	.jammu-kashmir-attraction-in-l .img-box .slick-next {
+		top: 42%
+	}
+	.jammu-kashmir-attraction-in-l,
+	.jammu-kashmir-attraction-in-r {
+		width: 100%
+	}
+	.jammu-kashmir-attraction-in-r {
+		margin: 15px 0
+	}
+	.jammu-kashmir-attraction-in-r h2 {
+		width: 100%;
+		float: left
+	}
+	.jammu-kashmir-attraction-in-r .inner-detail-box .box {
+		width: 48%;
+		margin: 0 0 15px 3%
+	}
+	.jammu-kashmir-attraction-in-r .inner-detail-box .box:nth-child(even) {
+		margin-left: 0
+	}
+	.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box figure img {
+		width: 50%
+	}
+	.jammu-kashmir-attraction-in-r .side-blog-main .side-blog .box figcaption {
+		width: 50%;
+		padding: 0 0 0 15px
+	}
+	.jammu-kashmir-attraction-second-box h3,
+	.jammu-kashmir-attraction-second-box p {
+		padding-right: 0
+	}
+	.attraction-packages-list {
+		padding: 0 20px 0 0
+	}
+	.attraction-packages-list .tranding-holiday {
+		padding-bottom: 50px
+	}
+	.attraction-packages-list .tranding-holiday .slick-prev {
+		top: unset;
+		bottom: -40px;
+		right: 50%
+	}
+	.attraction-packages-list .tranding-holiday .slick-next {
+		right: 50%;
+		margin-right: -45px;
+		top: unset;
+		bottom: -40px
+	}
+	.jammu-kashmir-overview-best li {
+		width: 100%
+	}
+	.jammu-kashmir-overview-map-l #tmi-main-map {
+		height: 300px
+	}
+.resp-tab-content .packages-view-all{position: relative;padding-bottom: 50px;padding-top: 0;}
+.tranding-destination-row.resp-tab-content .view-tours{position: absolute;
+display: block;
+top: inherit;
+bottom: 15px;
+width: 100%;
+text-align: center;}
+.travel-information-at-glance-main{text-align: center;}
+.travel-information-at-glance-in ul{width: 100%;padding-bottom: 0;}
+/*.inner-banner .breadcrumb ul li{display: contents;}*/
+.jammu-kashmir-container ul{padding: 10px 0;}
+.jammu-kashmir-overview-outer{padding-bottom: 0}
+.kashmir-package-city {padding-top: 30px;}
+}
+
+@media only screen and (max-width:480px) {
+	.inner-banner-outer {min-height: 540px;}
+    .travel-information-at-glance-in {width: 100%;}
+    .thing-to-do a {width: 100%;}
+    .box-1{display: block;}
+    .box-1.active{display: none;}
+    .accordion-container-one .ac-q {
+    margin: 0;
+    margin-bottom: 0px;
+    text-decoration: none;
+    display: block;
+    cursor: pointer;
+    position: relative;
+    border: 1px solid #ff6612;
+    margin-bottom: 5px;
+    padding: 0 5px;
+    font-size: 15px;
+    color: #ff6612;
+}
+.travel-information-at-glance-in h3 a {
+    color: #ff6612;
+}
+.accordion-container-one .ac-q::after {
+    content: '+';
+    text-align: center;
+    width: 15px;
+    right: 10px;
+    top: 50%;
+    -webkit-transform: translate(0, -50%);
+    transform: translate(0, -50%);
+    position: absolute;
+    color: #ff6612;
+    font-size: 20px;
+    font-family: GTEestiProDisplay-Light;
+}
+.accordion-container-one .ac.js-enabled.is-active .ac-q::after {
+    content: '\2013';
+    color: #f45c00;
+}
+.accordion-container-one .ac-q {
+    cursor: pointer;
+}
+.accordion-container-one .ac-a {
+    overflow: hidden;
+    -webkit-transition-property: all;
+    transition-property: all;
+    -webkit-transition-timing-function: ease;
+    transition-timing-function: ease;
+    padding: 0;
+}
+	.explore-area h3 {
+		text-align: center
+	}
+	.explore-area h3 a {
+		font-size: 13px;
+		line-height: 16px
+	}
+	.themes-explore-slider ul li {
+		padding: 0 5px;
+		margin-bottom: 10px
+	}
+	.tour-ban-ico img {
+		height: 26px
+	}
+	.sticky-box ul li img,
+	.sticky-box.fixed ul li img {
+		height: 25px
+	}
+	.sticky-box ul li h3,
+	.sticky-box.fixed ul li h3 {
+		font-size: 12px;
+		line-height: 15px;
+		margin-top: .2em;
+		opacity: 1
+	}
+	.sticky-box ul li,
+	.sticky-box.fixed ul li {
+		width: auto;
+		float: none;
+		margin-bottom: 8px;
+		padding: 0 14px
+	}
+	.sticky-box,
+	.sticky-box.fixed {
+		padding: 5px 0 0 0
+	}
+	.logo-footer {
+		width: 100%
+	}
+	.addres-footer {
+		width: 100%
+	}
+	.view-tours {
+		position: absolute;
+		bottom: 30px;
+		display: none
+	}
+	.heading-h2 {
+		position: static
+	}
+	.tranding-holiday-destination {
+		position: relative;
+		padding-bottom: 50px
+	}
+	.international-radio {
+		width: 100%;
+		padding-left: 0;
+		float: left
+	}
+	.international-radio .radio-custom-label {
+		font-size: 13px
+	}
+	.tranding-holiday-destination {
+		padding-bottom: 100px
+	}
+	.tranding-holiday-destination.packages-part {
+		padding-bottom: 0;padding-top: 20px;
+	}
+	.populer-tourist-destination .populer-tourest-slider .slick-prev,
+	.tranding-destination-slide .slick-prev,
+	.tranding-destination-slide .slick-next,
+	.things-to-do .thing-to-do-slider .slick-prev,
+	.things-to-do .thing-to-do-slider .slick-next,
+	.place-to-visit .place-visit-slider .slick-prev,
+	.place-to-visit .place-visit-slider .slick-next {
+		top: unset;
+		bottom: -80px
+	}
+	.populer-tourist-destination .populer-tourest-slider .slick-prev,
+	.tranding-destination-slide .slick-prev,
+	.place-to-visit .place-visit-slider .slick-prev,
+	.things-to-do .thing-to-do-slider .slick-prev {
+		right: 50%
+	}
+	.populer-tourist-destination .populer-tourest-slider .slick-next,
+	.tranding-destination-slide .slick-next,
+	.place-to-visit .place-visit-slider .slick-next,
+	.things-to-do .thing-to-do-slider .slick-next {
+		right: 50%;
+		margin-right: -45px
+	}
+	.populer-tourist-destination .populer-tourest-slider .slick-next {
+		top: unset;
+		bottom: -80px;
+		right: 50%
+	}
+	.populer-tourist-destination {
+		padding: 30px 0 50px
+	}
+	.explore-best-selling-packages {
+		padding-bottom: 100px
+	}
+	.place-to-visit,
+	.things-to-do {
+		padding-bottom: 80px
+	}
+	.things-to-do {
+		padding-top: 30px;
+		padding-bottom: 30px
+	}
+	.explore-best-selling-slide .slick-prev {
+		top: unset;
+		bottom: -80px;
+		right: 50%
+	}
+	.explore-best-selling-slide .slick-next {
+		top: unset;
+		bottom: -80px;
+		right: 50%;
+		margin-right: -45px
+	}
+	.accordion-container .ac-q {
+		line-height: 20px
+	}
+	.explore-best-selling-slide-another .slick-prev {
+		top: unset;
+		bottom: -80px;
+		right: 50%
+	}
+	.explore-best-selling-slide-another .slick-next {
+		top: unset;
+		bottom: -80px;
+		right: 50%;
+		margin-right: -45px
+	}
+	.india-holiday .slick-prev {
+		left: unset;
+		right: 50%
+	}
+	.india-holiday .slick-next {
+		left: unset;
+		right: 50%;
+		margin-right: -40px
+	}
+	.international-radio-box {
+		margin-right: 10px
+	}
+	.international-radio-box button {
+		font-size: 13px
+	}
+	.sticky-box ul li.enquire,
+	.sticky-box.fixed ul li.enquire {
+		width: 100%;
+		right: 0
+	}
+	.sticky-box ul li.enquire a h3 {
+		width: 100%;
+		border-radius: 0
+	}
+	.sticky-box ul li.enquire a h3 img {
+		float: none;
+		vertical-align: middle;
+		margin-top: -3px
+	}
+	.sticky-box ul li.enquire,
+	.sticky-box.fixed ul li.enquire {
+		top: -44px
+	}
+	.sticky-box ul li.enquire a.cont {
+		display: inline-block;
+		float: right;
+		width: auto;
+		position: absolute;
+		right: 10px;
+		top: -55px
+	}
+	.sticky-box ul li.enquire a.trip {
+		float: left;
+		width: 100%
+	}
+	.sticky-box ul li a:hover img {
+		top: 0
+	}
+	.sticky-box.fixed ul li.enquire a h3,
+	.sticky-box ul li.enquire a h3 {
+		line-height: 22px
+	}
+	.review-box .text-area p {
+		font-size: 14px;
+		line-height: 24px
+	}
+	.things-to-do .thing-to-do-slider .visit-box .detail-box,
+	.place-to-visit .place-visit-slider .visit-box .detail-box {
+		padding: 15px;		
+	}
+	#main-sticky-2.overview ul.scroll-list li a {
+		font-size: 12px;
+		padding: 0 10px
+	}
+	#main-sticky-2.overview ul.scroll-list li {
+		margin-right: 5px
+	}
+	.jammu-kashmir-overview-map-l #tmi-main-map {
+		height: 300px
+	}
+	.tranding-details h3 {
+		min-height: inherit
+	}
+	.inner-banner .intro h1 {
+		font-size: 30px;
+		line-height: 40px
+	}
+	.review-box .user-pic {
+		border: 10px solid #fff
+	}
+	.review-box .date {
+		left: 25px
+	}
+	.review-box .rating {
+		right: 25px
+	}
+	.review-box {
+		margin-bottom: 70px
+	}
+	.populer-fig h3 {
+		font-size: 15px;
+		padding-bottom: 5px
+	}
+	.jammu-kashmir-attraction-in h1 {
+		font-size: 20px;
+		line-height: 30px;
+		padding: 5px 0
+	}
+	.jammu-kashmir-attraction-second-box h4 {
+		padding-bottom: 10px
+	}
+	.tranding-holiday.things-to-do .things-to-do-main .visit-box .detail-box {
+		padding: 10px
+	}
+	.best-time-to-visit {
+		padding-top: 0
+	}
+	.jammu-kashmir-overview-best ul {
+		padding: 0 13px
+	}
+	.jammu-kashmir-overview-best h4 {
+		padding-top: 0
+	}
+	.related-blog {
+		padding-top: 20px;
+		margin-top: 0
+	}
+	.tranding-holiday.theme {
+    padding-bottom: 0;margin-top: 0;
+	}
+	.jammu-kashmir-container {
+		margin-top: 0
+	}
+	.jammu-kashmir-best-overview {
+		margin-top: 0
+	}
+	.popular-related-destinations{padding-top: 20px}
+	.popular-related-destinations .slide-box{margin-top:20px; }
+}
+
+@media only screen and (max-width:434px) {
+	.themes-explore-slider ul li {
+		width: 49%
+	}
+	.themes-explore-slider ul li:nth-child(2n) {
+		margin-right: 0;
+		float: right
+	}
+	.themes-explore-slider ul li:nth-child(3n) {
+		float: left;
+		margin-right: 0
+	}
+	.thing-to-do a {
+		font-size: 15px
+	}
+	.footer-box:first-child li {
+		width: 100%
+	}
+	ul.drop {
+		display: none
+	}
+	.drop.active {
+		display: block
+	}
+	.footer-box h3 {
+		background: url(../image/footer-plus.png) 96% center no-repeat
+	}
+	.footer-box h3.highlight {
+		background: url(../image/footer-minus.png) 96% center no-repeat
+	}
+	.inner-right-slider {
+		width: 100%
+	}
+	.tranding-holiday-destination.packages-part .tranding-destination-row .visit-box,
+	.tranding-holiday.things-to-do .things-to-do-main .visit-box {
+		width: 100%;
+		margin: 0;
+		margin-bottom: 15px
+	}
+}
+
+@media only screen and (max-width:375px) {
+	.sticky-box ul li img,
+	.sticky-box.fixed ul li img {
+		height: 25px
+	}
+	.sticky-box ul li h3,
+	.sticky-box.fixed ul li h3 {
+		font-size: 12px;
+		line-height: 15px;
+		margin-top: .2em;
+		opacity: 1
+	}
+	.sticky-box ul li,
+	.sticky-box.fixed ul li {
+		width: auto;
+		float: none;
+		margin-bottom: 8px;
+		padding: 0 14px
+	}
+	.sticky-box,
+	.sticky-box.fixed {
+		padding: 5px 0 0 0
+	}
+	.international-radio-box {
+		width: 100%;
+		margin-bottom: 10px
+	}
+	.popular-related-destinations .slide-box .list-box {
+		margin-right: 0
+	}
+	.popular-related-destinations .slide-box .list-box figure {
+		width: 100%
+	}
+}

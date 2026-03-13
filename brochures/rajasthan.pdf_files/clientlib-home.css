@@ -1,0 +1,1790 @@
+#wrapper, body, html {
+    width: 100%;
+    height: 100%;
+}
+
+.main .page, .wrapper, body, html {
+    overflow: hidden;
+}
+
+.innerCaption > h2, .innerSlider > a, .innerSlider > h1, .slides-pagination > a {
+    text-transform: uppercase;
+}
+
+a.deskLogo:lang(en) {
+    background-image: url(../clientlib-site/img/header/red-logo.png);
+}
+a.deskLogo:lang(hi) {
+    background-image: url(../clientlib-site/img/header/red-logo-hi.png);
+}
+
+ul.menu {
+    border-bottom: 7px solid #ff016e;
+}
+
+.header {
+    border-color: #ff016e;
+}
+
+.line {
+    background-color: #ff016e!important;
+}
+
+.main .page, .wrapper {
+    height: 100%!important;
+}
+
+.wrapper {
+    height: 100%;
+    margin: 0 auto;
+}
+
+.main {
+    float: left;
+    width: 100%;
+    margin: 0 auto;
+}
+
+@media only screen and (max-width:800px) {
+
+    .main {
+        margin-top: 47px;
+    }
+ }
+
+.main .page {
+    width: 100%!important;
+    background-color: #fefee4;
+}
+
+/*.main .page {
+    width: 100%!important;
+    background-color: black;
+}*/
+
+.onepage-wrapper, .onepage-wrapper .section {
+    height: 100%;
+    width: 100%;
+}
+
+body.disabled-onepage-scroll .onepage-wrapper .page {
+    height: auto!important;
+}
+
+.onepage-wrapper {
+    display: block;
+    position: relative;
+    padding: 0;
+    -webkit-transform-style: preserve-3d;
+}
+
+.disabled-onepage-scroll .onepage-pagination, .onepage-pagination {
+    display: none;
+}
+
+.disabled-onepage-scroll, .disabled-onepage-scroll .wrapper {
+    overflow: auto;
+}
+
+.disabled-onepage-scroll .onepage-wrapper .section {
+    position: relative!important;
+    top: auto!important;
+    left: auto!important;
+}
+
+.disabled-onepage-scroll .onepage-wrapper {
+    -webkit-transform: none!important;
+    -moz-transform: none!important;
+    transform: none!important;
+    -ms-transform: none!important;
+    min-height: 100%;
+}
+
+.disabled-onepage-scroll .onepage-wrapper, body.disabled-onepage-scroll, html {
+    position: inherit;
+}
+
+.scrollButton {
+    width: 140px;
+    height: 25%;
+    margin-left: -3.75%;
+    position: absolute;
+    left: 50%;
+    bottom: 18%;
+    z-index: 10;
+    background-image: url(../clientlib-site/img/common/home-scroll.png);
+    background-position: 0 0;
+    background-repeat: no-repeat;
+
+    display: block;
+}
+
+#gallery, #slides .slides-container {
+    display: none;
+}
+
+.scrollButton img {
+    width: 6.25%;
+    height: auto;
+    position: absolute;
+    left: 50%;
+    margin-left: -1.125%;
+    top: 30%;
+}
+
+#slides {
+    position: relative;
+}
+
+#slides .scrollable {
+    position: relative;
+    top: 0;
+    left: 0;
+    -webkit-overflow-scrolling: touch;
+    height: 100%;
+}
+
+#slides .scrollable:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.slides-navigation {
+    margin: 0 auto;
+    position: absolute;
+    z-index: 3;
+    top: 40%;
+    width: 100%;
+}
+
+.slides-navigation a {
+    position: absolute;
+    display: block;
+}
+
+.slides-navigation a.prev {
+    left: 5%;
+}
+
+.slides-navigation a.next {
+    right: 5%;
+}
+
+.arrow {
+    width: 80px;
+    height: 80px;
+    border-top: 1px solid #fff;
+    border-right: 1px solid #fff;
+}
+
+.right {
+    -moz-transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+    -o-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    -ms-filter: "progid:DXImageTransform.Microsoft.Matrix(SizingMethod='auto expand', M11=0.7071067811865476, M12=-0.7071067811865475, M21=0.7071067811865475, M22=0.7071067811865476)";
+}
+
+.left {
+    -moz-transform: rotate(225deg);
+    -webkit-transform: rotate(225deg);
+    -o-transform: rotate(225deg);
+    -ms-transform: rotate(225deg);
+    -ms-filter: "progid:DXImageTransform.Microsoft.Matrix(SizingMethod='auto expand', M11=-0.7071067811865476, M12=0.7071067811865475, M21=-0.7071067811865475, M22=-0.7071067811865476)";
+}
+
+.arrow:hover {
+    border-top: 1px solid #adacac;
+    border-right: 1px solid #adacac;
+}
+
+.slides-pagination {
+    width: 32.2916%;
+    z-index: 3;
+    bottom: 2%;
+    margin-left: -16.1458%;
+    left: 50%;
+    text-align: center;
+    background-image: url(../clientlib-site/img/common/yellow-star-img.png),url(../clientlib-site/img/common/yellow-star-img.png);
+    background-repeat: no-repeat,no-repeat;
+    background-position: 0 37%,right 37%;
+    background-size: 3.7096% auto,3.7096% auto;
+    position: absolute;
+}
+
+.slides-pagination > a {
+    font-family: TrajanProRegular,serif;
+    width: 22.5806%;
+    overflow: hidden;
+    display: inline-block;
+    display: -moz-inline-stack;
+    background-repeat: no-repeat;
+    background-position: center 0;
+    background-size: 81.4285% auto;
+    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=95)";
+    filter: alpha(opacity=95);
+    opacity: .95;
+    padding-top: 12em;
+    text-decoration: none;
+    color: #eeddc1;
+    font-size: .7em;
+}
+
+.slides-pagination > a.current, .slides-pagination > a:hover {
+    font-family: TrajanProBold,serif;
+    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+    filter: alpha(opacity=100);
+    opacity: 1;
+    color: #000;
+}
+
+.slides-pagination > a:nth-child(1) {
+    /*background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider-thumb/thumb-01.png);*/
+}
+
+.slides-pagination > a:nth-child(2) {
+    /*background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider-thumb/thumb-02.png);*/
+}
+
+.slides-pagination > a:nth-child(3) {
+    /*background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider-thumb/thumb-03.png);*/
+}
+
+.slides-pagination > a:nth-child(4) {
+    /*background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider-thumb/thumb-04.png);*/
+}
+
+.slides-pagination > a.current:nth-child(1), .slides-pagination > a:hover:nth-child(1) {
+    /*background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider-thumb/thumb-01-active.png);*/
+}
+
+.slides-pagination > a.current:nth-child(2), .slides-pagination > a:hover:nth-child(2) {
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider-thumb/thumb-02-active.png);
+}
+
+.slides-pagination > a.current:nth-child(3), .slides-pagination > a:hover:nth-child(3) {
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider-thumb/thumb-03-active.png);
+}
+
+.slides-pagination > a.current:nth-child(4), .slides-pagination > a:hover:nth-child(4) {
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider-thumb/thumb-04-active.png);
+}
+
+@media only screen and (max-width:1477px) {
+    .slides-pagination {
+        width: 40%;
+        margin-left: -20%;
+    }
+
+    .slides-pagination > a {
+        padding-top: 11em;
+    }
+}
+
+@media only screen and (max-width: 1440px) {
+.innerCaption {
+background-position: center 15%;
+backface-visibility: initial !important;
+}
+.innerCaption>a span {
+backface-visibility: initial !important;
+ }
+}
+
+@media only screen and (max-width:1366px) {
+    .slides-pagination > a {
+        font-size: .6em;
+        padding-top: 12em;
+    }
+}
+
+@media only screen and (max-width:1024px) {
+    .slides-pagination {
+        background-position: 0 41%,right 41%;
+    }
+
+    .slides-pagination > a {
+        font-size: .5em;
+        padding-top: 11em;
+    }
+}
+
+@media only screen and (max-width:800px) {
+    body {
+        overflow-y: scroll;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .slides-pagination {
+        width: 100%;
+        text-align: center;
+        left: 0;
+        bottom: 40%;
+        margin: 0;
+        background: 0 0;
+    }
+
+    .slides-pagination > a {
+        width: 39px;
+        height: 39px;
+        text-indent: -9999px;
+        opacity: 1;
+        padding: 0;
+    }
+
+    .slides-pagination > a:nth-child(1), .slides-pagination > a:nth-child(2), .slides-pagination > a:nth-child(3), .slides-pagination > a:nth-child(4) {
+        background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider1/pink-star-img.png)!important;
+    }
+
+    .slides-pagination > a.current, .slides-pagination > a:hover {
+        background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider1/yellow-star-img.png)!important;
+    }
+
+    .slides-navigation {
+        top: 70%;
+    }
+
+    .arrow {
+        width: 30px;
+        height: 30px;
+        border-top: 2px solid #000;
+        border-right: 2px solid #000;
+    }
+
+    .scrollButton {
+        display: none;
+    }
+}
+
+.innerSlider > a, .innerSlider > a span {
+    background-repeat: no-repeat;
+    background-size: auto 36px;
+}
+
+.flipPanel, .galleryRow, .rowOne > ul, .rowTwo > ul, .socialRow, .videoFrame, ul.gallaryList, ul.veiwList {
+    overflow: hidden;
+}
+
+.innerSlider {
+    width: 660px;
+    margin: 13% auto 0;
+    text-align: center;
+    padding-bottom: 8%;
+}
+
+.innerSlider > h1 {
+    font-family: TrajanProRegular,serif;
+    font-size: 2em;
+    line-height: 1.2em;
+    color: #f7e7c5;
+    letter-spacing: .1em;
+}
+
+.innerCaption > p, .innerSlider > h2, .videogalleryTab .arrowGallery > a {
+    font-family: Candara,sans-serif;
+}
+
+.innerSlider > h2 {
+    font-size: 1em;
+    letter-spacing: .05em;
+    line-height: 1.5em;
+    color: #f7e7c5;
+    margin-top: 2%;
+}
+
+.innerSlider > a {
+    font-size: .85em;
+    height: 36px;
+    display: inline-table;
+    padding: 0 0 0 18px;
+    background-image: url(../clientlib-site/img/common/yellow-left.png);
+    background-position: 0 0;
+    text-decoration: none;
+    color: #282421;
+    margin-top: 3%;
+}
+
+.innerSlider > a span {
+    display: block;
+    min-height: 36px;
+    padding: 1em 33px 0 15px;
+    background-image: url(../clientlib-site/img/common/yellow-right-panel.png);
+    background-position: right 0;
+    line-height: 1em;
+}
+
+.innerSlider > a:hover {
+    background-image: url(../clientlib-site/img/common/red-left.png);
+    color: #fff;
+}
+
+.innerSlider > a:hover span {
+    background-image: url(../clientlib-site/img/common/red-right-panel.png);
+}
+
+@media only screen and (max-width:800px) {
+    #slides {
+        height: 800px!important;
+    }
+
+    .slides-container > li > img {
+        width: 100% !important;
+        height: 60%!important;
+        top: 0!important;
+        left: 0!important;
+        vertical-align: central;
+    }
+
+    .innerSlider {
+        width: 80%;
+        margin: 0 10%;
+        position: absolute;
+        left: 0;
+        top: 65%;
+        background: url(../clientlib-site/img/common/ping-star-img.png) center bottom no-repeat;
+        background-size: auto 18px;
+    }
+
+    .innerSlider > h1, .innerSlider > h2 {
+        color: #000;
+    }
+
+    .innerSlider > a {
+        height: 33px;
+        background-image: url(../clientlib-site/img/common/border-yellow-left.png);
+        padding: 0 0 0 15px;
+        background-size: auto 33px;
+    }
+
+    .innerSlider > a span {
+        min-height: 33px;
+        padding: .952em 35px 0 20px;
+        background-image: url(../clientlib-site/img/common/border-yellow-right-panel.png);
+        background-size: auto 33px;
+        line-height: 1em;
+    }
+}
+
+.flipImage > img, .rowOne > ul li img, .viewImage img {
+    vertical-align: top;
+}
+
+@media only screen and (max-width:640px) {
+    #slides {
+        height: 700px!important;
+    }
+
+    .slides-pagination {
+        bottom: 40%;
+    }
+
+    .innerSlider {
+        width: 70%;
+        margin: 0 15%;
+        position: absolute;
+        left: 0;
+        top: 65%;
+    }
+
+    .innerSlider > h1 {
+        font-size: 1.6em;
+    }
+
+    .innerSlider > h2 {
+        font-size: .9em;
+    }
+
+    .innerSlider > a {
+        margin-top: 8%;
+    }
+}
+
+@media only screen and (max-width:480px) {
+    #slides {
+        height: 600px!important;
+    }
+
+    .slides-pagination {
+        bottom: 50%;
+    }
+
+    .slides-container > li > img {
+        height: 50%!important;
+        width: 100% !important;
+    }
+
+    .innerSlider {
+        top: 55%;
+        padding-bottom: 17%;
+    }
+
+    .innerSlider > h1 {
+        font-size: 1.3em;
+    }
+
+    .innerSlider > h2 {
+        font-size: .9em;
+    }
+
+    .innerSlider > a {
+        margin-top: 8%;
+    }
+
+    .slides-navigation {
+        top: 65%;
+    }
+}
+
+.topPanel {
+    width: 100%;
+    height: 9%;
+    background-color: #fefee2;
+}
+
+.slide2Panel {
+    width: 100%;
+    height: 91%;
+    position: relative;
+}
+
+.centerStar {
+    width: 23px;
+    height: 23px;
+    background: url(../clientlib-site/img/common/ping-star-img.png) no-repeat;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    margin: -11px 0 0 -11px;
+    text-indent: -9999px;
+    z-index: 10;
+}
+
+.caption, .innerCaption, .innerCaption > a, .innerCaption > a span, .rowOne > ul li, .rowTwo > ul li, .slide-4, .videoFrame > a.closeBtn, .videoFrame > a.playBtn, .videogalleryTab > ul li > .imgIcon > a {
+    background-repeat: no-repeat;
+}
+
+.rowOne, .rowTwo {
+    width: 100%;
+    height: 50%;
+}
+
+.rowOne > ul {
+    width: 100%;
+    height: 100%;
+}
+
+.rowOne > ul li {
+    float: left;
+    height: 100%;
+    position: relative;
+}
+
+.rowOne > ul li:nth-child(n+1) {
+    width: 25%;
+}
+
+.rowOne > ul li:nth-child(3) {
+    width: 50%;
+}
+
+.rowOne > ul li img, .rowTwo > ul {
+    width: 100%;
+    height: 100%;
+}
+
+.rowTwo > ul li {
+    float: left;
+    height: 100%;
+    background-position: 0 top;
+    position: relative;
+}
+
+.rowTwo > ul li:nth-child(n+2) {
+    width: 25%;
+}
+
+.rowTwo > ul li:nth-child(1) {
+    width: 50%;
+}
+
+.flipPanel {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.caption, .hrefView, .innerCaption {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.flipImage, .flipImage > img {
+    width: 100%;
+    height: 100%;
+}
+
+.caption, .drop-panel {
+    height: 100%!important;
+}
+
+.caption {
+    width: 100%;
+    background-position: 0 0;
+    background-size: 100% 100%;
+}
+
+.drop-panel {
+    width: 100%;
+}
+
+.innerCaption {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    background-position: center 20%;
+    bacface
+}
+
+.innerCaption {
+    backface-visibility: inherit !important;
+
+}
+
+.innerCaption > h2 {
+    font-size: 3em;
+    color: #fff;
+}
+
+.innerCaption > p {
+    font-size: 1.5em;
+    color: #fff;
+    margin-top: 1.5%;
+    text-transform: capitalize;
+}
+
+.hrefView > a, .innerCaption > a, .innerSlider3 > h2, .vCaption > a {
+    text-transform: uppercase;
+}
+
+.innerCaption > a {
+    font-size: .85em;
+    height: 35px;
+    display: inline-table;
+    padding: 0 0 0 18px;
+    background-image: url(../clientlib-site/img/common/yellow-left.png);
+    background-position: 0 0;
+    background-size: auto 35px;
+    text-decoration: none;
+    color: #282421;
+    margin-top: 3%;
+    line-height: 2.8em;
+}
+
+.innerCaption > a span {
+    display: block;
+    min-height: 35px;
+    padding: 0 33px 0 15px;
+    background-position: right 0;
+    background-size: auto 35px;
+    background-image: url(../clientlib-site/img/destination/inner-btn-right.png);
+}
+
+.iconOne > a:hover {
+    background-image: url(../clientlib-site/img/common/green-left.png);
+    color: #fff;
+}
+
+.iconTwo > a:hover {
+    background-image: url(../clientlib-site/img/common/violet-left.png);
+    color: #fff;
+}
+
+.iconThree > a:hover {
+    background-image: url(../clientlib-site/img/common/orange-left.png);
+    color: #fff;
+}
+
+.iconFour > a:hover {
+    background-image: url(../clientlib-site/img/common/red-left.png);
+    color: #fff;
+}
+
+.iconFive > a:hover {
+    background-image: url(../clientlib-site/img/common/green-left.png);
+    color: #fff;
+}
+
+.iconOne > a:hover span {
+    background-image: url(../clientlib-site/img/common/green-right.png);
+}
+
+.iconTwo > a:hover span {
+    background-image: url(../clientlib-site/img/common/violet-right.png);
+}
+
+.iconThree > a:hover span {
+    background-image: url(../clientlib-site/img/common/orange-right.png);
+}
+
+.iconFour > a:hover span {
+    background-image: url(../clientlib-site/img/common/red-right.png);
+}
+
+.iconFive > a:hover span {
+    background-image: url(../clientlib-site/img/common/green-right.png);
+}
+
+.rowOne > ul li:nth-child(2), .rowOne > ul li:nth-child(3) {
+    background-size: 100% auto;
+    background-position: 0 bottom;
+}
+
+
+
+.rowTwo > ul li:nth-child(1), .rowTwo > ul li:nth-child(2), .rowTwo > ul li:nth-child(3) {
+    background-size: 100% auto;
+    background-position: right top;
+}
+
+
+
+.iconFive, .iconFour, .iconOne, .iconThree, .iconTwo {
+    background-size: auto 12.1212%;
+}
+
+
+.iconOne {
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider2/icon-01.png);
+}
+
+.iconTwo {
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider2/icon-02.png);
+}
+
+.iconThree {
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider2/icon-03.png);
+}
+
+.iconFour {
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider2/icon-05.png);
+}
+
+.iconFive {
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider2/icon-06.png);
+}
+
+.iconFive > h2, .iconFour > h2, .iconOne > h2 {
+    padding: 43% 0 0;
+}
+
+.iconThree > h2, .iconTwo > h2 {
+    padding: 23% 0 0;
+}
+
+@media only screen and (max-width:1920px) {
+    .topPanel {
+        height: 5%;
+    }
+
+    .slide2Panel {
+        height: 95%;
+    }
+}
+
+@media only screen and (max-width:1450px) {
+    .topPanel {
+        height: 9%;
+    }
+
+    .slide2Panel {
+        height: 91%;
+    }
+
+    .innerCaption > a {
+        font-size: .75em;
+        height: 30px;
+        padding: 0 0 0 15px;
+        background-size: auto 30px;
+        line-height: 2.55em;
+    }
+
+    .innerCaption > a span {
+        min-height: 30px;
+        padding: 0 30px 0 15px;
+        background-size: auto 30px;
+    }
+}
+
+@media only screen and (max-width:1440px) {
+    .innerCaption {
+        background-position: center 15%;
+        backface-visibility: initial !important;    
+    }
+
+    .innerCaption > h2 {
+        font-size: 1.8em;
+    }
+
+    .innerCaption > p {
+        font-size: 1em;
+        margin-top: 1.5%;
+    }
+
+    .iconFive > h2, .iconFour > h2, .iconOne > h2 {
+        padding: 36% 0 0;
+    }
+
+    .iconThree > h2, .iconTwo > h2 {
+        padding: 18% 0 0;
+    }
+
+    .iconFive, .iconFour, .iconOne, .iconThree, .iconTwo {
+        background-size: auto 16%;
+    }
+}
+
+.videoFrame > a.playBtn, .videogalleryTab > ul li > .imgIcon > a {
+    background-size: 10% auto;
+    background-position: center center;
+}
+
+@media only screen and (max-width:800px) {
+    .centerStar, .rowTwo > ul li:nth-child(1), .topPanel {
+        display: none;
+    }
+
+    .slide2Panel {
+        height: auto!important;
+    }
+
+    .rowOne, .rowTwo {
+        width: 100%;
+        height: auto;
+    }
+
+    .rowOne > ul li:nth-child(1) {
+        width: 100%;
+        height: 42.9792%;
+        text-indent: -9999px;
+        background-size: 100% auto;
+    }
+
+    .rowOne > ul li:nth-child(n+2) {
+        width: 50%;
+        height: 57.0247%;
+    }
+
+    .rowOne > ul li:nth-child(3) > .flipPanel img {
+        width: 100%;
+        height: 100%;
+        vertical-align: top;
+    }
+
+    .rowTwo > ul li:nth-child(n+2) {
+        width: 50%;
+        height: 74.7292%;
+    }
+
+
+    .iconFive > h2, .iconFour > h2, .iconOne > h2, .iconThree > h2, .iconTwo > h2 {
+        padding: 36% 0 0;
+    }
+
+    .hcaption > img {
+        width: 100%;
+        height: 100%;
+        vertical-align: top;
+    }
+
+
+}
+
+@media only screen and (max-width:640px) {
+    .innerCaption > h2 {
+        font-size: 1.5em;
+    }
+
+    .innerCaption > p {
+        font-size: 1em;
+    }
+
+    .innerCaption > a {
+        line-height: 2.75em;
+    }
+}
+
+@media only screen and (max-width:540px) {
+    .innerCaption > h2 {
+        font-size: 1.3em;
+    }
+
+    .innerCaption > p {
+        font-size: .95em;
+    }
+}
+
+@media only screen and (max-width:480px) {
+    .innerCaption > h2 {
+        font-size: 1.2em;
+    }
+
+    .innerCaption > p {
+        font-size: .9em;
+    }
+}
+
+@media only screen and (max-width:400px) {
+    .innerCaption > h2 {
+        font-size: 1em;
+    }
+
+    .innerCaption > p {
+        font-size: .8em;
+    }
+}
+
+@media only screen and (max-width:360px) {
+    .iconFive, .iconFour, .iconOne, .iconThree, .iconTwo {
+        background-size: auto 25%;
+    }
+
+    .iconOne {
+        background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider2/icon-01.png);
+    }
+
+    .iconTwo {
+        background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider2/icon-02.png);
+    }
+
+    .iconThree {
+        background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider2/icon-03.png);
+    }
+
+    .iconFour {
+        background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider2/icon-05.png);
+    }
+
+    .iconFive {
+        background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider2/icon-06.png);
+    }
+
+    .innerCaption > h2 {
+        padding: 42% 0 0;
+        font-size: .9em;
+    }
+
+    .innerCaption > p {
+        display: none;
+    }
+
+    .innerCaption > a {
+        margin-top: 5%;
+    }
+}
+
+@media only screen and (max-width:320px) {
+    .iconFive, .iconFour, .iconOne, .iconThree, .iconTwo {
+        background-size: auto 20%;
+    }
+
+    .innerCaption > h2 {
+        padding: 42% 0 0;
+        font-size: .8em;
+    }
+
+    .innerCaption > a {
+        margin-top: 10%;
+    }
+}
+
+.page3 {
+    background-color: #fefee2;
+}
+
+.innerSlider3 > h2, ul.veiwList {
+    background-position: 0 center,right center;
+}
+
+.innerSlider3 {
+    padding: 9% 0 0;
+    text-align: center;
+}
+
+.innerSlider3 > h2 {
+    font-size: 1.4em;
+    line-height: 1.5em;
+    color: #221e1d;
+    background-image: url(../clientlib-site/img/common/ping-star-img.png),url(../clientlib-site/img/common/ping-star-img.png);
+    background-repeat: no-repeat,no-repeat;
+    background-size: auto 15px,auto 15px;
+    display: inline-table;
+    padding: 0 40px;
+}
+
+.hrefView > a, .vCaption > a {
+    line-height: 2.8em;
+    text-decoration: none;
+}
+
+.gallaryList li > a.play, .hrefView > a, .hrefView > a h3, .innerSdetail, .page5, .page6, .vCaption, .vCaption > a, .vCaption > a h3, ul.veiwList {
+    background-repeat: no-repeat;
+}
+
+.hrefView > a, .vCaption > a {
+    margin-top: 43.5%;
+    font-size: .85em;
+}
+
+ul.veiwList {
+    width: 62.5%;
+    margin: 1.5% auto 0;
+    padding: 0 14.3333%;
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider4/flower-left.gif),
+    url(../../../../content/dam/rajasthan-tourism/english/homepage/slider4/flower-right.gif);
+    background-size: 18.3333% auto;
+}
+
+.veiwList li {
+    width: 25%;
+    float: left;
+    height: 231px;
+}
+
+.viewImage {
+    -webkit-transform: scale(1);
+    -moz-transform: scale(1);
+    -o-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+}
+
+.viewImage img {
+    width: 100%;
+    height: auto;
+    -webkit-transform: scale(1.1);
+    -moz-transform: scale(1.1);
+    -o-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+    -webkit-transition: all 1s ease-in-out;
+    -moz-transition: all 1s ease-in-out;
+    -o-transition: all 1s ease-in-out;
+    -ms-transition: all 1s ease-in-out;
+    transition: all 1s ease-in-out;
+}
+
+.hrefView {
+    width: 100%;
+    height: 100%;
+}
+
+.hrefView > a {
+    height: 35px;
+    display: inline-table;
+    padding: 0 0 0 18px;
+    background-image: url(../clientlib-site/img/common/yellow-left.png);
+    background-position: 0 0;
+    background-size: auto 35px;
+    color: #282421;
+}
+
+.hrefView > a h3 {
+    display: block;
+    min-height: 35px;
+    padding: 0 33px 0 15px;
+    background-position: right 0;
+    background-size: auto 35px;
+    background-image: url(../clientlib-site/img/home/yellow-right.png);
+}
+
+.vCaption, .vCaption > a {
+    background-position: 0 0;
+}
+
+.vCaption {
+    width: 100%;
+    height: 100%;
+    background-image: url(../clientlib-site/img/home/overlay-img.png);
+    background-size: 100% 100%;
+}
+
+.vCaption > a {
+    height: 35px;
+    display: inline-table;
+    padding: 0 0 0 18px;
+    background-image: url(../clientlib-site/img/home/red-left.png);
+    background-size: auto 35px;
+    color: #fff;
+}
+
+.vCaption > a h3 {
+    display: block;
+    min-height: 35px;
+    padding: 0 33px 0 15px;
+    background-position: right 0;
+    background-size: auto 35px;
+    background-image: url(../clientlib-site/img/home/red-right.png);
+}
+
+@media only screen and (max-width:1450px) {
+    .hrefView > a, .vCaption > a {
+        font-size: .75em;
+        height: 30px;
+        padding: 0 0 0 15px;
+        background-size: auto 30px;
+        line-height: 2.55em;
+    }
+
+    .hrefView > a h3, .vCaption > a h3 {
+        min-height: 30px;
+        padding: 0 30px 0 15px;
+        background-size: auto 30px;
+    }
+}
+
+.galleryRow, .socialRow {
+    height: 96%;
+    float: left;
+}
+
+@media only screen and (max-width:800px) {
+    .innerSlider3 {
+        padding: 13% 0 0;
+    }
+
+    .innerSlider3 > h2 {
+        font-size: 2em;
+        line-height: 1.5em;
+        background-position: 0 .1em,right .1em;
+        padding: 0 20px;
+    }
+
+    ul.veiwList {
+        width: 90%;
+        margin: 3% auto 0;
+        padding: 0;
+        background-image: none;
+    }
+
+    .veiwList li {
+        width: 49%!important;
+        margin: .5%;
+    }
+
+    /*.veiwList li:nth-child(n+5) {
+        display: none;
+    }*/
+}
+
+@media only screen and (max-width:640px) {
+    .hrefView > a, .vCaption > a {
+        line-height: 2.75em;
+    }
+}
+
+@media only screen and (max-width:480px) {
+    .innerSlider3 > h2 {
+        font-size: 1.3em;
+        line-height: 1.5em;
+        background-position: 0 .2em,right .2em;
+        padding: 0 20px;
+    }
+
+    ul.veiwList {
+        width: 70%;
+    }
+
+    .veiwList li {
+        width: 100%!important;
+    }
+}
+
+.galleryRow, .socialRow {
+    padding-top: 2%;
+    width: 50%;
+}
+
+.socialRow {
+    background-color: #fff;
+}
+
+ul.gallaryList {
+    width: 100%;
+    height: 100%;
+}
+
+.gallaryList li {
+    width: 50%;
+    height: 50%;
+    float: left;
+    background-color: rgba(0,0,0,.1);
+    position: relative;
+}
+
+.gallaryList li > img, .gallaryList li > span img {
+    width: 100%;
+    height: auto;
+    vertical-align: top;
+}
+
+.gallaryList li > span {
+    position: absolute;
+    right: 5%;
+    top: 5%;
+    width: 11.0416%;
+}
+
+.gallaryList li > a, .gallaryList li > a.play {
+    height: 100%;
+    width: 100%;
+}
+
+.gallaryList li > a.play {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider5/play-btn.png);
+    background-position: center center;
+    background-size: 40.4166% auto;
+    text-indent: -9999px;
+}
+
+.gallaryList li > a img {
+    width: 100%;
+    height: auto;
+    vertical-align: top;
+}
+
+.gallaryList li > a span {
+    position: absolute;
+    right: 5%;
+    top: 5%;
+    width: 11.0416%;
+}
+
+.gallaryList li > a span img {
+    width: 100%;
+    height: auto;
+    vertical-align: top;
+}
+
+.socialDetail {
+    width: 100%;
+    margin: 8% 0 0;
+    float: left;
+}
+
+.innerSocialDetail {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.innerSdetail {
+    padding-left: 8%;
+    background-position: 0 0;
+    background-size: 6% auto;
+}
+
+.innerSdetail > h3 {
+    font-family: CandaraBold,sans-serif;
+    font-size: 1.2em;
+    line-height: 2em;
+    color: #000;
+}
+
+.innerSdetail > p {
+    font-family: Candara,sans-serif;
+    font-size: 1em;
+    line-height: 1.2em;
+    color: #000;
+    margin-top: .5%;
+}
+
+.innerSdetail:first-child > p > a {
+    color: #5eccff;
+    text-decoration: none;
+}
+
+.innerSdetail > p span {
+    color: #757575;
+}
+
+.innerSdetail > p:nth-child(3) {
+    margin: 0;
+}
+
+.innerSdetail.ttIcon {
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider5/tt-icon.png);
+}
+
+.innerSdetail.fbIcon {
+    background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/slider5/fb-icon.png);
+}
+
+.innerSdetail.fbIcon:nth-child(n+2), .innerSdetail.ttIcon:nth-child(n+2) {
+    margin-top: 2%;
+}
+
+@media only screen and (min-width:1700px)and (max-width:1920px) {
+    .innerSocialDetail, .socialDetail:before {
+        display: inline-block;
+        vertical-align: middle;
+    }
+
+    .socialRow {
+        height: 100%;
+        padding: 0;
+    }
+
+    .galleryRow {
+        height: 97%;
+        padding-top: 3%;
+    }
+
+    .socialDetail {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        float: left;
+    }
+
+    .socialDetail:before {
+        content: '';
+        height: 100%;
+    }
+
+    .innerSocialDetail {
+        width: 60%;
+        max-width: 520px;
+        margin: 0 20%;
+        overflow: hidden;
+    }
+}
+
+@media only screen and (max-width:800px) {
+    .socialRow {
+        width: 100%;
+        height: auto;
+        overflow: hidden;
+        background-color: #fff;
+    }
+
+    .galleryRow {
+        width: 100%;
+        height: 60%;
+        padding: 0;
+    }
+
+    .socialDetail {
+        margin-bottom: 2em;
+        float: left;
+    }
+
+    .panelOne {
+        margin: 0 5%;
+        padding-top: 4%;
+        float: left;
+    }
+
+    .panelTwo {
+        margin: 0 5%;
+        padding-top: 6%;
+        float: right;
+    }
+
+    .socialPara {
+        width: 100%;
+        float: right;
+        padding-top: 5%;
+        text-align: center;
+    }
+
+    .socialPara > P {
+        text-align: center;
+        font-size: 1.2em;
+    }
+
+    .socialPara > P:last-child {
+        padding-top: 0;
+    }
+
+    .socialIcon {
+        width: 100%;
+        float: left;
+        padding-top: 3%;
+        text-align: center;
+    }
+
+    .socialIcon > a {
+        width: 5%;
+        margin: 0 1%;
+        float: none;
+        display: inline-table;
+    }
+
+    .socialIcon > a:last-child {
+        float: none;
+    }
+
+    ul.gallaryList {
+        height: 100%;
+    }
+
+    .gallaryList li {
+        width: 50%;
+        height: 50%;
+    }
+
+    .gallaryList li > a.play {
+        background-size: auto 30%;
+        text-indent: -9999px;
+    }
+}
+
+@media only screen and (max-width:640px) {
+    .innerSocialDetail {
+        max-width: 80%;
+    }
+}
+
+@media only screen and (max-width:400px) {
+    .socialRow {
+        height: auto;
+    }
+
+    .galleryRow {
+        height: 40%;
+    }
+}
+
+@media only screen and (max-width:360px) {
+    .socialRow {
+        height: auto;
+    }
+
+    .galleryRow {
+        height: 40%;
+    }
+}
+
+.page5 {
+    background-color: #f4f4d3;
+    background-image: url(../clientlib-site/img/common/bg-img.png);
+    background-position: left 5em;
+    background-size: 42% auto;
+    border-top: 2px solid #ff016e;
+}
+
+.innerslide-5 {
+    width: 79.1666%;
+    height: auto;
+    margin: 0 8.4166%;
+    padding-top: 0%;
+    position: relative;
+}
+
+@media only screen and (min-device-width:801px)and (max-device-width:1280px)and (orientation:landscape)and (-webkit-min-device-pixel-ratio:2) {
+    body {
+        overflow-y: scroll;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .galleryRow, .socialRow {
+        overflow: hidden;
+    }
+
+    .topPanel {
+        width: 100%;
+        height: 60px;
+        background-color: #fefee2;
+    }
+
+    .slide2Panel {
+        width: 100%;
+        height: 600px;
+        position: relative;
+    }
+
+    .centerStar {
+        display: none;
+    }
+
+    .rowOne, .rowTwo {
+        width: 100%;
+        height: 300px;
+    }
+
+    .galleryRow, .socialRow {
+        padding-top: 60px;
+        float: left;
+        width: 50%;
+        height: 600px;
+    }
+
+    .imagePage3, .slide-4 {
+        width: 100%;
+        height: 600px;
+    }
+
+    .socialRow {
+        background-color: #fff;
+    }
+
+    .innerSocialDetail {
+        width: 100%;
+        max-width: 80%;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+
+    .page6 {
+        height: auto;
+    }
+}
+
+
+
+.videoContainer { width:100%;height:100%; overflow:hidden;background-color:#000;}
+/*.videoDiv {position: relative;width: 100%;height: 79.3518%; }
+    .bgImg {width: 100%;}
+    #bgMImage {width: 100%; height: auto;vertical-align: middle;}*/
+.videoDiv {position: relative;width: 100%;height: 100%; }
+#videoBtnM { position:absolute; left:50%; top:50%; width:8%; height:auto; margin:-4% 0 0 -4%; }
+@media only screen and (max-width:800px) {
+    #videoBtnM { width:40%; height:auto; margin:-20% 0 0 -20%; }
+}
+.bgImg {width: 100%; height:100%;  }
+.fb-video { width:auto; height:100%; }
+.fb-video embed { width:100%; height:100% !important; }
+#bgMImage {width: auto; height: 100%;vertical-align: middle;}
+.btnPlay {width:8%; position:absolute; top:40%; left:50%; margin-left:-4%; display:inline-block;}
+.btnPlay > a {display:block;}
+.btnPlay > a > img {width:100%; height:auto; vertical-align:top;}
+.festivalBanner { border-top: 4px solid #8110eb;background-image:url(../../../../content/dam/rajasthan-tourism/english/homepage/videoBanner/bannerBottom.jpg);background-size: 100% 100%;background-repeat: no-repeat; position:relative; width: 100%;text-align:center; height:20.6481%; box-sizing: border-box; padding:4% 0 0 0;}
+
+.festivalBanner > h2 {font-family: Candara, sans-serif; display:inline-block;font-size:2em; color:#fff;}
+.festivalBanner > a,.festivalBanner > a span {background-size: auto 35px; background-repeat: no-repeat;}
+
+.festivalBanner > a { text-decoration: none; font-size: 0.9em; height: 35px; display: inline-table;padding: 0 0 0 18px; background-position: 0 0; text-transform: uppercase; color: #000;letter-spacing: .05em;line-height: 2.1em;margin: 0 0 0 1em;background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/videoBanner/explore-one-left.png);font-family: Candara, sans-serif; display:inline-block; position:relative;top:-5px;}
+
+.festivalBanner > a span { display: block; min-height: 35px; padding: 0 28px 0 10px; background-position: right 0; background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/videoBanner/explore-one-right-panel.png);}
+
+
+
+.festivalBanner > a:hover { background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/videoBanner/explore-purple-left.png);  color: #fff;}
+
+.festivalBanner > a:hover span { background-image: url(../../../../content/dam/rajasthan-tourism/english/homepage/videoBanner/explore-purple-right-panel.png)}
+
+.brMOb {display:none;}
+
+
+@media only screen and (max-width:1640px) {
+    .festivalBanner > a {font-size: .9em;height: 35px;padding: 0 0 0 15px;background-size: auto 30px;line-height: 2em;}
+    .festivalBanner > a span {min-height: 30px; padding: 0 30px 0 15px;  background-size: auto 30px;}
+}
+
+@media only screen and (max-width:800px) {
+    .videoContainer { height:auto; }
+    .videoDiv { height:auto;}
+    .btnPlay {width:16%; top:50%; left:50%; margin:-8% 0 0 -8%; }
+
+    .festivalBanner { height:auto; padding:1em 0;}
+    .festivalBanner > h2 { font-size:1.5em; }
+    .festivalBanner > a { margin-top:.5em; }
+}
+@media only screen and (max-width:640px) {
+    .videoDiv { height:auto; padding-bottom:0;}
+}
+@media only screen and (max-width:480px) {
+    .festivalBanner > h2 { font-size:1.1em; }
+    .festivalBanner > a { line-height: 2em; }
+}
+
+/*-------------------------*/
+
+.videoGalleryTab { width:80%; margin:0 auto; padding-top:6%; }
+
+.videoTab, .imageContTab { width:65%; margin:0 17.5%; }
+
+.videoInnerTab, .imageInnerTab { position:relative; padding-bottom:56.25%; height:0; overflow:hidden; }
+.videoInnerTab > iframe { position:absolute; top:0; left:0; width:100%; height:100%; }
+.videoInnerTab > img, .imageInnerTab > img { width:100%; height:auto; vertical-align:middle; position:absolute; left:0; top:0; }
+
+.videoInnerTab > a.playBtn, .imageInnerTab > a.playBtn { width:100%; height:100%; background-image:url(../clientlib-site/img/common/play-btn.png); background-position:center center; background-repeat:no-repeat; background-size:10% auto; text-indent:-9999px; position:absolute; left:0; top:0; }
+.videoInnerTab > a.closeBtn { width:50px; height:50px; position:absolute; right:20px; top:70px; background-image:url(../clientlib-site/img/common/white-close-btn.png); background-position:center center; background-repeat:no-repeat; text-indent:-9999px; }
+
+.videoCarousel { width:100%; margin-top:1em; }
+.slick-slide > a { position:absolute; left:0; top:0; width:100%; height:100%; background-image:url(http://tourism.rajasthan.gov.in/assets/images/media/play-icon.svg); background-repeat:no-repeat; background-position:center center; background-size:20% auto; text-indent:-9999px; }
+.slick-slide > a.active { background-color:rgba(238,58,131,.2); background-image:none; }
+.slick-slide > img { display: block; width: 100% !important; max-width: 100%; height: auto !important; }
+.slick-slide > p { font-family:'Candara',sans-serif; font-size:.85em; line-height:1.2em; margin-top:.5em; color:#000; text-align:center; }
+
+.thumbImage { position:relative; width:100%; }
+.thumbImage > a { position:absolute; left:0; top:0; width:100%; height:100%; text-indent:-9999px; background-color:rgba(0,0,0,.5); }
+.thumbImage > a.active { background-color:transparent; background-image:none; }
+.thumbImage > img { display: block; width: 100% !important; max-width: 100%; height: auto !important; }
+
+@media only screen and (max-width:800px) {
+    .videoGalleryTab { width:90%; }
+    .videoTab, .imageContTab { width:100%; margin:0; }
+}
+
+
+
+
+
+#homeSearch { display:none; }
+
+.footerTab {
+    width: 90%;
+    height: 100%;
+    margin: 5% 0 0;
+    padding: 7% 5% 10%;
+    background-color: #f4f4d3;
+    background-image: url(../clientlib-site/img/common/bg-img.png);
+    background-position: center 10em;
+    background-size: 42% auto;
+    overflow: hidden;
+    border-top: 4px solid #ff016e
+}
+
+.rowTwo>ul li .caption {
+visibility: hidden;
+}
+.rowTwo>ul li:hover .caption {
+visibility: visible;
+}
+
+.rowOne>ul li .caption {
+visibility: hidden;
+}
+.rowOne>ul li:hover .caption {
+visibility: visible;
+}
+/*
+.mission-niryatak-bano-logo {
+    position: absolute;
+    bottom: 0;
+    left: 0px;
+    z-index: 99;
+}
+
+
+.mission-niryatak-bano-logo img {
+    padding: 10px;
+    background: #fff;
+    border-radius: 9px;
+    max-width: 208px;
+    margin-top: 1px;
+    border: solid 1px #000;
+}
+*'
+
+
+
+/*
+.popup-overlay{position:fixed;left:0;right:0;top:0;bottom:0;width:100%;height:100vh;background-color:rgba(0,0,0,0.75);display:none;z-index:999999}
+.popup-wrap{position:relative;max-width:1000px;margin:0 auto}
+.modal-popup{width:100%;margin:0 auto;height:600px;padding:0;top:0;margin-top:10px;max-width:1000px;position:relative}
+.modal-popup img{max-width:100%}
+.popup-close{position:absolute;top:-9px;right:-10px;z-index:99999;width:31px;height:33px;display:block}
+.popup-close:hover{color:#fff}
+.medical-and-health-advt1{max-height:605px;overflow-y:auto;overflow-x:hidden}
+#popupimage1,#popupimage2,#popupimage3,#popupimage4{display:none}
+.popupimage1 .popup-overlay #popupimage1,.popupimage2 #popupimage2,.popupimage3 #popupimage3,.popupimage4 #popupimage4{display:block}
+.popupimage1 #popupimage1 img,.popupimage2 #popupimage2,.popupimage3 #popupimage3,.popupimage4 #popupimage4{display:block !important}
+.popupimage1 #popupimage1 img,.popupimage2 #popupimage2 img,.popupimage3 #popupimage3 img,.popupimage4 #popupimage4 img{max-width:800px}
+#pop-upmodel .modal-header .close{margin-top:-2px;position:absolute;top:0;right:7px;opacity:1;z-index:99;font-size:31px}
+#pop-upmodel .modal-header{min-height:inherit;padding:0}
+#pop-upmodel .modal-body{position:relative;padding:0}
+@media(min-width:768px){#pop-upmodel .modal-dialog{width:850px;margin:30px auto}
+}
+@media(max-width:768px){.modal-popup img{max-width:100% !important}
+.popup-overlay{padding:10px;box-sizing:border-box}
+}*/
+.mySlides{display:none}
+.slideshow-container{max-width:800px;position:relative;margin:auto}
+.dot{display:none}
+.fadeslide{-webkit-animation-name:fadeslide;-webkit-animation-duration:1.5s;animation-name:fadeslide;animation-duration:1.5s}
+.fadeslide{max-height:650px;overflow-y:auto}
+@-webkit-keyframes fadeslide{from{opacity:.4}
+to{opacity:1}
+}
+@keyframes fadeslide{from{opacity:.4}
+to{opacity:1}
+}
+
+/*-------------------------#modal-one
+{
+    display:none;
+}
+.popup-close
+{
+    background:inherit;
+}
+*/
+
+
+ .mission-niryatak-bano-logo.cm_logo {
+    position: absolute;
+    bottom:50px;
+    z-index: 9999;
+    left: 20px;
+    width: 142px;
+}
+
+
+ .mission-niryatak-bano-logo.cm_logo img , .meena_logo_right_bottom img , .singh_logo_right_bottom img {
+    width:100%
+}
+
+.cm_logo img , .meena_logo_right_bottom img , .singh_logo_right_bottom img {
+    padding: 10px;
+    background: #fff;
+    border-radius: 9px;
+    max-width: 208px;
+    margin-top: 1px;
+    border: solid 1px #000;
+}
+
+.meena_logo_right_bottom { position:absolute;z-index:99;bottom:52px; right:41px;width: 130px;  }
+
+/*.singh_logo_right_bottom { position:absolute;z-index:99;bottom:5px; right:65px;width: 130px; }*/
+
+
+@media only screen and (max-width: 767px) {
+  .meena_logo_right_bottom {
+    right: 140px;
+    width: 65px;
+}
+
+.singh_logo_right_bottom {
+    right: 45px;
+    width: 65px;
+}
+
+.mission-niryatak-bano-logo.cm_logo {
+    left: 20px;
+    width: 65px;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

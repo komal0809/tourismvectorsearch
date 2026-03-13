@@ -1,0 +1,2 @@
+(this.__LOADABLE_LOADED_CHUNKS__=this.__LOADABLE_LOADED_CHUNKS__||[]).push([[83],{1815:function(t,e,s){"use strict";s.r(e),s.d(e,"NeighborhoodsMap",(function(){return n}));var _=s(0),r=s.n(_),a=s(1746);const n=t=>{let{fields:e,params:s}=t;const _={fields:e,params:s};return r.a.createElement(a.default,_)};e.default=n}}]);
+//# sourceMappingURL=NeighborhoodsMap.7cacf7d3.chunk.js.map
